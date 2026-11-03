@@ -1,0 +1,311 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/session5x-15-401a-4039.json",
+  "translation_sha256": "c59e053f8262c56410e740e51e90df74740e135ded6e5ab94e0406b7da70c868",
+  "scope_fa": "بازبینی و بازنویسی از پیش‌نویس قدیمی با مقابلهٔ تک‌تک پیام‌ها و کنترل‌ها با منبع؛ تعویض اصطلاح به‌تنهایی پذیرش نیست.",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x401A",
+      "profile_id": "king-zora",
+      "speaker_status": "king-zora (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روتو A مصوب: شاهانه و پرتوقع با عاطفهٔ پنهان؛ پادشاه زورا/کپورا/ناوی/شیخ D مصوب بر اساس موقعیت؛ زورا و پژوهشگر طبق الگوی عمومی خوانده‌شده؛ روایت روشن.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x401B",
+      "profile_id": "king-zora",
+      "speaker_status": "king-zora (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روتو A مصوب: شاهانه و پرتوقع با عاطفهٔ پنهان؛ پادشاه زورا/کپورا/ناوی/شیخ D مصوب بر اساس موقعیت؛ زورا و پژوهشگر طبق الگوی عمومی خوانده‌شده؛ روایت روشن.",
+      "text_fragment_count": 26,
+      "status": "draft"
+    },
+    {
+      "id": "0x401C",
+      "profile_id": "king-zora",
+      "speaker_status": "king-zora (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روتو A مصوب: شاهانه و پرتوقع با عاطفهٔ پنهان؛ پادشاه زورا/کپورا/ناوی/شیخ D مصوب بر اساس موقعیت؛ زورا و پژوهشگر طبق الگوی عمومی خوانده‌شده؛ روایت روشن.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x401D",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "روایت دریافت گوهر/هشدار سیستم.",
+      "applied_tone_fa": "روتو A مصوب: شاهانه و پرتوقع با عاطفهٔ پنهان؛ پادشاه زورا/کپورا/ناوی/شیخ D مصوب بر اساس موقعیت؛ زورا و پژوهشگر طبق الگوی عمومی خوانده‌شده؛ روایت روشن.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x401E",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "فریاد کوتاه برای تعیین گوینده کافی نیست.",
+      "applied_tone_fa": "روتو A مصوب: شاهانه و پرتوقع با عاطفهٔ پنهان؛ پادشاه زورا/کپورا/ناوی/شیخ D مصوب بر اساس موقعیت؛ زورا و پژوهشگر طبق الگوی عمومی خوانده‌شده؛ روایت روشن.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x401F",
+      "profile_id": "king-zora",
+      "speaker_status": "king-zora (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روتو A مصوب: شاهانه و پرتوقع با عاطفهٔ پنهان؛ پادشاه زورا/کپورا/ناوی/شیخ D مصوب بر اساس موقعیت؛ زورا و پژوهشگر طبق الگوی عمومی خوانده‌شده؛ روایت روشن.",
+      "text_fragment_count": 15,
+      "status": "draft"
+    },
+    {
+      "id": "0x4020",
+      "profile_id": "zora-villagers",
+      "speaker_status": "zora-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روتو A مصوب: شاهانه و پرتوقع با عاطفهٔ پنهان؛ پادشاه زورا/کپورا/ناوی/شیخ D مصوب بر اساس موقعیت؛ زورا و پژوهشگر طبق الگوی عمومی خوانده‌شده؛ روایت روشن.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x4021",
+      "profile_id": "zora-villagers",
+      "speaker_status": "zora-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روتو A مصوب: شاهانه و پرتوقع با عاطفهٔ پنهان؛ پادشاه زورا/کپورا/ناوی/شیخ D مصوب بر اساس موقعیت؛ زورا و پژوهشگر طبق الگوی عمومی خوانده‌شده؛ روایت روشن.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x4022",
+      "profile_id": "ruto",
+      "speaker_status": "ruto (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روتو A مصوب: شاهانه و پرتوقع با عاطفهٔ پنهان؛ پادشاه زورا/کپورا/ناوی/شیخ D مصوب بر اساس موقعیت؛ زورا و پژوهشگر طبق الگوی عمومی خوانده‌شده؛ روایت روشن.",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x4023",
+      "profile_id": "ruto",
+      "speaker_status": "ruto (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روتو A مصوب: شاهانه و پرتوقع با عاطفهٔ پنهان؛ پادشاه زورا/کپورا/ناوی/شیخ D مصوب بر اساس موقعیت؛ زورا و پژوهشگر طبق الگوی عمومی خوانده‌شده؛ روایت روشن.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x4024",
+      "profile_id": "ruto",
+      "speaker_status": "ruto (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روتو A مصوب: شاهانه و پرتوقع با عاطفهٔ پنهان؛ پادشاه زورا/کپورا/ناوی/شیخ D مصوب بر اساس موقعیت؛ زورا و پژوهشگر طبق الگوی عمومی خوانده‌شده؛ روایت روشن.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x4025",
+      "profile_id": "ruto",
+      "speaker_status": "ruto (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روتو A مصوب: شاهانه و پرتوقع با عاطفهٔ پنهان؛ پادشاه زورا/کپورا/ناوی/شیخ D مصوب بر اساس موقعیت؛ زورا و پژوهشگر طبق الگوی عمومی خوانده‌شده؛ روایت روشن.",
+      "text_fragment_count": 9,
+      "status": "draft"
+    },
+    {
+      "id": "0x4026",
+      "profile_id": "ruto",
+      "speaker_status": "ruto (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روتو A مصوب: شاهانه و پرتوقع با عاطفهٔ پنهان؛ پادشاه زورا/کپورا/ناوی/شیخ D مصوب بر اساس موقعیت؛ زورا و پژوهشگر طبق الگوی عمومی خوانده‌شده؛ روایت روشن.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x4027",
+      "profile_id": "ruto",
+      "speaker_status": "ruto (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روتو A مصوب: شاهانه و پرتوقع با عاطفهٔ پنهان؛ پادشاه زورا/کپورا/ناوی/شیخ D مصوب بر اساس موقعیت؛ زورا و پژوهشگر طبق الگوی عمومی خوانده‌شده؛ روایت روشن.",
+      "text_fragment_count": 8,
+      "status": "draft"
+    },
+    {
+      "id": "0x4028",
+      "profile_id": "ruto",
+      "speaker_status": "ruto (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روتو A مصوب: شاهانه و پرتوقع با عاطفهٔ پنهان؛ پادشاه زورا/کپورا/ناوی/شیخ D مصوب بر اساس موقعیت؛ زورا و پژوهشگر طبق الگوی عمومی خوانده‌شده؛ روایت روشن.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x4029",
+      "profile_id": "ruto",
+      "speaker_status": "ruto (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روتو A مصوب: شاهانه و پرتوقع با عاطفهٔ پنهان؛ پادشاه زورا/کپورا/ناوی/شیخ D مصوب بر اساس موقعیت؛ زورا و پژوهشگر طبق الگوی عمومی خوانده‌شده؛ روایت روشن.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x402A",
+      "profile_id": "zora-villagers",
+      "speaker_status": "zora-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روتو A مصوب: شاهانه و پرتوقع با عاطفهٔ پنهان؛ پادشاه زورا/کپورا/ناوی/شیخ D مصوب بر اساس موقعیت؛ زورا و پژوهشگر طبق الگوی عمومی خوانده‌شده؛ روایت روشن.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x402B",
+      "profile_id": "king-zora",
+      "speaker_status": "king-zora (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روتو A مصوب: شاهانه و پرتوقع با عاطفهٔ پنهان؛ پادشاه زورا/کپورا/ناوی/شیخ D مصوب بر اساس موقعیت؛ زورا و پژوهشگر طبق الگوی عمومی خوانده‌شده؛ روایت روشن.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x402C",
+      "profile_id": "ruto",
+      "speaker_status": "ruto (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روتو A مصوب: شاهانه و پرتوقع با عاطفهٔ پنهان؛ پادشاه زورا/کپورا/ناوی/شیخ D مصوب بر اساس موقعیت؛ زورا و پژوهشگر طبق الگوی عمومی خوانده‌شده؛ روایت روشن.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x402D",
+      "profile_id": "zora-villagers",
+      "speaker_status": "zora-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روتو A مصوب: شاهانه و پرتوقع با عاطفهٔ پنهان؛ پادشاه زورا/کپورا/ناوی/شیخ D مصوب بر اساس موقعیت؛ زورا و پژوهشگر طبق الگوی عمومی خوانده‌شده؛ روایت روشن.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x402E",
+      "profile_id": "zora-villagers",
+      "speaker_status": "zora-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روتو A مصوب: شاهانه و پرتوقع با عاطفهٔ پنهان؛ پادشاه زورا/کپورا/ناوی/شیخ D مصوب بر اساس موقعیت؛ زورا و پژوهشگر طبق الگوی عمومی خوانده‌شده؛ روایت روشن.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x402F",
+      "profile_id": "zora-villagers",
+      "speaker_status": "zora-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روتو A مصوب: شاهانه و پرتوقع با عاطفهٔ پنهان؛ پادشاه زورا/کپورا/ناوی/شیخ D مصوب بر اساس موقعیت؛ زورا و پژوهشگر طبق الگوی عمومی خوانده‌شده؛ روایت روشن.",
+      "text_fragment_count": 11,
+      "status": "draft"
+    },
+    {
+      "id": "0x4030",
+      "profile_id": "lake-scientist",
+      "speaker_status": "lake-scientist (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روتو A مصوب: شاهانه و پرتوقع با عاطفهٔ پنهان؛ پادشاه زورا/کپورا/ناوی/شیخ D مصوب بر اساس موقعیت؛ زورا و پژوهشگر طبق الگوی عمومی خوانده‌شده؛ روایت روشن.",
+      "text_fragment_count": 10,
+      "status": "draft"
+    },
+    {
+      "id": "0x4031",
+      "profile_id": "kaepora-gaebora",
+      "speaker_status": "kaepora-gaebora (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روتو A مصوب: شاهانه و پرتوقع با عاطفهٔ پنهان؛ پادشاه زورا/کپورا/ناوی/شیخ D مصوب بر اساس موقعیت؛ زورا و پژوهشگر طبق الگوی عمومی خوانده‌شده؛ روایت روشن.",
+      "text_fragment_count": 18,
+      "status": "draft"
+    },
+    {
+      "id": "0x4032",
+      "profile_id": "zora-villagers",
+      "speaker_status": "zora-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روتو A مصوب: شاهانه و پرتوقع با عاطفهٔ پنهان؛ پادشاه زورا/کپورا/ناوی/شیخ D مصوب بر اساس موقعیت؛ زورا و پژوهشگر طبق الگوی عمومی خوانده‌شده؛ روایت روشن.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x4033",
+      "profile_id": "navi",
+      "speaker_status": "navi (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روتو A مصوب: شاهانه و پرتوقع با عاطفهٔ پنهان؛ پادشاه زورا/کپورا/ناوی/شیخ D مصوب بر اساس موقعیت؛ زورا و پژوهشگر طبق الگوی عمومی خوانده‌شده؛ روایت روشن.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x4034",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "روایت دریافت گوهر/هشدار سیستم.",
+      "applied_tone_fa": "روتو A مصوب: شاهانه و پرتوقع با عاطفهٔ پنهان؛ پادشاه زورا/کپورا/ناوی/شیخ D مصوب بر اساس موقعیت؛ زورا و پژوهشگر طبق الگوی عمومی خوانده‌شده؛ روایت روشن.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x4035",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "روایت دریافت گوهر/هشدار سیستم.",
+      "applied_tone_fa": "روتو A مصوب: شاهانه و پرتوقع با عاطفهٔ پنهان؛ پادشاه زورا/کپورا/ناوی/شیخ D مصوب بر اساس موقعیت؛ زورا و پژوهشگر طبق الگوی عمومی خوانده‌شده؛ روایت روشن.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x4036",
+      "profile_id": "sheik",
+      "speaker_status": "sheik (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روتو A مصوب: شاهانه و پرتوقع با عاطفهٔ پنهان؛ پادشاه زورا/کپورا/ناوی/شیخ D مصوب بر اساس موقعیت؛ زورا و پژوهشگر طبق الگوی عمومی خوانده‌شده؛ روایت روشن.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x4037",
+      "profile_id": "sheik",
+      "speaker_status": "sheik (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روتو A مصوب: شاهانه و پرتوقع با عاطفهٔ پنهان؛ پادشاه زورا/کپورا/ناوی/شیخ D مصوب بر اساس موقعیت؛ زورا و پژوهشگر طبق الگوی عمومی خوانده‌شده؛ روایت روشن.",
+      "text_fragment_count": 11,
+      "status": "draft"
+    },
+    {
+      "id": "0x4038",
+      "profile_id": "sheik",
+      "speaker_status": "sheik (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روتو A مصوب: شاهانه و پرتوقع با عاطفهٔ پنهان؛ پادشاه زورا/کپورا/ناوی/شیخ D مصوب بر اساس موقعیت؛ زورا و پژوهشگر طبق الگوی عمومی خوانده‌شده؛ روایت روشن.",
+      "text_fragment_count": 10,
+      "status": "draft"
+    },
+    {
+      "id": "0x4039",
+      "profile_id": "sheik",
+      "speaker_status": "sheik (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روتو A مصوب: شاهانه و پرتوقع با عاطفهٔ پنهان؛ پادشاه زورا/کپورا/ناوی/شیخ D مصوب بر اساس موقعیت؛ زورا و پژوهشگر طبق الگوی عمومی خوانده‌شده؛ روایت روشن.",
+      "text_fragment_count": 12,
+      "status": "draft"
+    }
+  ],
+  "final_assistant_checks": {
+    "agent_review_sha256": "ea5a8286f72294fb441af109b69a5951d27fd63310a72f3332b0fccfc7c6a12e",
+    "source_structure": "passed",
+    "fixed_digit_sequence": "passed",
+    "word_lint": "passed",
+    "inline_word_boundaries": "passed",
+    "nonprose_ids": [],
+    "human_approved": false,
+    "font_fit": "not-run; no private/font.json",
+    "in_game": "not-run"
+  },
+  "notes_fa": []
+}
