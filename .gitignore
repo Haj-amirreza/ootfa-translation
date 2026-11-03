@@ -3,3 +3,5 @@ private/
 *.n64
 *.v64
 *.bin
+__pycache__/
+*.py[cod]
