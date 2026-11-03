@@ -1,0 +1,313 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/session5x-34-70ad-70cc.json",
+  "translation_sha256": "e64f15b651b460bde155af61f95ca05112c17b4910c36ddb54a3c37364534935",
+  "scope_fa": "بازبینی و بازنویسی از پیش‌نویس قدیمی با مقابلهٔ تک‌تک پیام‌ها و کنترل‌ها با منبع؛ تعویض اصطلاح به‌تنهایی پذیرش نیست.",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x70AD",
+      "profile_id": "narration",
+      "speaker_status": "راهنمای منو/برچسب کالا",
+      "speaker_evidence_fa": "منوها از ساختار و گوینده از محتوای صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روشن و خنثی؛ قیمت/رایگان‌بودن و ترتیب گزینه‌ها ثابت",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x70AE",
+      "profile_id": "happy-mask-salesman",
+      "speaker_status": "نقاب‌فروش شادمان؛ استنباطی",
+      "speaker_evidence_fa": "منوها از ساختار و گوینده از محتوای صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "شاد و تشویق‌کننده؛ رازآمیز فقط درتوضیح نقاب حقیقت مطابق D",
+      "text_fragment_count": 11,
+      "status": "draft"
+    },
+    {
+      "id": "0x70AF",
+      "profile_id": "narration",
+      "speaker_status": "راهنمای منو/برچسب کالا",
+      "speaker_evidence_fa": "منوها از ساختار و گوینده از محتوای صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روشن و خنثی؛ قیمت/رایگان‌بودن و ترتیب گزینه‌ها ثابت",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x70B0",
+      "profile_id": "narration",
+      "speaker_status": "راهنمای منو/برچسب کالا",
+      "speaker_evidence_fa": "منوها از ساختار و گوینده از محتوای صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روشن و خنثی؛ قیمت/رایگان‌بودن و ترتیب گزینه‌ها ثابت",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x70B1",
+      "profile_id": "narration",
+      "speaker_status": "راهنمای منو/برچسب کالا",
+      "speaker_evidence_fa": "منوها از ساختار و گوینده از محتوای صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روشن و خنثی؛ قیمت/رایگان‌بودن و ترتیب گزینه‌ها ثابت",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x70B2",
+      "profile_id": "narration",
+      "speaker_status": "راهنمای منو/برچسب کالا",
+      "speaker_evidence_fa": "منوها از ساختار و گوینده از محتوای صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روشن و خنثی؛ قیمت/رایگان‌بودن و ترتیب گزینه‌ها ثابت",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x70B3",
+      "profile_id": "narration",
+      "speaker_status": "راهنمای منو/برچسب کالا",
+      "speaker_evidence_fa": "منوها از ساختار و گوینده از محتوای صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روشن و خنثی؛ قیمت/رایگان‌بودن و ترتیب گزینه‌ها ثابت",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x70B4",
+      "profile_id": "narration",
+      "speaker_status": "راهنمای منو/برچسب کالا",
+      "speaker_evidence_fa": "منوها از ساختار و گوینده از محتوای صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روشن و خنثی؛ قیمت/رایگان‌بودن و ترتیب گزینه‌ها ثابت",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x70B5",
+      "profile_id": "narration",
+      "speaker_status": "راهنمای منو/برچسب کالا",
+      "speaker_evidence_fa": "منوها از ساختار و گوینده از محتوای صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روشن و خنثی؛ قیمت/رایگان‌بودن و ترتیب گزینه‌ها ثابت",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x70B6",
+      "profile_id": "narration",
+      "speaker_status": "راهنمای منو/برچسب کالا",
+      "speaker_evidence_fa": "منوها از ساختار و گوینده از محتوای صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روشن و خنثی؛ قیمت/رایگان‌بودن و ترتیب گزینه‌ها ثابت",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x70B7",
+      "profile_id": "narration",
+      "speaker_status": "راهنمای منو/برچسب کالا",
+      "speaker_evidence_fa": "منوها از ساختار و گوینده از محتوای صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روشن و خنثی؛ قیمت/رایگان‌بودن و ترتیب گزینه‌ها ثابت",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x70B8",
+      "profile_id": "narration",
+      "speaker_status": "راهنمای منو/برچسب کالا",
+      "speaker_evidence_fa": "منوها از ساختار و گوینده از محتوای صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روشن و خنثی؛ قیمت/رایگان‌بودن و ترتیب گزینه‌ها ثابت",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x70B9",
+      "profile_id": "narration",
+      "speaker_status": "راهنمای منو/برچسب کالا",
+      "speaker_evidence_fa": "منوها از ساختار و گوینده از محتوای صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روشن و خنثی؛ قیمت/رایگان‌بودن و ترتیب گزینه‌ها ثابت",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x70BA",
+      "profile_id": "narration",
+      "speaker_status": "راهنمای منو/برچسب کالا",
+      "speaker_evidence_fa": "منوها از ساختار و گوینده از محتوای صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روشن و خنثی؛ قیمت/رایگان‌بودن و ترتیب گزینه‌ها ثابت",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x70BB",
+      "profile_id": "narration",
+      "speaker_status": "راهنمای منو/برچسب کالا",
+      "speaker_evidence_fa": "منوها از ساختار و گوینده از محتوای صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روشن و خنثی؛ قیمت/رایگان‌بودن و ترتیب گزینه‌ها ثابت",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x70BC",
+      "profile_id": "narration",
+      "speaker_status": "راهنمای منو/برچسب کالا",
+      "speaker_evidence_fa": "منوها از ساختار و گوینده از محتوای صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روشن و خنثی؛ قیمت/رایگان‌بودن و ترتیب گزینه‌ها ثابت",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x70BD",
+      "profile_id": "narration",
+      "speaker_status": "راهنمای منو/برچسب کالا",
+      "speaker_evidence_fa": "منوها از ساختار و گوینده از محتوای صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روشن و خنثی؛ قیمت/رایگان‌بودن و ترتیب گزینه‌ها ثابت",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x70BE",
+      "profile_id": "narration",
+      "speaker_status": "راهنمای منو/برچسب کالا",
+      "speaker_evidence_fa": "منوها از ساختار و گوینده از محتوای صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روشن و خنثی؛ قیمت/رایگان‌بودن و ترتیب گزینه‌ها ثابت",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x70BF",
+      "profile_id": "narration",
+      "speaker_status": "راهنمای منو/برچسب کالا",
+      "speaker_evidence_fa": "منوها از ساختار و گوینده از محتوای صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روشن و خنثی؛ قیمت/رایگان‌بودن و ترتیب گزینه‌ها ثابت",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x70C0",
+      "profile_id": "narration",
+      "speaker_status": "راهنمای منو/برچسب کالا",
+      "speaker_evidence_fa": "منوها از ساختار و گوینده از محتوای صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روشن و خنثی؛ قیمت/رایگان‌بودن و ترتیب گزینه‌ها ثابت",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x70C1",
+      "profile_id": "narration",
+      "speaker_status": "راهنمای منو/برچسب کالا",
+      "speaker_evidence_fa": "منوها از ساختار و گوینده از محتوای صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روشن و خنثی؛ قیمت/رایگان‌بودن و ترتیب گزینه‌ها ثابت",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x70C2",
+      "profile_id": "narration",
+      "speaker_status": "راهنمای منو/برچسب کالا",
+      "speaker_evidence_fa": "منوها از ساختار و گوینده از محتوای صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روشن و خنثی؛ قیمت/رایگان‌بودن و ترتیب گزینه‌ها ثابت",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x70C3",
+      "profile_id": "narration",
+      "speaker_status": "راهنمای منو/برچسب کالا",
+      "speaker_evidence_fa": "منوها از ساختار و گوینده از محتوای صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روشن و خنثی؛ قیمت/رایگان‌بودن و ترتیب گزینه‌ها ثابت",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x70C4",
+      "profile_id": "happy-mask-salesman",
+      "speaker_status": "نقاب‌فروش شادمان؛ استنباطی",
+      "speaker_evidence_fa": "منوها از ساختار و گوینده از محتوای صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "شاد و تشویق‌کننده؛ رازآمیز فقط درتوضیح نقاب حقیقت مطابق D",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x70C5",
+      "profile_id": "happy-mask-salesman",
+      "speaker_status": "نقاب‌فروش شادمان؛ استنباطی",
+      "speaker_evidence_fa": "منوها از ساختار و گوینده از محتوای صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "شاد و تشویق‌کننده؛ رازآمیز فقط درتوضیح نقاب حقیقت مطابق D",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x70C6",
+      "profile_id": "happy-mask-salesman",
+      "speaker_status": "نقاب‌فروش شادمان؛ استنباطی",
+      "speaker_evidence_fa": "منوها از ساختار و گوینده از محتوای صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "شاد و تشویق‌کننده؛ رازآمیز فقط درتوضیح نقاب حقیقت مطابق D",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x70C7",
+      "profile_id": "happy-mask-salesman",
+      "speaker_status": "نقاب‌فروش شادمان؛ استنباطی",
+      "speaker_evidence_fa": "منوها از ساختار و گوینده از محتوای صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "شاد و تشویق‌کننده؛ رازآمیز فقط درتوضیح نقاب حقیقت مطابق D",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x70C8",
+      "profile_id": "ganondorf",
+      "speaker_status": "گانون‌دورف؛ استنباطی",
+      "speaker_evidence_fa": "منوها از ساختار و گوینده از محتوای صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "فرمانروایانه و تمسخرآمیز؛ محاورهٔ کنترل‌شده مطابق سبک مصوب اصلاح‌شده",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x70C9",
+      "profile_id": "ganondorf",
+      "speaker_status": "گانون‌دورف؛ استنباطی",
+      "speaker_evidence_fa": "منوها از ساختار و گوینده از محتوای صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "فرمانروایانه و تمسخرآمیز؛ محاورهٔ کنترل‌شده مطابق سبک مصوب اصلاح‌شده",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x70CA",
+      "profile_id": "ganondorf",
+      "speaker_status": "گانون‌دورف؛ استنباطی",
+      "speaker_evidence_fa": "منوها از ساختار و گوینده از محتوای صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "فرمانروایانه و تمسخرآمیز؛ محاورهٔ کنترل‌شده مطابق سبک مصوب اصلاح‌شده",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x70CB",
+      "profile_id": "ganondorf",
+      "speaker_status": "گانون‌دورف؛ استنباطی",
+      "speaker_evidence_fa": "منوها از ساختار و گوینده از محتوای صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "فرمانروایانه و تمسخرآمیز؛ محاورهٔ کنترل‌شده مطابق سبک مصوب اصلاح‌شده",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x70CC",
+      "profile_id": "ganondorf",
+      "speaker_status": "گانون‌دورف؛ استنباطی",
+      "speaker_evidence_fa": "منوها از ساختار و گوینده از محتوای صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "فرمانروایانه و تمسخرآمیز؛ محاورهٔ کنترل‌شده مطابق سبک مصوب اصلاح‌شده",
+      "text_fragment_count": 2,
+      "status": "draft"
+    }
+  ],
+  "final_assistant_checks": {
+    "agent_review_sha256": "fcc32633e29fe654ccc37997a68e6f4f8f706e703eacd002c1100c132cd1ef29",
+    "source_structure": "passed",
+    "fixed_digit_sequence": "passed",
+    "word_lint": "passed",
+    "inline_word_boundaries": "passed",
+    "nonprose_ids": [],
+    "human_approved": false,
+    "font_fit": "not-run; no private/font.json",
+    "in_game": "not-run"
+  },
+  "notes_fa": [
+    "UNREVIEWED SEED ONLY. Prepared and displayed but not source-reviewed or accepted. Work stopped on root instruction reducing scope; do not publish or mark ready."
+  ]
+}

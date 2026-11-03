@@ -6,8 +6,8 @@
   "reduced_goal_ids": 864,
   "original_remaining": 1317,
   "published_new_ids": 288,
-  "published_coverage": 1762,
-  "remaining_active_ids": 352,
+  "published_coverage": 1794,
+  "remaining_active_ids": 320,
   "ready_for_root_review_ids": 736,
   "unreviewed_seed_ids": 192,
   "not_started_ids": 101,
@@ -1141,13 +1141,15 @@
         "0x70CB",
         "0x70CC"
       ],
-      "status": "unreviewed_legacy_seed",
+      "status": "accepted_into_active_draft",
       "file": "pending/session5x/draft-34.json",
       "sha256": "a1f820a148d3c04c2eb2aeba05e106d8457e926b3b568e31761f5afbb24e2762",
       "structural_validation": "passed",
       "human_approved": false,
       "fit_tested": false,
-      "in_rom": false
+      "in_rom": false,
+      "active_file": "translations/session5x-34-70ad-70cc.json",
+      "active_sha256": "e64f15b651b460bde155af61f95ca05112c17b4910c36ddb54a3c37364534935"
     },
     {
       "batch": 35,
