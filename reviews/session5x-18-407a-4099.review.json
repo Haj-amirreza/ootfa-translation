@@ -1,0 +1,316 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/session5x-18-407a-4099.json",
+  "translation_sha256": "11182b24e713e9ab5fc44a8095d4c7de1933077d5a9109c2081df3dcdeb3e0fa",
+  "scope_fa": "بازبینی و بازنویسی از پیش‌نویس قدیمی با مقابلهٔ تک‌تک پیام‌ها و کنترل‌ها با منبع؛ تعویض اصطلاح به‌تنهایی پذیرش نیست.",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x407A",
+      "profile_id": "pierre",
+      "speaker_status": "پی‌یر (استنباط ادامهٔ بافت)",
+      "speaker_evidence_fa": "ادامهٔ واکنش موسیقی مترسک پس از معرفی Pierre در 4076.",
+      "applied_tone_fa": "سرزنده و خودمانی.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x407B",
+      "profile_id": "fishing-hole-man",
+      "speaker_status": "صاحب ماهیگیری دریاچه (استنباطی)",
+      "speaker_evidence_fa": "هزینه و قوانین ماهیگیری، وزن زندهٔ صید و گفتار صاحب برکه؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، پرشور در صید بزرگ و دقیق در آموزش؛ تکیه‌کلام جدی می‌گم حفظ شد.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x407C",
+      "profile_id": "fishing-hole-man",
+      "speaker_status": "صاحب ماهیگیری دریاچه (استنباطی)",
+      "speaker_evidence_fa": "هزینه و قوانین ماهیگیری، وزن زندهٔ صید و گفتار صاحب برکه؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، پرشور در صید بزرگ و دقیق در آموزش؛ تکیه‌کلام جدی می‌گم حفظ شد.",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x407D",
+      "profile_id": "fishing-hole-man",
+      "speaker_status": "صاحب ماهیگیری دریاچه (استنباطی)",
+      "speaker_evidence_fa": "هزینه و قوانین ماهیگیری، وزن زندهٔ صید و گفتار صاحب برکه؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، پرشور در صید بزرگ و دقیق در آموزش؛ تکیه‌کلام جدی می‌گم حفظ شد.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x407E",
+      "profile_id": "fishing-hole-man",
+      "speaker_status": "صاحب ماهیگیری دریاچه (استنباطی)",
+      "speaker_evidence_fa": "هزینه و قوانین ماهیگیری، وزن زندهٔ صید و گفتار صاحب برکه؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، پرشور در صید بزرگ و دقیق در آموزش؛ تکیه‌کلام جدی می‌گم حفظ شد.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x407F",
+      "profile_id": "fishing-hole-man",
+      "speaker_status": "صاحب ماهیگیری دریاچه (استنباطی)",
+      "speaker_evidence_fa": "هزینه و قوانین ماهیگیری، وزن زندهٔ صید و گفتار صاحب برکه؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، پرشور در صید بزرگ و دقیق در آموزش؛ تکیه‌کلام جدی می‌گم حفظ شد.",
+      "text_fragment_count": 31,
+      "status": "draft"
+    },
+    {
+      "id": "0x4080",
+      "profile_id": "fishing-hole-man",
+      "speaker_status": "صاحب ماهیگیری دریاچه (استنباطی)",
+      "speaker_evidence_fa": "هزینه و قوانین ماهیگیری، وزن زندهٔ صید و گفتار صاحب برکه؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، پرشور در صید بزرگ و دقیق در آموزش؛ تکیه‌کلام جدی می‌گم حفظ شد.",
+      "text_fragment_count": 11,
+      "status": "draft"
+    },
+    {
+      "id": "0x4081",
+      "profile_id": "fishing-hole-man",
+      "speaker_status": "صاحب ماهیگیری دریاچه (استنباطی)",
+      "speaker_evidence_fa": "هزینه و قوانین ماهیگیری، وزن زندهٔ صید و گفتار صاحب برکه؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، پرشور در صید بزرگ و دقیق در آموزش؛ تکیه‌کلام جدی می‌گم حفظ شد.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x4082",
+      "profile_id": "fishing-hole-man",
+      "speaker_status": "صاحب ماهیگیری دریاچه (استنباطی)",
+      "speaker_evidence_fa": "هزینه و قوانین ماهیگیری، وزن زندهٔ صید و گفتار صاحب برکه؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، پرشور در صید بزرگ و دقیق در آموزش؛ تکیه‌کلام جدی می‌گم حفظ شد.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x4083",
+      "profile_id": "fishing-hole-man",
+      "speaker_status": "صاحب ماهیگیری دریاچه (استنباطی)",
+      "speaker_evidence_fa": "هزینه و قوانین ماهیگیری، وزن زندهٔ صید و گفتار صاحب برکه؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، پرشور در صید بزرگ و دقیق در آموزش؛ تکیه‌کلام جدی می‌گم حفظ شد.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x4084",
+      "profile_id": "fishing-hole-man",
+      "speaker_status": "صاحب ماهیگیری دریاچه (استنباطی)",
+      "speaker_evidence_fa": "هزینه و قوانین ماهیگیری، وزن زندهٔ صید و گفتار صاحب برکه؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، پرشور در صید بزرگ و دقیق در آموزش؛ تکیه‌کلام جدی می‌گم حفظ شد.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x4085",
+      "profile_id": "fishing-hole-man",
+      "speaker_status": "صاحب ماهیگیری دریاچه (استنباطی)",
+      "speaker_evidence_fa": "هزینه و قوانین ماهیگیری، وزن زندهٔ صید و گفتار صاحب برکه؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، پرشور در صید بزرگ و دقیق در آموزش؛ تکیه‌کلام جدی می‌گم حفظ شد.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x4086",
+      "profile_id": "fishing-hole-man",
+      "speaker_status": "صاحب ماهیگیری دریاچه (استنباطی)",
+      "speaker_evidence_fa": "هزینه و قوانین ماهیگیری، وزن زندهٔ صید و گفتار صاحب برکه؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، پرشور در صید بزرگ و دقیق در آموزش؛ تکیه‌کلام جدی می‌گم حفظ شد.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x4087",
+      "profile_id": "fishing-hole-man",
+      "speaker_status": "صاحب ماهیگیری دریاچه (استنباطی)",
+      "speaker_evidence_fa": "هزینه و قوانین ماهیگیری، وزن زندهٔ صید و گفتار صاحب برکه؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، پرشور در صید بزرگ و دقیق در آموزش؛ تکیه‌کلام جدی می‌گم حفظ شد.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x4088",
+      "profile_id": "fishing-hole-man",
+      "speaker_status": "صاحب ماهیگیری دریاچه (استنباطی)",
+      "speaker_evidence_fa": "هزینه و قوانین ماهیگیری، وزن زندهٔ صید و گفتار صاحب برکه؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، پرشور در صید بزرگ و دقیق در آموزش؛ تکیه‌کلام جدی می‌گم حفظ شد.",
+      "text_fragment_count": 9,
+      "status": "draft"
+    },
+    {
+      "id": "0x4089",
+      "profile_id": "narration",
+      "speaker_status": "تابلوی رکورد/قوانین",
+      "speaker_evidence_fa": "ساختار رکورد و فهرست شماره‌دار قوانین؛ متن سیستمی/تابلو.",
+      "applied_tone_fa": "روشن و خنثی، خطاب قوانین رسمی.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x408A",
+      "profile_id": "fishing-hole-man",
+      "speaker_status": "صاحب ماهیگیری دریاچه (استنباطی)",
+      "speaker_evidence_fa": "هزینه و قوانین ماهیگیری، وزن زندهٔ صید و گفتار صاحب برکه؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، پرشور در صید بزرگ و دقیق در آموزش؛ تکیه‌کلام جدی می‌گم حفظ شد.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x408B",
+      "profile_id": "fishing-hole-man",
+      "speaker_status": "صاحب ماهیگیری دریاچه (استنباطی)",
+      "speaker_evidence_fa": "هزینه و قوانین ماهیگیری، وزن زندهٔ صید و گفتار صاحب برکه؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، پرشور در صید بزرگ و دقیق در آموزش؛ تکیه‌کلام جدی می‌گم حفظ شد.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x408C",
+      "profile_id": "fishing-hole-man",
+      "speaker_status": "صاحب ماهیگیری دریاچه (استنباطی)",
+      "speaker_evidence_fa": "هزینه و قوانین ماهیگیری، وزن زندهٔ صید و گفتار صاحب برکه؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، پرشور در صید بزرگ و دقیق در آموزش؛ تکیه‌کلام جدی می‌گم حفظ شد.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x408D",
+      "profile_id": "fishing-hole-man",
+      "speaker_status": "صاحب ماهیگیری دریاچه (استنباطی)",
+      "speaker_evidence_fa": "هزینه و قوانین ماهیگیری، وزن زندهٔ صید و گفتار صاحب برکه؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، پرشور در صید بزرگ و دقیق در آموزش؛ تکیه‌کلام جدی می‌گم حفظ شد.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x408E",
+      "profile_id": "fishing-hole-man",
+      "speaker_status": "صاحب ماهیگیری دریاچه (استنباطی)",
+      "speaker_evidence_fa": "هزینه و قوانین ماهیگیری، وزن زندهٔ صید و گفتار صاحب برکه؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، پرشور در صید بزرگ و دقیق در آموزش؛ تکیه‌کلام جدی می‌گم حفظ شد.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x408F",
+      "profile_id": "fishing-hole-man",
+      "speaker_status": "صاحب ماهیگیری دریاچه (استنباطی)",
+      "speaker_evidence_fa": "هزینه و قوانین ماهیگیری، وزن زندهٔ صید و گفتار صاحب برکه؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، پرشور در صید بزرگ و دقیق در آموزش؛ تکیه‌کلام جدی می‌گم حفظ شد.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x4090",
+      "profile_id": "narration",
+      "speaker_status": "تابلوی رکورد/قوانین",
+      "speaker_evidence_fa": "ساختار رکورد و فهرست شماره‌دار قوانین؛ متن سیستمی/تابلو.",
+      "applied_tone_fa": "روشن و خنثی، خطاب قوانین رسمی.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x4091",
+      "profile_id": "fishing-hole-man",
+      "speaker_status": "صاحب ماهیگیری دریاچه (استنباطی)",
+      "speaker_evidence_fa": "هزینه و قوانین ماهیگیری، وزن زندهٔ صید و گفتار صاحب برکه؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، پرشور در صید بزرگ و دقیق در آموزش؛ تکیه‌کلام جدی می‌گم حفظ شد.",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x4092",
+      "profile_id": "fishing-hole-man",
+      "speaker_status": "صاحب ماهیگیری دریاچه (استنباطی)",
+      "speaker_evidence_fa": "هزینه و قوانین ماهیگیری، وزن زندهٔ صید و گفتار صاحب برکه؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، پرشور در صید بزرگ و دقیق در آموزش؛ تکیه‌کلام جدی می‌گم حفظ شد.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x4093",
+      "profile_id": "fishing-hole-man",
+      "speaker_status": "صاحب ماهیگیری دریاچه (استنباطی)",
+      "speaker_evidence_fa": "هزینه و قوانین ماهیگیری، وزن زندهٔ صید و گفتار صاحب برکه؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، پرشور در صید بزرگ و دقیق در آموزش؛ تکیه‌کلام جدی می‌گم حفظ شد.",
+      "text_fragment_count": 15,
+      "status": "draft"
+    },
+    {
+      "id": "0x4094",
+      "profile_id": "fishing-hole-man",
+      "speaker_status": "صاحب ماهیگیری دریاچه (استنباطی)",
+      "speaker_evidence_fa": "هزینه و قوانین ماهیگیری، وزن زندهٔ صید و گفتار صاحب برکه؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، پرشور در صید بزرگ و دقیق در آموزش؛ تکیه‌کلام جدی می‌گم حفظ شد.",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x4095",
+      "profile_id": "fishing-hole-man",
+      "speaker_status": "صاحب ماهیگیری دریاچه (استنباطی)",
+      "speaker_evidence_fa": "هزینه و قوانین ماهیگیری، وزن زندهٔ صید و گفتار صاحب برکه؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، پرشور در صید بزرگ و دقیق در آموزش؛ تکیه‌کلام جدی می‌گم حفظ شد.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x4096",
+      "profile_id": "fishing-hole-man",
+      "speaker_status": "صاحب ماهیگیری دریاچه (استنباطی)",
+      "speaker_evidence_fa": "هزینه و قوانین ماهیگیری، وزن زندهٔ صید و گفتار صاحب برکه؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، پرشور در صید بزرگ و دقیق در آموزش؛ تکیه‌کلام جدی می‌گم حفظ شد.",
+      "text_fragment_count": 11,
+      "status": "draft"
+    },
+    {
+      "id": "0x4097",
+      "profile_id": "fishing-hole-man",
+      "speaker_status": "صاحب ماهیگیری دریاچه (استنباطی)",
+      "speaker_evidence_fa": "هزینه و قوانین ماهیگیری، وزن زندهٔ صید و گفتار صاحب برکه؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، پرشور در صید بزرگ و دقیق در آموزش؛ تکیه‌کلام جدی می‌گم حفظ شد.",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x4098",
+      "profile_id": "fishing-hole-man",
+      "speaker_status": "صاحب ماهیگیری دریاچه (استنباطی)",
+      "speaker_evidence_fa": "هزینه و قوانین ماهیگیری، وزن زندهٔ صید و گفتار صاحب برکه؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، پرشور در صید بزرگ و دقیق در آموزش؛ تکیه‌کلام جدی می‌گم حفظ شد.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x4099",
+      "profile_id": "fishing-hole-man",
+      "speaker_status": "صاحب ماهیگیری دریاچه (استنباطی)",
+      "speaker_evidence_fa": "هزینه و قوانین ماهیگیری، وزن زندهٔ صید و گفتار صاحب برکه؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، پرشور در صید بزرگ و دقیق در آموزش؛ تکیه‌کلام جدی می‌گم حفظ شد.",
+      "text_fragment_count": 8,
+      "status": "draft"
+    }
+  ],
+  "final_assistant_checks": {
+    "agent_review_sha256": "8d4d8af8dcf23a7ae4a29927cff2cded3e1c9077f1c13adefedafc6b2c3a4e3a",
+    "source_structure": "passed",
+    "fixed_digit_sequence": "passed",
+    "word_lint": "passed",
+    "inline_word_boundaries": "passed",
+    "nonprose_ids": [],
+    "human_approved": false,
+    "font_fit": "not-run; no private/font.json",
+    "in_game": "not-run"
+  },
+  "notes_fa": [
+    "مرجع ثابت cb61ded3cafe9784c5122bc0a3f21c37a42ecf88؛ پرونده‌های fishing-hole-man و pierre خوانده شدند؛ هر دو الگوی عمومی و فاقد تصویب مستقل‌اند.",
+    "۳۲ پیام کامل با کنترل‌ها مقابله شدند؛ وزن‌های FISH_INFO زنده، NAME، دکمه‌ها و ترتیب انتخاب‌ها عیناً در اسکلت منبع باقی‌اند.",
+    "Rumble Pak آوانویسی توصیفی رامبل پک است؛ طعمهٔ غرق‌شونده اصطلاح توصیفی است. رکورد و قوانین با narration ثبت شدند.",
+    "فونت موجود نیست؛ سنجش عرض/بازی/تأیید انسانی انجام نشده است."
+  ]
+}
