@@ -1,0 +1,317 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/session5x-37-710d-712c.json",
+  "translation_sha256": "76a5821ea29b377a51df65facbc5ca5f694888ca36dba9b71dca869106e3b37a",
+  "scope_fa": "بازبینی و بازنویسی از پیش‌نویس قدیمی با مقابلهٔ تک‌تک پیام‌ها و کنترل‌ها با منبع؛ تعویض اصطلاح به‌تنهایی پذیرش نیست.",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x710D",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش به نقاب یا گفتار کوتاه روزمره؛ متن هویت دقیق بازیگر را تعیین نمی‌کند.",
+      "applied_tone_fa": "محاورهٔ طبیعی و کوتاه؛ میزان ترس، بی‌حوصلگی یا تعجب طبق متن.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x710E",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش به نقاب یا گفتار کوتاه روزمره؛ متن هویت دقیق بازیگر را تعیین نمی‌کند.",
+      "applied_tone_fa": "محاورهٔ طبیعی و کوتاه؛ میزان ترس، بی‌حوصلگی یا تعجب طبق متن.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x710F",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش به نقاب یا گفتار کوتاه روزمره؛ متن هویت دقیق بازیگر را تعیین نمی‌کند.",
+      "applied_tone_fa": "محاورهٔ طبیعی و کوتاه؛ میزان ترس، بی‌حوصلگی یا تعجب طبق متن.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7110",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش به نقاب یا گفتار کوتاه روزمره؛ متن هویت دقیق بازیگر را تعیین نمی‌کند.",
+      "applied_tone_fa": "محاورهٔ طبیعی و کوتاه؛ میزان ترس، بی‌حوصلگی یا تعجب طبق متن.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x7111",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش به نقاب یا گفتار کوتاه روزمره؛ متن هویت دقیق بازیگر را تعیین نمی‌کند.",
+      "applied_tone_fa": "محاورهٔ طبیعی و کوتاه؛ میزان ترس، بی‌حوصلگی یا تعجب طبق متن.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7112",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش به نقاب یا گفتار کوتاه روزمره؛ متن هویت دقیق بازیگر را تعیین نمی‌کند.",
+      "applied_tone_fa": "محاورهٔ طبیعی و کوتاه؛ میزان ترس، بی‌حوصلگی یا تعجب طبق متن.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x7113",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش به نقاب یا گفتار کوتاه روزمره؛ متن هویت دقیق بازیگر را تعیین نمی‌کند.",
+      "applied_tone_fa": "محاورهٔ طبیعی و کوتاه؛ میزان ترس، بی‌حوصلگی یا تعجب طبق متن.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x7114",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش به نقاب یا گفتار کوتاه روزمره؛ متن هویت دقیق بازیگر را تعیین نمی‌کند.",
+      "applied_tone_fa": "محاورهٔ طبیعی و کوتاه؛ میزان ترس، بی‌حوصلگی یا تعجب طبق متن.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x7115",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش به نقاب یا گفتار کوتاه روزمره؛ متن هویت دقیق بازیگر را تعیین نمی‌کند.",
+      "applied_tone_fa": "محاورهٔ طبیعی و کوتاه؛ میزان ترس، بی‌حوصلگی یا تعجب طبق متن.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x7116",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش به نقاب یا گفتار کوتاه روزمره؛ متن هویت دقیق بازیگر را تعیین نمی‌کند.",
+      "applied_tone_fa": "محاورهٔ طبیعی و کوتاه؛ میزان ترس، بی‌حوصلگی یا تعجب طبق متن.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x7117",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش به نقاب یا گفتار کوتاه روزمره؛ متن هویت دقیق بازیگر را تعیین نمی‌کند.",
+      "applied_tone_fa": "محاورهٔ طبیعی و کوتاه؛ میزان ترس، بی‌حوصلگی یا تعجب طبق متن.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x7118",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش به نقاب یا گفتار کوتاه روزمره؛ متن هویت دقیق بازیگر را تعیین نمی‌کند.",
+      "applied_tone_fa": "محاورهٔ طبیعی و کوتاه؛ میزان ترس، بی‌حوصلگی یا تعجب طبق متن.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x7119",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش به نقاب یا گفتار کوتاه روزمره؛ متن هویت دقیق بازیگر را تعیین نمی‌کند.",
+      "applied_tone_fa": "محاورهٔ طبیعی و کوتاه؛ میزان ترس، بی‌حوصلگی یا تعجب طبق متن.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x711A",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش به نقاب یا گفتار کوتاه روزمره؛ متن هویت دقیق بازیگر را تعیین نمی‌کند.",
+      "applied_tone_fa": "محاورهٔ طبیعی و کوتاه؛ میزان ترس، بی‌حوصلگی یا تعجب طبق متن.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x711B",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش به نقاب یا گفتار کوتاه روزمره؛ متن هویت دقیق بازیگر را تعیین نمی‌کند.",
+      "applied_tone_fa": "محاورهٔ طبیعی و کوتاه؛ میزان ترس، بی‌حوصلگی یا تعجب طبق متن.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x711C",
+      "profile_id": "dancing-couple",
+      "speaker_status": "احتمالاً یکی از زوج رقصنده؛ تأییدنشده",
+      "speaker_evidence_fa": "خطاب به محبوب، نخواستن نگاه به زن دیگر و دنیای خصوصی دونفره در توالی پیام‌ها؛ انتساب استنباطی است.",
+      "applied_tone_fa": "محاورهٔ عاشقانه و کمی بی‌حوصله در برابر مزاحمت، مطابق پروندهٔ عمومی زوج.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x711D",
+      "profile_id": "dancing-couple",
+      "speaker_status": "احتمالاً یکی از زوج رقصنده؛ تأییدنشده",
+      "speaker_evidence_fa": "خطاب به محبوب، نخواستن نگاه به زن دیگر و دنیای خصوصی دونفره در توالی پیام‌ها؛ انتساب استنباطی است.",
+      "applied_tone_fa": "محاورهٔ عاشقانه و کمی بی‌حوصله در برابر مزاحمت، مطابق پروندهٔ عمومی زوج.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x711E",
+      "profile_id": "dancing-couple",
+      "speaker_status": "احتمالاً یکی از زوج رقصنده؛ تأییدنشده",
+      "speaker_evidence_fa": "خطاب به محبوب، نخواستن نگاه به زن دیگر و دنیای خصوصی دونفره در توالی پیام‌ها؛ انتساب استنباطی است.",
+      "applied_tone_fa": "محاورهٔ عاشقانه و کمی بی‌حوصله در برابر مزاحمت، مطابق پروندهٔ عمومی زوج.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x711F",
+      "profile_id": "dancing-couple",
+      "speaker_status": "احتمالاً یکی از زوج رقصنده؛ تأییدنشده",
+      "speaker_evidence_fa": "خطاب به محبوب، نخواستن نگاه به زن دیگر و دنیای خصوصی دونفره در توالی پیام‌ها؛ انتساب استنباطی است.",
+      "applied_tone_fa": "محاورهٔ عاشقانه و کمی بی‌حوصله در برابر مزاحمت، مطابق پروندهٔ عمومی زوج.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7120",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش به نقاب یا گفتار کوتاه روزمره؛ متن هویت دقیق بازیگر را تعیین نمی‌کند.",
+      "applied_tone_fa": "محاورهٔ طبیعی و کوتاه؛ میزان ترس، بی‌حوصلگی یا تعجب طبق متن.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7121",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش به نقاب یا گفتار کوتاه روزمره؛ متن هویت دقیق بازیگر را تعیین نمی‌کند.",
+      "applied_tone_fa": "محاورهٔ طبیعی و کوتاه؛ میزان ترس، بی‌حوصلگی یا تعجب طبق متن.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x7122",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش به نقاب یا گفتار کوتاه روزمره؛ متن هویت دقیق بازیگر را تعیین نمی‌کند.",
+      "applied_tone_fa": "محاورهٔ طبیعی و کوتاه؛ میزان ترس، بی‌حوصلگی یا تعجب طبق متن.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x7123",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدای کودک (استنباط از توالی دیدار)",
+      "speaker_evidence_fa": "ترس از مرد قدرتمند و نابودی هایرول در ادامهٔ دیدار زلدا و نگاه به گانون‌دورف.",
+      "applied_tone_fa": "مستقیم، نگران و صمیمی، مطابق مرحلهٔ کودکیِ گزینهٔ مصوب D.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x7124",
+      "profile_id": "carpenters-boss",
+      "speaker_status": "احتمالاً رئیس نجاران؛ تأییدنشده",
+      "speaker_evidence_fa": "بدخلقی شغلی و تشخیص چوب مرغوب؛ توالی واکنش‌های نجاران، نگاشت actor مستقل بررسی نشده.",
+      "applied_tone_fa": "سرکارگر صریح و بدخلق با محاورهٔ ملایم؛ اهانت تنها در حد اصل.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x7125",
+      "profile_id": "carpenters-boss",
+      "speaker_status": "احتمالاً رئیس نجاران؛ تأییدنشده",
+      "speaker_evidence_fa": "بدخلقی شغلی و تشخیص چوب مرغوب؛ توالی واکنش‌های نجاران، نگاشت actor مستقل بررسی نشده.",
+      "applied_tone_fa": "سرکارگر صریح و بدخلق با محاورهٔ ملایم؛ اهانت تنها در حد اصل.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x7126",
+      "profile_id": "carpenters-boss",
+      "speaker_status": "احتمالاً رئیس نجاران؛ تأییدنشده",
+      "speaker_evidence_fa": "بدخلقی شغلی و تشخیص چوب مرغوب؛ توالی واکنش‌های نجاران، نگاشت actor مستقل بررسی نشده.",
+      "applied_tone_fa": "سرکارگر صریح و بدخلق با محاورهٔ ملایم؛ اهانت تنها در حد اصل.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x7127",
+      "profile_id": "carpenters-boss",
+      "speaker_status": "احتمالاً رئیس نجاران؛ تأییدنشده",
+      "speaker_evidence_fa": "بدخلقی شغلی و تشخیص چوب مرغوب؛ توالی واکنش‌های نجاران، نگاشت actor مستقل بررسی نشده.",
+      "applied_tone_fa": "سرکارگر صریح و بدخلق با محاورهٔ ملایم؛ اهانت تنها در حد اصل.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7128",
+      "profile_id": "carpenters",
+      "speaker_status": "احتمالاً نجار؛ تأییدنشده",
+      "speaker_evidence_fa": "رئیس، کم‌کاری و تراشیدن نقاب در توالی واکنش‌ها؛ حرفه از متن استنباط می‌شود.",
+      "applied_tone_fa": "خودمانی و شغلی؛ ترس یا اشتیاق فقط مطابق هر پیام.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7129",
+      "profile_id": "carpenters",
+      "speaker_status": "احتمالاً نجار؛ تأییدنشده",
+      "speaker_evidence_fa": "رئیس، کم‌کاری و تراشیدن نقاب در توالی واکنش‌ها؛ حرفه از متن استنباط می‌شود.",
+      "applied_tone_fa": "خودمانی و شغلی؛ ترس یا اشتیاق فقط مطابق هر پیام.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x712A",
+      "profile_id": "carpenters",
+      "speaker_status": "احتمالاً نجار؛ تأییدنشده",
+      "speaker_evidence_fa": "رئیس، کم‌کاری و تراشیدن نقاب در توالی واکنش‌ها؛ حرفه از متن استنباط می‌شود.",
+      "applied_tone_fa": "خودمانی و شغلی؛ ترس یا اشتیاق فقط مطابق هر پیام.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x712B",
+      "profile_id": "carpenters",
+      "speaker_status": "احتمالاً نجار؛ تأییدنشده",
+      "speaker_evidence_fa": "رئیس، کم‌کاری و تراشیدن نقاب در توالی واکنش‌ها؛ حرفه از متن استنباط می‌شود.",
+      "applied_tone_fa": "خودمانی و شغلی؛ ترس یا اشتیاق فقط مطابق هر پیام.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x712C",
+      "profile_id": "carpenters",
+      "speaker_status": "احتمالاً نجار؛ تأییدنشده",
+      "speaker_evidence_fa": "رئیس، کم‌کاری و تراشیدن نقاب در توالی واکنش‌ها؛ حرفه از متن استنباط می‌شود.",
+      "applied_tone_fa": "خودمانی و شغلی؛ ترس یا اشتیاق فقط مطابق هر پیام.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    }
+  ],
+  "final_assistant_checks": {
+    "agent_review_sha256": "e872a5bdfb2bd1b77b7200f57d3c9b653808988cf8e8d5b918d5433c0f658fa2",
+    "source_structure": "passed",
+    "fixed_digit_sequence": "passed; thousands separators normalized",
+    "word_lint": "passed",
+    "inline_word_boundaries": "passed",
+    "nonprose_ids": [],
+    "human_approved": false,
+    "font_fit": "not-run; no private/font.json",
+    "in_game": "not-run"
+  },
+  "notes_fa": [
+    "QA مستقل: هر۳۲پیام/قطعه/کنترل با منبع بازخوانی شد؛ بیشتر واکنش‌های نقاب هویت مشخص ندارند و ambiguous حفظ شد.",
+    "7123 fortunate به خوشبختانه برگردانده شد تا گزارهٔ خوش‌اقبالی به احساس خوشحالی تبدیل نشود؛ لحن زلدای کودک D مصوب است.",
+    "کیتون در7118 نام موقت فاقد مدخل مستقل است؛ سپر هایلیان عنوان توصیفی از قوم مصوب است.",
+    "پروفایل زوج رقصنده و نجاران/رئیس نجاران عمومی و غیرمصوب فردی‌اند؛ نقش‌ها از متن استنباط شده و actor تأیید نشده.",
+    "فونت غایب؛ عرض، بازی و تأیید انسانی انجام نشده؛ همه draft هستند."
+  ]
+}
