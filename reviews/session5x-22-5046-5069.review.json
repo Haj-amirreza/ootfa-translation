@@ -1,0 +1,316 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/session5x-22-5046-5069.json",
+  "translation_sha256": "71b40ccea6552799d237e5a2e0b657b43ef67a67665eb8128b18130a034e6a42",
+  "scope_fa": "بازبینی و بازنویسی از پیش‌نویس قدیمی با مقابلهٔ تک‌تک پیام‌ها و کنترل‌ها با منبع؛ تعویض اصطلاح به‌تنهایی پذیرش نیست.",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x5046",
+      "profile_id": "medicine-shop-owner",
+      "speaker_status": "داروفروش (استنباطی)",
+      "speaker_evidence_fa": "راهنمای در پشت پیشخوان به مغازهٔ پیرزن یا شرط ظرف دارو؛ 504E ممکن است مشترک فروشندگان باشد.",
+      "applied_tone_fa": "روشن و حرفه‌ای با محاورهٔ ملایم.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x5047",
+      "profile_id": "cucco-lady",
+      "speaker_status": "بانوی کوکوها (استنباطی)",
+      "speaker_evidence_fa": "ادامهٔ اشاره به برادر صاحب کوجیرو از پیام‌های پیشین.",
+      "applied_tone_fa": "آرام و اندوهگین.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x5048",
+      "profile_id": "granny-potion",
+      "speaker_status": "پیرزن معجون‌ساز (استنباطی)",
+      "speaker_evidence_fa": "داروسازی از مواد بیشه، بوی قارچ و معجون برای جوان جنگل؛ بافت دادوستد.",
+      "applied_tone_fa": "خودمانی و باتجربه؛ هشدار روشن و لحظه‌های تلخ مطابق منبع.",
+      "text_fragment_count": 11,
+      "status": "draft"
+    },
+    {
+      "id": "0x5049",
+      "profile_id": "granny-potion",
+      "speaker_status": "پیرزن معجون‌ساز (استنباطی)",
+      "speaker_evidence_fa": "داروسازی از مواد بیشه، بوی قارچ و معجون برای جوان جنگل؛ بافت دادوستد.",
+      "applied_tone_fa": "خودمانی و باتجربه؛ هشدار روشن و لحظه‌های تلخ مطابق منبع.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x504A",
+      "profile_id": "granny-potion",
+      "speaker_status": "پیرزن معجون‌ساز (استنباطی)",
+      "speaker_evidence_fa": "داروسازی از مواد بیشه، بوی قارچ و معجون برای جوان جنگل؛ بافت دادوستد.",
+      "applied_tone_fa": "خودمانی و باتجربه؛ هشدار روشن و لحظه‌های تلخ مطابق منبع.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x504B",
+      "profile_id": "granny-potion",
+      "speaker_status": "پیرزن معجون‌ساز (استنباطی)",
+      "speaker_evidence_fa": "داروسازی از مواد بیشه، بوی قارچ و معجون برای جوان جنگل؛ بافت دادوستد.",
+      "applied_tone_fa": "خودمانی و باتجربه؛ هشدار روشن و لحظه‌های تلخ مطابق منبع.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x504C",
+      "profile_id": "granny-potion",
+      "speaker_status": "پیرزن معجون‌ساز (استنباطی)",
+      "speaker_evidence_fa": "داروسازی از مواد بیشه، بوی قارچ و معجون برای جوان جنگل؛ بافت دادوستد.",
+      "applied_tone_fa": "خودمانی و باتجربه؛ هشدار روشن و لحظه‌های تلخ مطابق منبع.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x504D",
+      "profile_id": "granny-potion",
+      "speaker_status": "پیرزن معجون‌ساز (استنباطی)",
+      "speaker_evidence_fa": "داروسازی از مواد بیشه، بوی قارچ و معجون برای جوان جنگل؛ بافت دادوستد.",
+      "applied_tone_fa": "خودمانی و باتجربه؛ هشدار روشن و لحظه‌های تلخ مطابق منبع.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x504E",
+      "profile_id": "medicine-shop-owner",
+      "speaker_status": "داروفروش (استنباطی)",
+      "speaker_evidence_fa": "راهنمای در پشت پیشخوان به مغازهٔ پیرزن یا شرط ظرف دارو؛ 504E ممکن است مشترک فروشندگان باشد.",
+      "applied_tone_fa": "روشن و حرفه‌ای با محاورهٔ ملایم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x504F",
+      "profile_id": "granny-potion",
+      "speaker_status": "پیرزن معجون‌ساز (استنباطی)",
+      "speaker_evidence_fa": "داروسازی از مواد بیشه، بوی قارچ و معجون برای جوان جنگل؛ بافت دادوستد.",
+      "applied_tone_fa": "خودمانی و باتجربه؛ هشدار روشن و لحظه‌های تلخ مطابق منبع.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x5050",
+      "profile_id": "man-on-roof",
+      "speaker_status": "مرد پشت‌بام (استنباطی)",
+      "speaker_evidence_fa": "ناتوانی/بی‌میلی از پایین‌آمدن، دید کوهستان و یادگار دیدار بالا.",
+      "applied_tone_fa": "آرام و خودمانی، هنگام یادگار دوستانه.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x5051",
+      "profile_id": "man-on-roof",
+      "speaker_status": "مرد پشت‌بام (استنباطی)",
+      "speaker_evidence_fa": "ناتوانی/بی‌میلی از پایین‌آمدن، دید کوهستان و یادگار دیدار بالا.",
+      "applied_tone_fa": "آرام و خودمانی، هنگام یادگار دوستانه.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x5052",
+      "profile_id": "man-on-roof",
+      "speaker_status": "مرد پشت‌بام (استنباطی)",
+      "speaker_evidence_fa": "ناتوانی/بی‌میلی از پایین‌آمدن، دید کوهستان و یادگار دیدار بالا.",
+      "applied_tone_fa": "آرام و خودمانی، هنگام یادگار دوستانه.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x5053",
+      "profile_id": "man-on-roof",
+      "speaker_status": "مرد پشت‌بام (استنباطی)",
+      "speaker_evidence_fa": "ناتوانی/بی‌میلی از پایین‌آمدن، دید کوهستان و یادگار دیدار بالا.",
+      "applied_tone_fa": "آرام و خودمانی، هنگام یادگار دوستانه.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x5054",
+      "profile_id": "man-on-roof",
+      "speaker_status": "مرد پشت‌بام (استنباطی)",
+      "speaker_evidence_fa": "ناتوانی/بی‌میلی از پایین‌آمدن، دید کوهستان و یادگار دیدار بالا.",
+      "applied_tone_fa": "آرام و خودمانی، هنگام یادگار دوستانه.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x5055",
+      "profile_id": "man-on-roof",
+      "speaker_status": "مرد پشت‌بام (استنباطی)",
+      "speaker_evidence_fa": "ناتوانی/بی‌میلی از پایین‌آمدن، دید کوهستان و یادگار دیدار بالا.",
+      "applied_tone_fa": "آرام و خودمانی، هنگام یادگار دوستانه.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x5056",
+      "profile_id": "man-on-roof",
+      "speaker_status": "مرد پشت‌بام (استنباطی)",
+      "speaker_evidence_fa": "ناتوانی/بی‌میلی از پایین‌آمدن، دید کوهستان و یادگار دیدار بالا.",
+      "applied_tone_fa": "آرام و خودمانی، هنگام یادگار دوستانه.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x5057",
+      "profile_id": "kakariko-residents",
+      "speaker_status": "ساکن کاکاریکو (فرد نامشخص)",
+      "speaker_evidence_fa": "گفتار خانهٔ ایمپا/دهکده و ارجاع به ساکنان؛ فرد دقیق مستقلاً احراز نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم؛ سرزنش، مهمان‌نوازی یا نگرانی مطابق متن هر پیام.",
+      "text_fragment_count": 9,
+      "status": "draft"
+    },
+    {
+      "id": "0x5058",
+      "profile_id": "kakariko-residents",
+      "speaker_status": "ساکن کاکاریکو (فرد نامشخص)",
+      "speaker_evidence_fa": "گفتار خانهٔ ایمپا/دهکده و ارجاع به ساکنان؛ فرد دقیق مستقلاً احراز نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم؛ سرزنش، مهمان‌نوازی یا نگرانی مطابق متن هر پیام.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x5059",
+      "profile_id": "kakariko-residents",
+      "speaker_status": "ساکن کاکاریکو (فرد نامشخص)",
+      "speaker_evidence_fa": "گفتار خانهٔ ایمپا/دهکده و ارجاع به ساکنان؛ فرد دقیق مستقلاً احراز نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم؛ سرزنش، مهمان‌نوازی یا نگرانی مطابق متن هر پیام.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x505A",
+      "profile_id": "kakariko-residents",
+      "speaker_status": "ساکن کاکاریکو (فرد نامشخص)",
+      "speaker_evidence_fa": "گفتار خانهٔ ایمپا/دهکده و ارجاع به ساکنان؛ فرد دقیق مستقلاً احراز نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم؛ سرزنش، مهمان‌نوازی یا نگرانی مطابق متن هر پیام.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x505B",
+      "profile_id": "kakariko-residents",
+      "speaker_status": "ساکن کاکاریکو (فرد نامشخص)",
+      "speaker_evidence_fa": "گفتار خانهٔ ایمپا/دهکده و ارجاع به ساکنان؛ فرد دقیق مستقلاً احراز نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم؛ سرزنش، مهمان‌نوازی یا نگرانی مطابق متن هر پیام.",
+      "text_fragment_count": 23,
+      "status": "draft"
+    },
+    {
+      "id": "0x505C",
+      "profile_id": "kakariko-residents",
+      "speaker_status": "ساکن کاکاریکو (فرد نامشخص)",
+      "speaker_evidence_fa": "گفتار خانهٔ ایمپا/دهکده و ارجاع به ساکنان؛ فرد دقیق مستقلاً احراز نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم؛ سرزنش، مهمان‌نوازی یا نگرانی مطابق متن هر پیام.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x505D",
+      "profile_id": "kakariko-residents",
+      "speaker_status": "ساکن کاکاریکو (فرد نامشخص)",
+      "speaker_evidence_fa": "گفتار خانهٔ ایمپا/دهکده و ارجاع به ساکنان؛ فرد دقیق مستقلاً احراز نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم؛ سرزنش، مهمان‌نوازی یا نگرانی مطابق متن هر پیام.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x505E",
+      "profile_id": "kakariko-residents",
+      "speaker_status": "ساکن کاکاریکو (فرد نامشخص)",
+      "speaker_evidence_fa": "گفتار خانهٔ ایمپا/دهکده و ارجاع به ساکنان؛ فرد دقیق مستقلاً احراز نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم؛ سرزنش، مهمان‌نوازی یا نگرانی مطابق متن هر پیام.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x505F",
+      "profile_id": "kakariko-residents",
+      "speaker_status": "ساکن کاکاریکو (فرد نامشخص)",
+      "speaker_evidence_fa": "گفتار خانهٔ ایمپا/دهکده و ارجاع به ساکنان؛ فرد دقیق مستقلاً احراز نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم؛ سرزنش، مهمان‌نوازی یا نگرانی مطابق متن هر پیام.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x5060",
+      "profile_id": "kakariko-residents",
+      "speaker_status": "ساکن کاکاریکو (فرد نامشخص)",
+      "speaker_evidence_fa": "گفتار خانهٔ ایمپا/دهکده و ارجاع به ساکنان؛ فرد دقیق مستقلاً احراز نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم؛ سرزنش، مهمان‌نوازی یا نگرانی مطابق متن هر پیام.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x5061",
+      "profile_id": "kakariko-residents",
+      "speaker_status": "ساکن کاکاریکو (فرد نامشخص)",
+      "speaker_evidence_fa": "گفتار خانهٔ ایمپا/دهکده و ارجاع به ساکنان؛ فرد دقیق مستقلاً احراز نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم؛ سرزنش، مهمان‌نوازی یا نگرانی مطابق متن هر پیام.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x5062",
+      "profile_id": "kakariko-residents",
+      "speaker_status": "ساکن کاکاریکو (فرد نامشخص)",
+      "speaker_evidence_fa": "گفتار خانهٔ ایمپا/دهکده و ارجاع به ساکنان؛ فرد دقیق مستقلاً احراز نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم؛ سرزنش، مهمان‌نوازی یا نگرانی مطابق متن هر پیام.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x5066",
+      "profile_id": "kakariko-residents",
+      "speaker_status": "ساکن کاکاریکو (فرد نامشخص)",
+      "speaker_evidence_fa": "گفتار خانهٔ ایمپا/دهکده و ارجاع به ساکنان؛ فرد دقیق مستقلاً احراز نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم؛ سرزنش، مهمان‌نوازی یا نگرانی مطابق متن هر پیام.",
+      "text_fragment_count": 9,
+      "status": "draft"
+    },
+    {
+      "id": "0x5068",
+      "profile_id": "kakariko-residents",
+      "speaker_status": "ساکن کاکاریکو (فرد نامشخص)",
+      "speaker_evidence_fa": "گفتار خانهٔ ایمپا/دهکده و ارجاع به ساکنان؛ فرد دقیق مستقلاً احراز نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم؛ سرزنش، مهمان‌نوازی یا نگرانی مطابق متن هر پیام.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x5069",
+      "profile_id": "grog",
+      "speaker_status": "پسر استاد نجار (استنباطی)",
+      "speaker_evidence_fa": "بدبینی به همه و پدر/مادر؛ بافت گفتار Grog.",
+      "applied_tone_fa": "کم‌حوصله و طعنه‌زن، بی‌افزودن ناسزا.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    }
+  ],
+  "final_assistant_checks": {
+    "agent_review_sha256": "bbf69d63a6b1dbd51a57e28368a6939588e4bad685c5509395b904e27f616615",
+    "source_structure": "passed",
+    "fixed_digit_sequence": "passed",
+    "word_lint": "passed",
+    "inline_word_boundaries": "passed",
+    "nonprose_ids": [],
+    "human_approved": false,
+    "font_fit": "not-run; no private/font.json",
+    "in_game": "not-run"
+  },
+  "notes_fa": [
+    "مرجع cb61ded3cafe9784c5122bc0a3f21c37a42ecf88؛ medicine-shop-owner، cucco-lady، granny-potion، man-on-roof، kakariko-residents و grog خوانده شدند؛ همه الگوی عمومی فاقد تصویب مستقل‌اند.",
+    "۳۲ پیام با منبع کامل مقابله شدند؛ کوهستان مرگ در 5052 دو قطعهٔ رنگی را درست پر می‌کند و آرامستان/گوربان/چراگاه طبق مرجع یکدست‌اند.",
+    "انتساب بیشتر ساکنان فردی مشخص نیست. 504E متن عمومی شرط ظرف است و انتساب داروفروش استنباطی است؛ با پیرزن قطعی یکی نشده.",
+    "فونت غایب؛ سنجش عرض، بازی و تأیید انسانی انجام نشده است."
+  ]
+}
