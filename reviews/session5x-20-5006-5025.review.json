@@ -1,0 +1,316 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/session5x-20-5006-5025.json",
+  "translation_sha256": "df9bf11ff4dc80e03aef698f4e99216ef97092b2057f7b6f8e8c9f87e6143d30",
+  "scope_fa": "بازبینی و بازنویسی از پیش‌نویس قدیمی با مقابلهٔ تک‌تک پیام‌ها و کنترل‌ها با منبع؛ تعویض اصطلاح به‌تنهایی پذیرش نیست.",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x5006",
+      "profile_id": "narration",
+      "speaker_status": "سیستم/کتیبه",
+      "speaker_evidence_fa": "متن دریافت شبح، خواندن سنگ گور یا کتیبه/عنوان مقبره؛ گفتار بازیگر مشخص نیست.",
+      "applied_tone_fa": "روایت روشن؛ شعر و یادبود رسمی و آرام.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x5007",
+      "profile_id": "narration",
+      "speaker_status": "سیستم/کتیبه",
+      "speaker_evidence_fa": "متن دریافت شبح، خواندن سنگ گور یا کتیبه/عنوان مقبره؛ گفتار بازیگر مشخص نیست.",
+      "applied_tone_fa": "روایت روشن؛ شعر و یادبود رسمی و آرام.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x5008",
+      "profile_id": "narration",
+      "speaker_status": "سیستم/کتیبه",
+      "speaker_evidence_fa": "متن دریافت شبح، خواندن سنگ گور یا کتیبه/عنوان مقبره؛ گفتار بازیگر مشخص نیست.",
+      "applied_tone_fa": "روایت روشن؛ شعر و یادبود رسمی و آرام.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x5009",
+      "profile_id": "narration",
+      "speaker_status": "سیستم/کتیبه",
+      "speaker_evidence_fa": "متن دریافت شبح، خواندن سنگ گور یا کتیبه/عنوان مقبره؛ گفتار بازیگر مشخص نیست.",
+      "applied_tone_fa": "روایت روشن؛ شعر و یادبود رسمی و آرام.",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x500A",
+      "profile_id": "narration",
+      "speaker_status": "سیستم/کتیبه",
+      "speaker_evidence_fa": "متن دریافت شبح، خواندن سنگ گور یا کتیبه/عنوان مقبره؛ گفتار بازیگر مشخص نیست.",
+      "applied_tone_fa": "روایت روشن؛ شعر و یادبود رسمی و آرام.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x500B",
+      "profile_id": "narration",
+      "speaker_status": "سیستم/کتیبه",
+      "speaker_evidence_fa": "متن دریافت شبح، خواندن سنگ گور یا کتیبه/عنوان مقبره؛ گفتار بازیگر مشخص نیست.",
+      "applied_tone_fa": "روایت روشن؛ شعر و یادبود رسمی و آرام.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x500C",
+      "profile_id": "granny-potion",
+      "speaker_status": "پیرزن معجون‌ساز (استنباطی)",
+      "speaker_evidence_fa": "فروش معجون بی‌نظیر و خندهٔ تکرارشونده؛ انتساب از بافت.",
+      "applied_tone_fa": "خودمانی، مطمئن و کمی مرموز؛ قیمت دقیق.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x500D",
+      "profile_id": "granny-potion",
+      "speaker_status": "پیرزن معجون‌ساز (استنباطی)",
+      "speaker_evidence_fa": "فروش معجون بی‌نظیر و خندهٔ تکرارشونده؛ انتساب از بافت.",
+      "applied_tone_fa": "خودمانی، مطمئن و کمی مرموز؛ قیمت دقیق.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x500E",
+      "profile_id": "granny-potion",
+      "speaker_status": "پیرزن معجون‌ساز (استنباطی)",
+      "speaker_evidence_fa": "فروش معجون بی‌نظیر و خندهٔ تکرارشونده؛ انتساب از بافت.",
+      "applied_tone_fa": "خودمانی، مطمئن و کمی مرموز؛ قیمت دقیق.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x500F",
+      "profile_id": "ambiguous",
+      "speaker_status": "یکی از برادران آهنگساز؛ شارپ/فلت تفکیک‌نشده",
+      "speaker_evidence_fa": "معرفی صریح برادر آهنگساز روح‌شده؛ هر دو پروفایل sharp و flat خوانده شد ولی نام فرد از متن مشخص نیست.",
+      "applied_tone_fa": "فریاد آغازین، سپس روایت روشن، متین و کمی محاوره‌ای.",
+      "text_fragment_count": 14,
+      "status": "draft"
+    },
+    {
+      "id": "0x5010",
+      "profile_id": "ambiguous",
+      "speaker_status": "یکی از برادران آهنگساز؛ شارپ/فلت تفکیک‌نشده",
+      "speaker_evidence_fa": "معرفی صریح برادر آهنگساز روح‌شده؛ هر دو پروفایل sharp و flat خوانده شد ولی نام فرد از متن مشخص نیست.",
+      "applied_tone_fa": "فریاد آغازین، سپس روایت روشن، متین و کمی محاوره‌ای.",
+      "text_fragment_count": 25,
+      "status": "draft"
+    },
+    {
+      "id": "0x5011",
+      "profile_id": "ambiguous",
+      "speaker_status": "یکی از برادران آهنگساز؛ شارپ/فلت تفکیک‌نشده",
+      "speaker_evidence_fa": "معرفی صریح برادر آهنگساز روح‌شده؛ هر دو پروفایل sharp و flat خوانده شد ولی نام فرد از متن مشخص نیست.",
+      "applied_tone_fa": "فریاد آغازین، سپس روایت روشن، متین و کمی محاوره‌ای.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x5012",
+      "profile_id": "ambiguous",
+      "speaker_status": "یکی از برادران آهنگساز؛ شارپ/فلت تفکیک‌نشده",
+      "speaker_evidence_fa": "معرفی صریح برادر آهنگساز روح‌شده؛ هر دو پروفایل sharp و flat خوانده شد ولی نام فرد از متن مشخص نیست.",
+      "applied_tone_fa": "فریاد آغازین، سپس روایت روشن، متین و کمی محاوره‌ای.",
+      "text_fragment_count": 27,
+      "status": "draft"
+    },
+    {
+      "id": "0x5013",
+      "profile_id": "ambiguous",
+      "speaker_status": "یکی از برادران آهنگساز؛ شارپ/فلت تفکیک‌نشده",
+      "speaker_evidence_fa": "معرفی صریح برادر آهنگساز روح‌شده؛ هر دو پروفایل sharp و flat خوانده شد ولی نام فرد از متن مشخص نیست.",
+      "applied_tone_fa": "فریاد آغازین، سپس روایت روشن، متین و کمی محاوره‌ای.",
+      "text_fragment_count": 14,
+      "status": "draft"
+    },
+    {
+      "id": "0x5014",
+      "profile_id": "ambiguous",
+      "speaker_status": "یکی از برادران آهنگساز؛ شارپ/فلت تفکیک‌نشده",
+      "speaker_evidence_fa": "معرفی صریح برادر آهنگساز روح‌شده؛ هر دو پروفایل sharp و flat خوانده شد ولی نام فرد از متن مشخص نیست.",
+      "applied_tone_fa": "فریاد آغازین، سپس روایت روشن، متین و کمی محاوره‌ای.",
+      "text_fragment_count": 19,
+      "status": "draft"
+    },
+    {
+      "id": "0x5015",
+      "profile_id": "talon",
+      "speaker_status": "تالون (استنباطی)",
+      "speaker_evidence_fa": "مالون دختر گوینده و اخراج از چراگاه؛ تطابق با تالون.",
+      "applied_tone_fa": "انتخاب D؛ خواب‌آلود، سپس نگران دختر و در پایان سپاسگزار و شاد.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x5016",
+      "profile_id": "talon",
+      "speaker_status": "تالون (استنباطی)",
+      "speaker_evidence_fa": "مالون دختر گوینده و اخراج از چراگاه؛ تطابق با تالون.",
+      "applied_tone_fa": "انتخاب D؛ خواب‌آلود، سپس نگران دختر و در پایان سپاسگزار و شاد.",
+      "text_fragment_count": 8,
+      "status": "draft"
+    },
+    {
+      "id": "0x5017",
+      "profile_id": "talon",
+      "speaker_status": "تالون (استنباطی)",
+      "speaker_evidence_fa": "مالون دختر گوینده و اخراج از چراگاه؛ تطابق با تالون.",
+      "applied_tone_fa": "انتخاب D؛ خواب‌آلود، سپس نگران دختر و در پایان سپاسگزار و شاد.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x5018",
+      "profile_id": "dampe",
+      "speaker_status": "دامپه (معرفی صریح)",
+      "speaker_evidence_fa": "نام Dampé the Gravekeeper و تبلیغ گورکنی و ادامهٔ معامله.",
+      "applied_tone_fa": "انتخاب D؛ خوش‌برخورد، عجیب و پرشور دربارهٔ کندن؛ قیمت دقیق.",
+      "text_fragment_count": 18,
+      "status": "draft"
+    },
+    {
+      "id": "0x5019",
+      "profile_id": "dampe",
+      "speaker_status": "دامپه (معرفی صریح)",
+      "speaker_evidence_fa": "نام Dampé the Gravekeeper و تبلیغ گورکنی و ادامهٔ معامله.",
+      "applied_tone_fa": "انتخاب D؛ خوش‌برخورد، عجیب و پرشور دربارهٔ کندن؛ قیمت دقیق.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x501A",
+      "profile_id": "dampe",
+      "speaker_status": "دامپه (معرفی صریح)",
+      "speaker_evidence_fa": "نام Dampé the Gravekeeper و تبلیغ گورکنی و ادامهٔ معامله.",
+      "applied_tone_fa": "انتخاب D؛ خوش‌برخورد، عجیب و پرشور دربارهٔ کندن؛ قیمت دقیق.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x501B",
+      "profile_id": "sheik",
+      "speaker_status": "شیخ (استنباطی)",
+      "speaker_evidence_fa": "هشدار و شرح رهایی روح سایه در دهکده؛ انتساب از بافت روایت، نه actor مستقل.",
+      "applied_tone_fa": "انتخاب D؛ خطر کوتاه و قاطع و شرح رویداد آرام و روشن.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x501C",
+      "profile_id": "sheik",
+      "speaker_status": "شیخ (استنباطی)",
+      "speaker_evidence_fa": "هشدار و شرح رهایی روح سایه در دهکده؛ انتساب از بافت روایت، نه actor مستقل.",
+      "applied_tone_fa": "انتخاب D؛ خطر کوتاه و قاطع و شرح رویداد آرام و روشن.",
+      "text_fragment_count": 14,
+      "status": "draft"
+    },
+    {
+      "id": "0x501D",
+      "profile_id": "sheik",
+      "speaker_status": "شیخ (استنباطی)",
+      "speaker_evidence_fa": "هشدار و شرح رهایی روح سایه در دهکده؛ انتساب از بافت روایت، نه actor مستقل.",
+      "applied_tone_fa": "انتخاب D؛ خطر کوتاه و قاطع و شرح رویداد آرام و روشن.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x501E",
+      "profile_id": "narration",
+      "speaker_status": "سیستم/کتیبه",
+      "speaker_evidence_fa": "متن دریافت شبح، خواندن سنگ گور یا کتیبه/عنوان مقبره؛ گفتار بازیگر مشخص نیست.",
+      "applied_tone_fa": "روایت روشن؛ شعر و یادبود رسمی و آرام.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x501F",
+      "profile_id": "narration",
+      "speaker_status": "سیستم/کتیبه",
+      "speaker_evidence_fa": "متن دریافت شبح، خواندن سنگ گور یا کتیبه/عنوان مقبره؛ گفتار بازیگر مشخص نیست.",
+      "applied_tone_fa": "روایت روشن؛ شعر و یادبود رسمی و آرام.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x5020",
+      "profile_id": "narration",
+      "speaker_status": "سیستم/کتیبه",
+      "speaker_evidence_fa": "متن دریافت شبح، خواندن سنگ گور یا کتیبه/عنوان مقبره؛ گفتار بازیگر مشخص نیست.",
+      "applied_tone_fa": "روایت روشن؛ شعر و یادبود رسمی و آرام.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x5021",
+      "profile_id": "narration",
+      "speaker_status": "سیستم/کتیبه",
+      "speaker_evidence_fa": "متن دریافت شبح، خواندن سنگ گور یا کتیبه/عنوان مقبره؛ گفتار بازیگر مشخص نیست.",
+      "applied_tone_fa": "روایت روشن؛ شعر و یادبود رسمی و آرام.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x5022",
+      "profile_id": "impa",
+      "speaker_status": "ایمپا (5022 معرفی صریح؛ ادامهٔ بافت)",
+      "speaker_evidence_fa": "معرفی صریح ایمپا و وظیفهٔ حفاظت زلدا و قوم شیخ.",
+      "applied_tone_fa": "انتخاب A؛ رسمی، محکم، مسئولانه و متین.",
+      "text_fragment_count": 9,
+      "status": "draft"
+    },
+    {
+      "id": "0x5023",
+      "profile_id": "impa",
+      "speaker_status": "ایمپا (5022 معرفی صریح؛ ادامهٔ بافت)",
+      "speaker_evidence_fa": "معرفی صریح ایمپا و وظیفهٔ حفاظت زلدا و قوم شیخ.",
+      "applied_tone_fa": "انتخاب A؛ رسمی، محکم، مسئولانه و متین.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x5024",
+      "profile_id": "rauru",
+      "speaker_status": "رائورا (استنباطی)",
+      "speaker_evidence_fa": "پیام بیداری شش فرزانه و ارجاع به معبد زمان؛ انتساب بافتی پس از نشان‌ها.",
+      "applied_tone_fa": "انتخاب D؛ باوقار، دقیق و راهنمای روشن.",
+      "text_fragment_count": 14,
+      "status": "draft"
+    },
+    {
+      "id": "0x5025",
+      "profile_id": "impa",
+      "speaker_status": "ایمپا (5022 معرفی صریح؛ ادامهٔ بافت)",
+      "speaker_evidence_fa": "معرفی صریح ایمپا و وظیفهٔ حفاظت زلدا و قوم شیخ.",
+      "applied_tone_fa": "انتخاب A؛ رسمی، محکم، مسئولانه و متین.",
+      "text_fragment_count": 19,
+      "status": "draft"
+    }
+  ],
+  "final_assistant_checks": {
+    "agent_review_sha256": "74ed4d583d1606f05ecd31f45efa64be6086c73f6899720c9a5ac005b1cf1b0a",
+    "source_structure": "passed",
+    "fixed_digit_sequence": "passed",
+    "word_lint": "passed",
+    "inline_word_boundaries": "passed",
+    "nonprose_ids": [],
+    "human_approved": false,
+    "font_fit": "not-run; no private/font.json",
+    "in_game": "not-run"
+  },
+  "notes_fa": [
+    "مرجع ثابت cb61ded3cafe9784c5122bc0a3f21c37a42ecf88؛ granny-potion، sharp، flat، talon، dampe، sheik، impa و rauru خوانده شد. انتخاب‌های D تالون/دامپه/شیخ/رائورا و A ایمپا اعمال شد؛ بقیه الگوی عمومی‌اند.",
+    "۳۲ پیام از متن کامل مقابله شد؛ نوای آفتاب، مقبرهٔ خاندان سلطنتی، فرزانه، شاه اهریمن، قوم شیخ و کاخ هایرول طبق واژه‌نامه‌اند؛ نوا برای song عمومی.",
+    "برادر آهنگساز در 500F..5014 تفکیک فردی نشده و ambiguous است؛ انتساب شیخ/رائورا و پیرزن از بافت است. Ingo Ranch برابر توصیفی چراگاه اینگو است.",
+    "کنترل سرعت و متن‌های جدا، NAME و انتخاب‌ها حفظ شده؛ عرض/اجرای بازی/تأیید انسانی انجام نشده است."
+  ]
+}
