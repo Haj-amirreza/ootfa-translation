@@ -1,0 +1,316 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/session5x-21-5026-5045.json",
+  "translation_sha256": "9a5732251c8247f2fc7ff4fe1b524b7e59b7a76309b6120dcb1d4352bf949697",
+  "scope_fa": "بازبینی و بازنویسی از پیش‌نویس قدیمی با مقابلهٔ تک‌تک پیام‌ها و کنترل‌ها با منبع؛ تعویض اصطلاح به‌تنهایی پذیرش نیست.",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x5026",
+      "profile_id": "impa",
+      "speaker_status": "ایمپا (ادامهٔ معرفی صریح 5022)",
+      "speaker_evidence_fa": "وظیفهٔ ماندن در محفل و حفاظت شاهدخت و نشان؛ ادامهٔ گفتار ایمپا.",
+      "applied_tone_fa": "انتخاب A؛ رسمی و مسئولانه و مقتدر.",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x5027",
+      "profile_id": "cucco-lady",
+      "speaker_status": "بانوی کوکوها (استنباطی)",
+      "speaker_evidence_fa": "کوکوهای گمشده، حساسیت، پرورش کوکوی جیبی و برادر صاحب کوجیرو؛ بافت مستقل این شخصیت.",
+      "applied_tone_fa": "خودمانی، نگران هنگام فرار و سپاسگزار/آموزنده هنگام تحویل.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x5028",
+      "profile_id": "carpenters-boss",
+      "speaker_status": "رئیس نجارها",
+      "speaker_evidence_fa": "معرفی صریح رئیس نجاران استخدام‌شدهٔ ایمپا و گلایه از کارگران.",
+      "applied_tone_fa": "صریح و غرغرو با محاورهٔ ملایم.",
+      "text_fragment_count": 15,
+      "status": "draft"
+    },
+    {
+      "id": "0x5029",
+      "profile_id": "carpenters-boss",
+      "speaker_status": "رئیس نجارها",
+      "speaker_evidence_fa": "معرفی صریح رئیس نجاران استخدام‌شدهٔ ایمپا و گلایه از کارگران.",
+      "applied_tone_fa": "صریح و غرغرو با محاورهٔ ملایم.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x502A",
+      "profile_id": "kakariko-residents",
+      "speaker_status": "ساکن کاکاریکو (فرد نامشخص)",
+      "speaker_evidence_fa": "اشاره به بانوی کوکوها از بیرون؛ فرد دقیق از متن احراز نشده.",
+      "applied_tone_fa": "خودمانی و مشتاق کمک.",
+      "text_fragment_count": 8,
+      "status": "draft"
+    },
+    {
+      "id": "0x502B",
+      "profile_id": "impa",
+      "speaker_status": "ایمپا (ادامهٔ معرفی صریح 5022)",
+      "speaker_evidence_fa": "وظیفهٔ ماندن در محفل و حفاظت شاهدخت و نشان؛ ادامهٔ گفتار ایمپا.",
+      "applied_tone_fa": "انتخاب A؛ رسمی و مسئولانه و مقتدر.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x502C",
+      "profile_id": "impa",
+      "speaker_status": "ایمپا (ادامهٔ معرفی صریح 5022)",
+      "speaker_evidence_fa": "وظیفهٔ ماندن در محفل و حفاظت شاهدخت و نشان؛ ادامهٔ گفتار ایمپا.",
+      "applied_tone_fa": "انتخاب A؛ رسمی و مسئولانه و مقتدر.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x502D",
+      "profile_id": "dampe",
+      "speaker_status": "روح دامپه (استنباطی)",
+      "speaker_evidence_fa": "مسابقهٔ سرعت و پاداش قلاب‌انداز در قبر؛ انتساب بافتی.",
+      "applied_tone_fa": "انتخاب D؛ بازیگوش و رقابت‌طلب دوستانه.",
+      "text_fragment_count": 17,
+      "status": "draft"
+    },
+    {
+      "id": "0x502E",
+      "profile_id": "dampe",
+      "speaker_status": "روح دامپه (استنباطی)",
+      "speaker_evidence_fa": "مسابقهٔ سرعت و پاداش قلاب‌انداز در قبر؛ انتساب بافتی.",
+      "applied_tone_fa": "انتخاب D؛ بازیگوش و رقابت‌طلب دوستانه.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x502F",
+      "profile_id": "narration",
+      "speaker_status": "سیستم مسابقه",
+      "speaker_evidence_fa": "اعلان زمان زندهٔ RACE_TIME.",
+      "applied_tone_fa": "روشن و خنثی.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x5030",
+      "profile_id": "sheik",
+      "speaker_status": "شیخ (استنباطی)",
+      "speaker_evidence_fa": "ادامهٔ حادثهٔ سایه و آموختن Nocturne of Shadow؛ بافت روایت.",
+      "applied_tone_fa": "انتخاب D؛ آرام و روشن، هنگام توصیف نوا شاعرانه و موجز.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x5031",
+      "profile_id": "sheik",
+      "speaker_status": "شیخ (استنباطی)",
+      "speaker_evidence_fa": "ادامهٔ حادثهٔ سایه و آموختن Nocturne of Shadow؛ بافت روایت.",
+      "applied_tone_fa": "انتخاب D؛ آرام و روشن، هنگام توصیف نوا شاعرانه و موجز.",
+      "text_fragment_count": 21,
+      "status": "draft"
+    },
+    {
+      "id": "0x5032",
+      "profile_id": "guru-guru",
+      "speaker_status": "مرد آسیاب (استنباطی)",
+      "speaker_evidence_fa": "چرخش آسیاب و یادآوری کودک اوکارینازن هفت سال پیش.",
+      "applied_tone_fa": "ابتدا شاد و تکرارشونده؛ سپس خشمگین مطابق متن.",
+      "text_fragment_count": 10,
+      "status": "draft"
+    },
+    {
+      "id": "0x5033",
+      "profile_id": "guru-guru",
+      "speaker_status": "مرد آسیاب (استنباطی)",
+      "speaker_evidence_fa": "چرخش آسیاب و یادآوری کودک اوکارینازن هفت سال پیش.",
+      "applied_tone_fa": "ابتدا شاد و تکرارشونده؛ سپس خشمگین مطابق متن.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x5034",
+      "profile_id": "guru-guru",
+      "speaker_status": "مرد آسیاب (استنباطی)",
+      "speaker_evidence_fa": "چرخش آسیاب و یادآوری کودک اوکارینازن هفت سال پیش.",
+      "applied_tone_fa": "ابتدا شاد و تکرارشونده؛ سپس خشمگین مطابق متن.",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x5035",
+      "profile_id": "guru-guru",
+      "speaker_status": "مرد آسیاب (استنباطی)",
+      "speaker_evidence_fa": "چرخش آسیاب و یادآوری کودک اوکارینازن هفت سال پیش.",
+      "applied_tone_fa": "ابتدا شاد و تکرارشونده؛ سپس خشمگین مطابق متن.",
+      "text_fragment_count": 9,
+      "status": "draft"
+    },
+    {
+      "id": "0x5036",
+      "profile_id": "cucco-lady",
+      "speaker_status": "بانوی کوکوها (استنباطی)",
+      "speaker_evidence_fa": "کوکوهای گمشده، حساسیت، پرورش کوکوی جیبی و برادر صاحب کوجیرو؛ بافت مستقل این شخصیت.",
+      "applied_tone_fa": "خودمانی، نگران هنگام فرار و سپاسگزار/آموزنده هنگام تحویل.",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x5037",
+      "profile_id": "cucco-lady",
+      "speaker_status": "بانوی کوکوها (استنباطی)",
+      "speaker_evidence_fa": "کوکوهای گمشده، حساسیت، پرورش کوکوی جیبی و برادر صاحب کوجیرو؛ بافت مستقل این شخصیت.",
+      "applied_tone_fa": "خودمانی، نگران هنگام فرار و سپاسگزار/آموزنده هنگام تحویل.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x5038",
+      "profile_id": "cucco-lady",
+      "speaker_status": "بانوی کوکوها (استنباطی)",
+      "speaker_evidence_fa": "کوکوهای گمشده، حساسیت، پرورش کوکوی جیبی و برادر صاحب کوجیرو؛ بافت مستقل این شخصیت.",
+      "applied_tone_fa": "خودمانی، نگران هنگام فرار و سپاسگزار/آموزنده هنگام تحویل.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x5039",
+      "profile_id": "cucco-lady",
+      "speaker_status": "بانوی کوکوها (استنباطی)",
+      "speaker_evidence_fa": "کوکوهای گمشده، حساسیت، پرورش کوکوی جیبی و برادر صاحب کوجیرو؛ بافت مستقل این شخصیت.",
+      "applied_tone_fa": "خودمانی، نگران هنگام فرار و سپاسگزار/آموزنده هنگام تحویل.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x503A",
+      "profile_id": "cucco-lady",
+      "speaker_status": "بانوی کوکوها (استنباطی)",
+      "speaker_evidence_fa": "کوکوهای گمشده، حساسیت، پرورش کوکوی جیبی و برادر صاحب کوجیرو؛ بافت مستقل این شخصیت.",
+      "applied_tone_fa": "خودمانی، نگران هنگام فرار و سپاسگزار/آموزنده هنگام تحویل.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x503B",
+      "profile_id": "cucco-lady",
+      "speaker_status": "بانوی کوکوها (استنباطی)",
+      "speaker_evidence_fa": "کوکوهای گمشده، حساسیت، پرورش کوکوی جیبی و برادر صاحب کوجیرو؛ بافت مستقل این شخصیت.",
+      "applied_tone_fa": "خودمانی، نگران هنگام فرار و سپاسگزار/آموزنده هنگام تحویل.",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x503C",
+      "profile_id": "cucco-lady",
+      "speaker_status": "بانوی کوکوها (استنباطی)",
+      "speaker_evidence_fa": "کوکوهای گمشده، حساسیت، پرورش کوکوی جیبی و برادر صاحب کوجیرو؛ بافت مستقل این شخصیت.",
+      "applied_tone_fa": "خودمانی، نگران هنگام فرار و سپاسگزار/آموزنده هنگام تحویل.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x503D",
+      "profile_id": "cucco-lady",
+      "speaker_status": "بانوی کوکوها (استنباطی)",
+      "speaker_evidence_fa": "کوکوهای گمشده، حساسیت، پرورش کوکوی جیبی و برادر صاحب کوجیرو؛ بافت مستقل این شخصیت.",
+      "applied_tone_fa": "خودمانی، نگران هنگام فرار و سپاسگزار/آموزنده هنگام تحویل.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x503E",
+      "profile_id": "cucco-lady",
+      "speaker_status": "بانوی کوکوها (استنباطی)",
+      "speaker_evidence_fa": "کوکوهای گمشده، حساسیت، پرورش کوکوی جیبی و برادر صاحب کوجیرو؛ بافت مستقل این شخصیت.",
+      "applied_tone_fa": "خودمانی، نگران هنگام فرار و سپاسگزار/آموزنده هنگام تحویل.",
+      "text_fragment_count": 25,
+      "status": "draft"
+    },
+    {
+      "id": "0x503F",
+      "profile_id": "cucco-lady",
+      "speaker_status": "بانوی کوکوها (استنباطی)",
+      "speaker_evidence_fa": "کوکوهای گمشده، حساسیت، پرورش کوکوی جیبی و برادر صاحب کوجیرو؛ بافت مستقل این شخصیت.",
+      "applied_tone_fa": "خودمانی، نگران هنگام فرار و سپاسگزار/آموزنده هنگام تحویل.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x5040",
+      "profile_id": "cucco-lady",
+      "speaker_status": "بانوی کوکوها (استنباطی)",
+      "speaker_evidence_fa": "کوکوهای گمشده، حساسیت، پرورش کوکوی جیبی و برادر صاحب کوجیرو؛ بافت مستقل این شخصیت.",
+      "applied_tone_fa": "خودمانی، نگران هنگام فرار و سپاسگزار/آموزنده هنگام تحویل.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x5041",
+      "profile_id": "dampe",
+      "speaker_status": "روح دامپه (استنباطی)",
+      "speaker_evidence_fa": "مسابقهٔ سرعت و پاداش قلاب‌انداز در قبر؛ انتساب بافتی.",
+      "applied_tone_fa": "انتخاب D؛ بازیگوش و رقابت‌طلب دوستانه.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x5042",
+      "profile_id": "cucco-lady",
+      "speaker_status": "بانوی کوکوها (استنباطی)",
+      "speaker_evidence_fa": "کوکوهای گمشده، حساسیت، پرورش کوکوی جیبی و برادر صاحب کوجیرو؛ بافت مستقل این شخصیت.",
+      "applied_tone_fa": "خودمانی، نگران هنگام فرار و سپاسگزار/آموزنده هنگام تحویل.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x5043",
+      "profile_id": "cucco-lady",
+      "speaker_status": "بانوی کوکوها (استنباطی)",
+      "speaker_evidence_fa": "کوکوهای گمشده، حساسیت، پرورش کوکوی جیبی و برادر صاحب کوجیرو؛ بافت مستقل این شخصیت.",
+      "applied_tone_fa": "خودمانی، نگران هنگام فرار و سپاسگزار/آموزنده هنگام تحویل.",
+      "text_fragment_count": 17,
+      "status": "draft"
+    },
+    {
+      "id": "0x5044",
+      "profile_id": "cucco-lady",
+      "speaker_status": "بانوی کوکوها (استنباطی)",
+      "speaker_evidence_fa": "کوکوهای گمشده، حساسیت، پرورش کوکوی جیبی و برادر صاحب کوجیرو؛ بافت مستقل این شخصیت.",
+      "applied_tone_fa": "خودمانی، نگران هنگام فرار و سپاسگزار/آموزنده هنگام تحویل.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x5045",
+      "profile_id": "cucco-lady",
+      "speaker_status": "بانوی کوکوها (استنباطی)",
+      "speaker_evidence_fa": "کوکوهای گمشده، حساسیت، پرورش کوکوی جیبی و برادر صاحب کوجیرو؛ بافت مستقل این شخصیت.",
+      "applied_tone_fa": "خودمانی، نگران هنگام فرار و سپاسگزار/آموزنده هنگام تحویل.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    }
+  ],
+  "final_assistant_checks": {
+    "agent_review_sha256": "a1e26e24fc6b2e18456f055b33a5c7c224894697760b9f3cc67d1b740cabee63",
+    "source_structure": "passed",
+    "fixed_digit_sequence": "passed",
+    "word_lint": "passed",
+    "inline_word_boundaries": "passed",
+    "nonprose_ids": [],
+    "human_approved": false,
+    "font_fit": "not-run; no private/font.json",
+    "in_game": "not-run"
+  },
+  "notes_fa": [
+    "مرجع ثابت cb61ded3cafe9784c5122bc0a3f21c37a42ecf88؛ impa، sheik، dampe، cucco-lady، carpenters-boss، kakariko-residents و guru-guru خوانده شدند. سه شخصیت نخست مصوب‌اند و بقیه الگوی عمومی‌اند.",
+    "همهٔ ۳۲ پیام کامل مقابله شدند؛ نجوای سایه، شش فرزانه، شاه اهریمن و قلاب‌انداز اصلاح شدند؛ بانگ‌زدن کوجیرو موسیقی نیست. شمار کوکوهای باقیمانده ۴/۳/۲/۱ و زمان زندهٔ مسابقه حفظ شدند.",
+    "502A ساکن نامشخص است؛ بیشتر انتساب‌ها بافتی‌اند. کوکوی جیبی و رئیس نجارها نام‌های توصیفی‌اند.",
+    "سنجش عرض/اجرا/تأیید انسانی انجام نشده؛ فونت غایب است."
+  ]
+}
