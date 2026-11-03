@@ -1,0 +1,331 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/session3x-09-0164-0193.json",
+  "translation_sha256": "3a52bd97c68d503a82b0a9f9971940b02c62815f94f2d175b07fa9ac9c99f6b5",
+  "scope_fa": "بازبینی و بازنویسی از پیش‌نویس قدیمی با مقابلهٔ تک‌تک پیام‌ها و کنترل‌ها با منبع؛ تعویض اصطلاح به‌تنهایی پذیرش نیست.",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x0164",
+      "profile_id": "saria",
+      "speaker_status": "inferred_ocarina_call",
+      "speaker_evidence_fa": "تماس ساریا و نقش او در فرزانگان از منبع؛ actor مستقلاً بررسی نشده.",
+      "applied_tone_fa": "ساریا D، همچنان صمیمی در مقام فرزانه؛ نگرانی و امید با زمینهٔ متن.",
+      "text_fragment_count": 10,
+      "status": "draft"
+    },
+    {
+      "id": "0x0165",
+      "profile_id": "saria",
+      "speaker_status": "inferred_ocarina_call",
+      "speaker_evidence_fa": "تماس ساریا و نقش او در فرزانگان از منبع؛ actor مستقلاً بررسی نشده.",
+      "applied_tone_fa": "ساریا D، همچنان صمیمی در مقام فرزانه؛ نگرانی و امید با زمینهٔ متن.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x0166",
+      "profile_id": "saria",
+      "speaker_status": "inferred_ocarina_call",
+      "speaker_evidence_fa": "تماس ساریا و نقش او در فرزانگان از منبع؛ actor مستقلاً بررسی نشده.",
+      "applied_tone_fa": "ساریا D، همچنان صمیمی در مقام فرزانه؛ نگرانی و امید با زمینهٔ متن.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x0167",
+      "profile_id": "saria",
+      "speaker_status": "inferred_ocarina_call",
+      "speaker_evidence_fa": "تماس ساریا و نقش او در فرزانگان از منبع؛ actor مستقلاً بررسی نشده.",
+      "applied_tone_fa": "ساریا D، همچنان صمیمی در مقام فرزانه؛ نگرانی و امید با زمینهٔ متن.",
+      "text_fragment_count": 8,
+      "status": "draft"
+    },
+    {
+      "id": "0x0168",
+      "profile_id": "saria",
+      "speaker_status": "inferred_ocarina_call",
+      "speaker_evidence_fa": "تماس ساریا و نقش او در فرزانگان از منبع؛ actor مستقلاً بررسی نشده.",
+      "applied_tone_fa": "ساریا D، همچنان صمیمی در مقام فرزانه؛ نگرانی و امید با زمینهٔ متن.",
+      "text_fragment_count": 11,
+      "status": "draft"
+    },
+    {
+      "id": "0x0169",
+      "profile_id": "saria",
+      "speaker_status": "inferred_ocarina_call",
+      "speaker_evidence_fa": "تماس ساریا و نقش او در فرزانگان از منبع؛ actor مستقلاً بررسی نشده.",
+      "applied_tone_fa": "ساریا D، همچنان صمیمی در مقام فرزانه؛ نگرانی و امید با زمینهٔ متن.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x016A",
+      "profile_id": "saria",
+      "speaker_status": "inferred_ocarina_call",
+      "speaker_evidence_fa": "تماس ساریا و نقش او در فرزانگان از منبع؛ actor مستقلاً بررسی نشده.",
+      "applied_tone_fa": "ساریا D، همچنان صمیمی در مقام فرزانه؛ نگرانی و امید با زمینهٔ متن.",
+      "text_fragment_count": 12,
+      "status": "draft"
+    },
+    {
+      "id": "0x016B",
+      "profile_id": "saria",
+      "speaker_status": "inferred_ocarina_call",
+      "speaker_evidence_fa": "تماس ساریا و نقش او در فرزانگان از منبع؛ actor مستقلاً بررسی نشده.",
+      "applied_tone_fa": "ساریا D، همچنان صمیمی در مقام فرزانه؛ نگرانی و امید با زمینهٔ متن.",
+      "text_fragment_count": 10,
+      "status": "draft"
+    },
+    {
+      "id": "0x016C",
+      "profile_id": "saria",
+      "speaker_status": "inferred_ocarina_call",
+      "speaker_evidence_fa": "تماس ساریا و نقش او در فرزانگان از منبع؛ actor مستقلاً بررسی نشده.",
+      "applied_tone_fa": "ساریا D، همچنان صمیمی در مقام فرزانه؛ نگرانی و امید با زمینهٔ متن.",
+      "text_fragment_count": 18,
+      "status": "draft"
+    },
+    {
+      "id": "0x016D",
+      "profile_id": "saria",
+      "speaker_status": "inferred_ocarina_call",
+      "speaker_evidence_fa": "تماس ساریا و نقش او در فرزانگان از منبع؛ actor مستقلاً بررسی نشده.",
+      "applied_tone_fa": "ساریا D، همچنان صمیمی در مقام فرزانه؛ نگرانی و امید با زمینهٔ متن.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x016E",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "کد فاقد نثر منبع عیناً مانده.",
+      "applied_tone_fa": "فاقد نثر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x016F",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "کد فاقد نثر منبع عیناً مانده.",
+      "applied_tone_fa": "فاقد نثر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x0180",
+      "profile_id": "navi",
+      "speaker_status": "inferred_companion_hint",
+      "speaker_evidence_fa": "پیام مشاهده/هشدار محیطی و NAME؛ انتساب از بافت است.",
+      "applied_tone_fa": "ناوی D، کنجکاو و روشن، در خطر قایق/سقف محتاط و جدی.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x0181",
+      "profile_id": "navi",
+      "speaker_status": "inferred_companion_hint",
+      "speaker_evidence_fa": "پیام مشاهده/هشدار محیطی و NAME؛ انتساب از بافت است.",
+      "applied_tone_fa": "ناوی D، کنجکاو و روشن، در خطر قایق/سقف محتاط و جدی.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x0182",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "کد فاقد نثر منبع عیناً مانده.",
+      "applied_tone_fa": "فاقد نثر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x0183",
+      "profile_id": "navi",
+      "speaker_status": "inferred_companion_hint",
+      "speaker_evidence_fa": "پیام مشاهده/هشدار محیطی و NAME؛ انتساب از بافت است.",
+      "applied_tone_fa": "ناوی D، کنجکاو و روشن، در خطر قایق/سقف محتاط و جدی.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x0184",
+      "profile_id": "navi",
+      "speaker_status": "inferred_companion_hint",
+      "speaker_evidence_fa": "پیام مشاهده/هشدار محیطی و NAME؛ انتساب از بافت است.",
+      "applied_tone_fa": "ناوی D، کنجکاو و روشن، در خطر قایق/سقف محتاط و جدی.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x0185",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "کد فاقد نثر منبع عیناً مانده.",
+      "applied_tone_fa": "فاقد نثر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x0186",
+      "profile_id": "navi",
+      "speaker_status": "inferred_companion_hint",
+      "speaker_evidence_fa": "پیام مشاهده/هشدار محیطی و NAME؛ انتساب از بافت است.",
+      "applied_tone_fa": "ناوی D، کنجکاو و روشن، در خطر قایق/سقف محتاط و جدی.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0187",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "کد فاقد نثر منبع عیناً مانده.",
+      "applied_tone_fa": "فاقد نثر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x0188",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "کد فاقد نثر منبع عیناً مانده.",
+      "applied_tone_fa": "فاقد نثر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x0189",
+      "profile_id": "navi",
+      "speaker_status": "inferred_companion_hint",
+      "speaker_evidence_fa": "پیام مشاهده/هشدار محیطی و NAME؛ انتساب از بافت است.",
+      "applied_tone_fa": "ناوی D، کنجکاو و روشن، در خطر قایق/سقف محتاط و جدی.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x018A",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "کد فاقد نثر منبع عیناً مانده.",
+      "applied_tone_fa": "فاقد نثر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x018B",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "کد فاقد نثر منبع عیناً مانده.",
+      "applied_tone_fa": "فاقد نثر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x018C",
+      "profile_id": "navi",
+      "speaker_status": "inferred_companion_hint",
+      "speaker_evidence_fa": "پیام مشاهده/هشدار محیطی و NAME؛ انتساب از بافت است.",
+      "applied_tone_fa": "ناوی D، کنجکاو و روشن، در خطر قایق/سقف محتاط و جدی.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x018D",
+      "profile_id": "navi",
+      "speaker_status": "inferred_companion_hint",
+      "speaker_evidence_fa": "پیام مشاهده/هشدار محیطی و NAME؛ انتساب از بافت است.",
+      "applied_tone_fa": "ناوی D، کنجکاو و روشن، در خطر قایق/سقف محتاط و جدی.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x018E",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "کد فاقد نثر منبع عیناً مانده.",
+      "applied_tone_fa": "فاقد نثر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x018F",
+      "profile_id": "navi",
+      "speaker_status": "inferred_companion_hint",
+      "speaker_evidence_fa": "پیام مشاهده/هشدار محیطی و NAME؛ انتساب از بافت است.",
+      "applied_tone_fa": "ناوی D، کنجکاو و روشن، در خطر قایق/سقف محتاط و جدی.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x0190",
+      "profile_id": "navi",
+      "speaker_status": "inferred_companion_hint",
+      "speaker_evidence_fa": "پیام مشاهده/هشدار محیطی و NAME؛ انتساب از بافت است.",
+      "applied_tone_fa": "ناوی D، کنجکاو و روشن، در خطر قایق/سقف محتاط و جدی.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0191",
+      "profile_id": "navi",
+      "speaker_status": "inferred_companion_hint",
+      "speaker_evidence_fa": "پیام مشاهده/هشدار محیطی و NAME؛ انتساب از بافت است.",
+      "applied_tone_fa": "ناوی D، کنجکاو و روشن، در خطر قایق/سقف محتاط و جدی.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x0192",
+      "profile_id": "navi",
+      "speaker_status": "inferred_companion_hint",
+      "speaker_evidence_fa": "پیام مشاهده/هشدار محیطی و NAME؛ انتساب از بافت است.",
+      "applied_tone_fa": "ناوی D، کنجکاو و روشن، در خطر قایق/سقف محتاط و جدی.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0193",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "کد فاقد نثر منبع عیناً مانده.",
+      "applied_tone_fa": "فاقد نثر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    }
+  ],
+  "validation": {
+    "catalog_and_independent_validator": "passed",
+    "fixed_digit_sequences_preserved": true,
+    "nonprose_ids_unchanged": [
+      "0x016E",
+      "0x016F",
+      "0x0182",
+      "0x0185",
+      "0x0187",
+      "0x0188",
+      "0x018A",
+      "0x018B",
+      "0x018E",
+      "0x0193"
+    ],
+    "assistant_source_review": true,
+    "human_approved": false,
+    "font_fit": "not-run; private/font.json absent",
+    "in_game": "not-run",
+    "reused_old_draft_as_review_input": true,
+    "review_notes_fa": [
+      "۳۲شناسه از source خوانده شد؛ کدهای بدوننثر بدون بازآفرینی باقی‌اند.",
+      "شش فرزانه با هفتمین فرزانه ادغام نشد؛ ترتیب گذشته/آینده و محبس قلمرو مقدس مطابق اصل است.",
+      "الههٔ صحرا نقل‌قول توصیفی است؛ هویت الهه/نام تازهٔ مصوب اختراع نشد.",
+      "یک/پنج/شش/هفتمین دراصل با حروف‌اند؛ مقابلهٔ معنایی درکنار آزمون رقم ثابت انجام شد.",
+      "سایهٔ هیولاها، نه نام دشمن یا راه‌حل جدید، حفظ شد؛ قایق کهنه تنها احتمال غرق‌شدن را می‌رساند."
+    ]
+  },
+  "policy_file_hashes": {
+    "saria": "c09d3bdbaf5fb0471d22df19d7dfddf80d94321caaa31cf32cea96391b86b0a7",
+    "navi": "0de32a3ef29a8acbeb5e644ce9f469dba5505257bb7cb21f00477f911c1e532f"
+  }
+}
