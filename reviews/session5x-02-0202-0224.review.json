@@ -1,0 +1,320 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/session5x-02-0202-0224.json",
+  "translation_sha256": "adc5adf97b3831a0cacd24283183ca9377ec102594248c02c53a80b3b45cb38b",
+  "scope_fa": "بازبینی و بازنویسی از پیش‌نویس قدیمی با مقابلهٔ تک‌تک پیام‌ها و کنترل‌ها با منبع؛ تعویض اصطلاح به‌تنهایی پذیرش نیست.",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x0202",
+      "profile_id": "sign-or-system",
+      "speaker_status": "unconfirmed_or_environmental",
+      "speaker_evidence_fa": "تابلو/راهنمای در یا مقررات مغازه؛ گویندهٔ زنده فرض نشده.",
+      "applied_tone_fa": "روشن و نوشتاری متناسب با تابلو.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x0203",
+      "profile_id": "sign-or-system",
+      "speaker_status": "unconfirmed_or_environmental",
+      "speaker_evidence_fa": "تابلو/راهنمای در یا مقررات مغازه؛ گویندهٔ زنده فرض نشده.",
+      "applied_tone_fa": "روشن و نوشتاری متناسب با تابلو.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x0204",
+      "profile_id": "sign-or-system",
+      "speaker_status": "unconfirmed_or_environmental",
+      "speaker_evidence_fa": "تابلو/راهنمای در یا مقررات مغازه؛ گویندهٔ زنده فرض نشده.",
+      "applied_tone_fa": "روشن و نوشتاری متناسب با تابلو.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0207",
+      "profile_id": "sign-or-system",
+      "speaker_status": "unconfirmed_or_environmental",
+      "speaker_evidence_fa": "تابلو/راهنمای در یا مقررات مغازه؛ گویندهٔ زنده فرض نشده.",
+      "applied_tone_fa": "روشن و نوشتاری متناسب با تابلو.",
+      "text_fragment_count": 21,
+      "status": "draft"
+    },
+    {
+      "id": "0x0208",
+      "profile_id": "inscription",
+      "speaker_status": "environmental_writing_or_riddle",
+      "speaker_evidence_fa": "متن کتیبه/معمای محیطی، بدون انتساب به شخصیت مشخص.",
+      "applied_tone_fa": "نوشتاری موجز با حفظ ابهام؛ راه‌حل تازه افزوده نشده.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0209",
+      "profile_id": "inscription",
+      "speaker_status": "environmental_writing_or_riddle",
+      "speaker_evidence_fa": "متن کتیبه/معمای محیطی، بدون انتساب به شخصیت مشخص.",
+      "applied_tone_fa": "نوشتاری موجز با حفظ ابهام؛ راه‌حل تازه افزوده نشده.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x020A",
+      "profile_id": "inscription",
+      "speaker_status": "environmental_writing_or_riddle",
+      "speaker_evidence_fa": "متن کتیبه/معمای محیطی، بدون انتساب به شخصیت مشخص.",
+      "applied_tone_fa": "نوشتاری موجز با حفظ ابهام؛ راه‌حل تازه افزوده نشده.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x020B",
+      "profile_id": "sign-or-system",
+      "speaker_status": "unconfirmed_or_environmental",
+      "speaker_evidence_fa": "تابلو/راهنمای در یا مقررات مغازه؛ گویندهٔ زنده فرض نشده.",
+      "applied_tone_fa": "روشن و نوشتاری متناسب با تابلو.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x020C",
+      "profile_id": "inscription",
+      "speaker_status": "environmental_writing_or_riddle",
+      "speaker_evidence_fa": "متن کتیبه/معمای محیطی، بدون انتساب به شخصیت مشخص.",
+      "applied_tone_fa": "نوشتاری موجز با حفظ ابهام؛ راه‌حل تازه افزوده نشده.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x020D",
+      "profile_id": "sign-or-system",
+      "speaker_status": "unconfirmed_or_environmental",
+      "speaker_evidence_fa": "تابلو/راهنمای در یا مقررات مغازه؛ گویندهٔ زنده فرض نشده.",
+      "applied_tone_fa": "روشن و نوشتاری متناسب با تابلو.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x020E",
+      "profile_id": "sign-or-system",
+      "speaker_status": "unconfirmed_or_environmental",
+      "speaker_evidence_fa": "تابلو/راهنمای در یا مقررات مغازه؛ گویندهٔ زنده فرض نشده.",
+      "applied_tone_fa": "روشن و نوشتاری متناسب با تابلو.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x020F",
+      "profile_id": "sign-or-system",
+      "speaker_status": "unconfirmed_or_environmental",
+      "speaker_evidence_fa": "تابلو/راهنمای در یا مقررات مغازه؛ گویندهٔ زنده فرض نشده.",
+      "applied_tone_fa": "روشن و نوشتاری متناسب با تابلو.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x0210",
+      "profile_id": "sign-or-system",
+      "speaker_status": "unconfirmed_or_environmental",
+      "speaker_evidence_fa": "تابلو/راهنمای در یا مقررات مغازه؛ گویندهٔ زنده فرض نشده.",
+      "applied_tone_fa": "روشن و نوشتاری متناسب با تابلو.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0211",
+      "profile_id": "sign-or-system",
+      "speaker_status": "unconfirmed_or_environmental",
+      "speaker_evidence_fa": "تابلو/راهنمای در یا مقررات مغازه؛ گویندهٔ زنده فرض نشده.",
+      "applied_tone_fa": "روشن و نوشتاری متناسب با تابلو.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x0212",
+      "profile_id": "inscription",
+      "speaker_status": "environmental_writing_or_riddle",
+      "speaker_evidence_fa": "متن کتیبه/معمای محیطی، بدون انتساب به شخصیت مشخص.",
+      "applied_tone_fa": "نوشتاری موجز با حفظ ابهام؛ راه‌حل تازه افزوده نشده.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x0213",
+      "profile_id": "inscription",
+      "speaker_status": "environmental_writing_or_riddle",
+      "speaker_evidence_fa": "متن کتیبه/معمای محیطی، بدون انتساب به شخصیت مشخص.",
+      "applied_tone_fa": "نوشتاری موجز با حفظ ابهام؛ راه‌حل تازه افزوده نشده.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x0214",
+      "profile_id": "inscription",
+      "speaker_status": "environmental_writing_or_riddle",
+      "speaker_evidence_fa": "متن کتیبه/معمای محیطی، بدون انتساب به شخصیت مشخص.",
+      "applied_tone_fa": "نوشتاری موجز با حفظ ابهام؛ راه‌حل تازه افزوده نشده.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x0215",
+      "profile_id": "inscription",
+      "speaker_status": "environmental_writing_or_riddle",
+      "speaker_evidence_fa": "متن کتیبه/معمای محیطی، بدون انتساب به شخصیت مشخص.",
+      "applied_tone_fa": "نوشتاری موجز با حفظ ابهام؛ راه‌حل تازه افزوده نشده.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x0216",
+      "profile_id": "sign-or-system",
+      "speaker_status": "unconfirmed_or_environmental",
+      "speaker_evidence_fa": "تابلو/راهنمای در یا مقررات مغازه؛ گویندهٔ زنده فرض نشده.",
+      "applied_tone_fa": "روشن و نوشتاری متناسب با تابلو.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x0217",
+      "profile_id": "kokiri-villagers",
+      "speaker_status": "inferred_instructional_npc",
+      "speaker_evidence_fa": "آموزش خطاب‌کردن NPC؛ گوینده از رکورد به‌تنهایی قطعی نیست.",
+      "applied_tone_fa": "ساده و دوستانه، قیمت/دکمه/منطق تغییری ندارد؛ پروفایل عمومی.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x0218",
+      "profile_id": "kokiri-villagers",
+      "speaker_status": "inferred_instructional_npc",
+      "speaker_evidence_fa": "آموزش خطاب‌کردن NPC؛ گوینده از رکورد به‌تنهایی قطعی نیست.",
+      "applied_tone_fa": "ساده و دوستانه، قیمت/دکمه/منطق تغییری ندارد؛ پروفایل عمومی.",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x021A",
+      "profile_id": "inscription",
+      "speaker_status": "environmental_writing_or_riddle",
+      "speaker_evidence_fa": "متن کتیبه/معمای محیطی، بدون انتساب به شخصیت مشخص.",
+      "applied_tone_fa": "نوشتاری موجز با حفظ ابهام؛ راه‌حل تازه افزوده نشده.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x021B",
+      "profile_id": "inscription",
+      "speaker_status": "environmental_writing_or_riddle",
+      "speaker_evidence_fa": "متن کتیبه/معمای محیطی، بدون انتساب به شخصیت مشخص.",
+      "applied_tone_fa": "نوشتاری موجز با حفظ ابهام؛ راه‌حل تازه افزوده نشده.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x021C",
+      "profile_id": "goron-villagers",
+      "speaker_status": "inferred_prisoner",
+      "speaker_evidence_fa": "ندای زندانی از سلول؛ هویت گورون احتمالی و تأیید callsite نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم، فوری و روشن.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x021D",
+      "profile_id": "kakariko-residents",
+      "speaker_status": "inferred_parent",
+      "speaker_evidence_fa": "گوینده دربارهٔ پسرش صحبت می‌کند؛ نام و جنسیت والد تعیین نشده.",
+      "applied_tone_fa": "گرم و ساده طبق موقعیت، بدون لهجه.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x021E",
+      "profile_id": "kakariko-residents",
+      "speaker_status": "inferred_parent",
+      "speaker_evidence_fa": "گوینده دربارهٔ پسرش صحبت می‌کند؛ نام و جنسیت والد تعیین نشده.",
+      "applied_tone_fa": "گرم و ساده طبق موقعیت، بدون لهجه.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x021F",
+      "profile_id": "inscription",
+      "speaker_status": "environmental_writing_or_riddle",
+      "speaker_evidence_fa": "متن کتیبه/معمای محیطی، بدون انتساب به شخصیت مشخص.",
+      "applied_tone_fa": "نوشتاری موجز با حفظ ابهام؛ راه‌حل تازه افزوده نشده.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x0220",
+      "profile_id": "inscription",
+      "speaker_status": "environmental_writing_or_riddle",
+      "speaker_evidence_fa": "متن کتیبه/معمای محیطی، بدون انتساب به شخصیت مشخص.",
+      "applied_tone_fa": "نوشتاری موجز با حفظ ابهام؛ راه‌حل تازه افزوده نشده.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x0221",
+      "profile_id": "inscription",
+      "speaker_status": "environmental_writing_or_riddle",
+      "speaker_evidence_fa": "متن کتیبه/معمای محیطی، بدون انتساب به شخصیت مشخص.",
+      "applied_tone_fa": "نوشتاری موجز با حفظ ابهام؛ راه‌حل تازه افزوده نشده.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0222",
+      "profile_id": "sign-or-system",
+      "speaker_status": "unconfirmed_or_environmental",
+      "speaker_evidence_fa": "تابلو/راهنمای در یا مقررات مغازه؛ گویندهٔ زنده فرض نشده.",
+      "applied_tone_fa": "روشن و نوشتاری متناسب با تابلو.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x0223",
+      "profile_id": "sign-or-system",
+      "speaker_status": "unconfirmed_or_environmental",
+      "speaker_evidence_fa": "تابلو/راهنمای در یا مقررات مغازه؛ گویندهٔ زنده فرض نشده.",
+      "applied_tone_fa": "روشن و نوشتاری متناسب با تابلو.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x0224",
+      "profile_id": "inscription",
+      "speaker_status": "environmental_writing_or_riddle",
+      "speaker_evidence_fa": "متن کتیبه/معمای محیطی، بدون انتساب به شخصیت مشخص.",
+      "applied_tone_fa": "نوشتاری موجز با حفظ ابهام؛ راه‌حل تازه افزوده نشده.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    }
+  ],
+  "validation": {
+    "catalog_and_independent_validator": "passed",
+    "fixed_digit_sequences_preserved": true,
+    "nonprose_ids_unchanged": [],
+    "assistant_source_review": true,
+    "human_approved": false,
+    "font_fit": "not-run; private/font.json absent",
+    "in_game": "not-run",
+    "reused_old_draft_as_review_input": true,
+    "review_notes_fa": [
+      "هر۳۲پیام از منبع وکنترل‌ها مقابله شد؛ قرض نقاب با خرید اشتباه نشده و هرمدل فقط یک‌بار قابل فروش ماند.",
+      "Bazaar=بازارچه موقت است؛ موضوع واژه‌نامه باز مانده، Market با آن یکی نشد.",
+      "کتبه‌ها راه‌حل معما را صریح نکرده‌اند؛ نوای خاندان سلطنتی به نام خاص جدید تبدیل نشد.",
+      "نام نقاب‌فروشی شادمان از نام مصوب فروشنده مشتق است ولی خود عنوان مدخل مصوب جدا ندارد."
+    ]
+  },
+  "policy_file_hashes": {
+    "kokiri-villagers": "8fc0f562a707f67991101335feba958a8bedba925ce93820300e82e7153d7295",
+    "goron-villagers": "a30680a917eeeca5d5dc1aa470e462b6a8ea23ccf1e1e2b42091b2a213ebadc7",
+    "kakariko-residents": "91dfc6d09ca7208f1ee5bd357f3f8216764e6997f8b51fe34224ae654951a664"
+  }
+}
