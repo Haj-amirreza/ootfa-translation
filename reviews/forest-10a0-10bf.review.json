@@ -1,299 +1,300 @@
 {
- "format": "ootfa-retranslation-review-v1",
- "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
- "translation_file": "translations/forest-10a0-10bf.json",
- "translation_sha256": "7efbc3a17fa1cf047899a9d739ebc5bfd4946d3b64a30cd205c4ad6bbe332f26",
- "scope_fa": "",
- "terms_applied_fa": [],
- "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
- "entries": [
-  {
-   "id": "0x10A0",
-   "profile_id": "business-scrubs",
-   "speaker_status": "Business Scrub",
-   "speaker_evidence_fa": "فروش پس از شکست",
-   "applied_tone_fa": "ترسیده و چاپلوس",
-   "text_fragment_count": 4,
-   "status": "draft"
-  },
-  {
-   "id": "0x10A1",
-   "profile_id": "business-scrubs",
-   "speaker_status": "Business Scrub",
-   "speaker_evidence_fa": "فروش پس از شکست",
-   "applied_tone_fa": "ترسیده و چاپلوس",
-   "text_fragment_count": 4,
-   "status": "draft"
-  },
-  {
-   "id": "0x10A2",
-   "profile_id": "business-scrubs",
-   "speaker_status": "Business Scrub",
-   "speaker_evidence_fa": "فروش پس از شکست",
-   "applied_tone_fa": "ترسیده و چاپلوس",
-   "text_fragment_count": 5,
-   "status": "draft"
-  },
-  {
-   "id": "0x10A3",
-   "profile_id": "business-scrubs",
-   "speaker_status": "Business Scrub",
-   "speaker_evidence_fa": "پیشنهاد معامله",
-   "applied_tone_fa": "زرنگ و سریع",
-   "text_fragment_count": 3,
-   "status": "draft"
-  },
-  {
-   "id": "0x10A4",
-   "profile_id": "business-scrubs",
-   "speaker_status": "Business Scrub",
-   "speaker_evidence_fa": "رد معامله",
-   "applied_tone_fa": "دلخور و بامزه",
-   "text_fragment_count": 2,
-   "status": "draft"
-  },
-  {
-   "id": "0x10A5",
-   "profile_id": "business-scrubs",
-   "speaker_status": "Business Scrub",
-   "speaker_evidence_fa": "پول ناکافی",
-   "applied_tone_fa": "فروشنده",
-   "text_fragment_count": 2,
-   "status": "draft"
-  },
-  {
-   "id": "0x10A6",
-   "profile_id": "business-scrubs",
-   "speaker_status": "Business Scrub",
-   "speaker_evidence_fa": "خرید ناممکن",
-   "applied_tone_fa": "فروشنده",
-   "text_fragment_count": 2,
-   "status": "draft"
-  },
-  {
-   "id": "0x10A7",
-   "profile_id": "business-scrubs",
-   "speaker_status": "Business Scrub",
-   "speaker_evidence_fa": "پس از خرید",
-   "applied_tone_fa": "چاپلوس",
-   "text_fragment_count": 1,
-   "status": "draft"
-  },
-  {
-   "id": "0x10A8",
-   "profile_id": "saria",
-   "speaker_status": "Saria",
-   "speaker_evidence_fa": "حریم سپند بیشه، کودکی",
-   "applied_tone_fa": "صمیمی و کمی رازآلود",
-   "text_fragment_count": 15,
-   "status": "draft"
-  },
-  {
-   "id": "0x10A9",
-   "profile_id": "saria",
-   "speaker_status": "Saria",
-   "speaker_evidence_fa": "آموزش نوای ساریا",
-   "applied_tone_fa": "مشتاق و دوستانه",
-   "text_fragment_count": 4,
-   "status": "draft"
-  },
-  {
-   "id": "0x10AA",
-   "profile_id": "saria",
-   "speaker_status": "Saria",
-   "speaker_evidence_fa": "آموزش نوای ساریا",
-   "applied_tone_fa": "روشن و دوستانه",
-   "text_fragment_count": 3,
-   "status": "draft"
-  },
-  {
-   "id": "0x10AB",
-   "profile_id": "saria",
-   "speaker_status": "Saria",
-   "speaker_evidence_fa": "رد کردن",
-   "applied_tone_fa": "شوخ و دلخور",
-   "text_fragment_count": 3,
-   "status": "draft"
-  },
-  {
-   "id": "0x10AC",
-   "profile_id": "saria",
-   "speaker_status": "Saria",
-   "speaker_evidence_fa": "پس از یادگیری نوا",
-   "applied_tone_fa": "شاد و گرم",
-   "text_fragment_count": 3,
-   "status": "draft"
-  },
-  {
-   "id": "0x10AD",
-   "profile_id": "saria",
-   "speaker_status": "Saria",
-   "speaker_evidence_fa": "پس از یادگیری نوا",
-   "applied_tone_fa": "گرم",
-   "text_fragment_count": 5,
-   "status": "draft"
-  },
-  {
-   "id": "0x10AE",
-   "profile_id": "saria",
-   "speaker_status": "Saria",
-   "speaker_evidence_fa": "اوکارینای پریان هدیهٔ ساریا",
-   "applied_tone_fa": "صمیمی",
-   "text_fragment_count": 2,
-   "status": "draft"
-  },
-  {
-   "id": "0x10AF",
-   "profile_id": "ambiguous",
-   "speaker_status": "ambiguous (Lost Woods target)",
-   "speaker_evidence_fa": "بازی هدف در بیشهٔ سرگردانی",
-   "applied_tone_fa": "هیجان‌زده",
-   "text_fragment_count": 6,
-   "status": "draft"
-  },
-  {
-   "id": "0x10B0",
-   "profile_id": "kokiri-villagers",
-   "speaker_status": "ambiguous",
-   "speaker_evidence_fa": "هفت سال بعد",
-   "applied_tone_fa": "کمک‌کننده",
-   "text_fragment_count": 4,
-   "status": "draft"
-  },
-  {
-   "id": "0x10B1",
-   "profile_id": "narration",
-   "speaker_status": "narration",
-   "speaker_evidence_fa": "توصیف وضعیت",
-   "applied_tone_fa": "خنثی",
-   "text_fragment_count": 2,
-   "status": "draft"
-  },
-  {
-   "id": "0x10B2",
-   "profile_id": "grog",
-   "speaker_status": "Grog",
-   "speaker_evidence_fa": "بیشهٔ سرگردانی، بزرگسالی؛ زنجیرهٔ معامله",
-   "applied_tone_fa": "ناامید و ملتمس",
-   "text_fragment_count": 14,
-   "status": "draft"
-  },
-  {
-   "id": "0x10B3",
-   "profile_id": "grog",
-   "speaker_status": "Grog",
-   "speaker_evidence_fa": "زنجیرهٔ معامله",
-   "applied_tone_fa": "عجول",
-   "text_fragment_count": 4,
-   "status": "draft"
-  },
-  {
-   "id": "0x10B4",
-   "profile_id": "grog",
-   "speaker_status": "Grog",
-   "speaker_evidence_fa": "رد کردن",
-   "applied_tone_fa": "رنجیده و تلخ",
-   "text_fragment_count": 4,
-   "status": "draft"
-  },
-  {
-   "id": "0x10B5",
-   "profile_id": "kokiri-villagers",
-   "speaker_status": "ambiguous",
-   "speaker_evidence_fa": "کودکی",
-   "applied_tone_fa": "دوستانه",
-   "text_fragment_count": 2,
-   "status": "draft"
-  },
-  {
-   "id": "0x10B6",
-   "profile_id": "grog",
-   "speaker_status": "Grog",
-   "speaker_evidence_fa": "زنجیرهٔ معامله",
-   "applied_tone_fa": "عجول و تلخ",
-   "text_fragment_count": 3,
-   "status": "draft"
-  },
-  {
-   "id": "0x10B7",
-   "profile_id": "fado",
-   "speaker_status": "Fado (adult Lost Woods)",
-   "speaker_evidence_fa": "زنجیرهٔ معامله؛ گروگ رفته",
-   "applied_tone_fa": "مرموز و ترسناک",
-   "text_fragment_count": 7,
-   "status": "draft"
-  },
-  {
-   "id": "0x10B8",
-   "profile_id": "fado",
-   "speaker_status": "Fado (adult Lost Woods)",
-   "speaker_evidence_fa": "زنجیرهٔ معامله",
-   "applied_tone_fa": "مرموز",
-   "text_fragment_count": 4,
-   "status": "draft"
-  },
-  {
-   "id": "0x10B9",
-   "profile_id": "fado",
-   "speaker_status": "Fado (adult Lost Woods)",
-   "speaker_evidence_fa": "زنجیرهٔ معامله",
-   "applied_tone_fa": "مرموز و ترسناک",
-   "text_fragment_count": 3,
-   "status": "draft"
-  },
-  {
-   "id": "0x10BA",
-   "profile_id": "forest-shopkeeper",
-   "speaker_status": "Kokiri Shopkeeper",
-   "speaker_evidence_fa": "فروشگاه بیشه",
-   "applied_tone_fa": "خوش‌برخورد",
-   "text_fragment_count": 1,
-   "status": "draft"
-  },
-  {
-   "id": "0x10BB",
-   "profile_id": "skull-kid",
-   "speaker_status": "Skull Kid",
-   "speaker_evidence_fa": "بیشهٔ سرگردانی؛ پارهٔ گوهر جان",
-   "applied_tone_fa": "شاد و بازیگوش",
-   "text_fragment_count": 4,
-   "status": "draft"
-  },
-  {
-   "id": "0x10BC",
-   "profile_id": "ambiguous",
-   "speaker_status": "ambiguous",
-   "speaker_evidence_fa": "احتمالاً مربوط به نقاب‌ها",
-   "applied_tone_fa": "دلخور و بامزه",
-   "text_fragment_count": 3,
-   "status": "draft"
-  },
-  {
-   "id": "0x10BD",
-   "profile_id": "skull-kid",
-   "speaker_status": "ambiguous (Skull Kid?)",
-   "speaker_evidence_fa": "بیشهٔ سرگردانی",
-   "applied_tone_fa": "بازیگوش",
-   "text_fragment_count": 1,
-   "status": "draft"
-  },
-  {
-   "id": "0x10BE",
-   "profile_id": "ambiguous",
-   "speaker_status": "ambiguous (Lost Woods ocarina game group)",
-   "speaker_evidence_fa": "بازی اوکارینا",
-   "applied_tone_fa": "دوستانه",
-   "text_fragment_count": 3,
-   "status": "draft"
-  },
-  {
-   "id": "0x10BF",
-   "profile_id": "ambiguous",
-   "speaker_status": "ambiguous (Lost Woods ocarina game group)",
-   "speaker_evidence_fa": "پایان بازی اوکارینا",
-   "applied_tone_fa": "دوستانه",
-   "text_fragment_count": 3,
-   "status": "draft"
-  }
- ]
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/forest-10a0-10bf.json",
+  "translation_sha256": "6771d147707c3fae169049ac6872d324feb2a4cde5a178ba65af4ade30f0d300",
+  "scope_fa": "",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x10A0",
+      "profile_id": "business-scrubs",
+      "speaker_status": "Business Scrub",
+      "speaker_evidence_fa": "فروش پس از شکست",
+      "applied_tone_fa": "ترسیده و چاپلوس",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x10A1",
+      "profile_id": "business-scrubs",
+      "speaker_status": "Business Scrub",
+      "speaker_evidence_fa": "فروش پس از شکست",
+      "applied_tone_fa": "ترسیده و چاپلوس",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x10A2",
+      "profile_id": "business-scrubs",
+      "speaker_status": "Business Scrub",
+      "speaker_evidence_fa": "فروش پس از شکست",
+      "applied_tone_fa": "ترسیده و چاپلوس",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x10A3",
+      "profile_id": "business-scrubs",
+      "speaker_status": "Business Scrub",
+      "speaker_evidence_fa": "پیشنهاد معامله",
+      "applied_tone_fa": "زرنگ و سریع",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x10A4",
+      "profile_id": "business-scrubs",
+      "speaker_status": "Business Scrub",
+      "speaker_evidence_fa": "رد معامله",
+      "applied_tone_fa": "دلخور و بامزه",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x10A5",
+      "profile_id": "business-scrubs",
+      "speaker_status": "Business Scrub",
+      "speaker_evidence_fa": "پول ناکافی",
+      "applied_tone_fa": "فروشنده",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x10A6",
+      "profile_id": "business-scrubs",
+      "speaker_status": "Business Scrub",
+      "speaker_evidence_fa": "خرید ناممکن",
+      "applied_tone_fa": "فروشنده",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x10A7",
+      "profile_id": "business-scrubs",
+      "speaker_status": "Business Scrub",
+      "speaker_evidence_fa": "پس از خرید",
+      "applied_tone_fa": "چاپلوس",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x10A8",
+      "profile_id": "saria",
+      "speaker_status": "Saria",
+      "speaker_evidence_fa": "حریم سپند بیشه، کودکی",
+      "applied_tone_fa": "صمیمی و کمی رازآلود",
+      "text_fragment_count": 15,
+      "status": "draft"
+    },
+    {
+      "id": "0x10A9",
+      "profile_id": "saria",
+      "speaker_status": "Saria",
+      "speaker_evidence_fa": "آموزش نوای ساریا",
+      "applied_tone_fa": "مشتاق و دوستانه",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x10AA",
+      "profile_id": "saria",
+      "speaker_status": "Saria",
+      "speaker_evidence_fa": "آموزش نوای ساریا",
+      "applied_tone_fa": "روشن و دوستانه",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x10AB",
+      "profile_id": "saria",
+      "speaker_status": "Saria",
+      "speaker_evidence_fa": "رد کردن",
+      "applied_tone_fa": "شوخ و دلخور",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x10AC",
+      "profile_id": "saria",
+      "speaker_status": "Saria",
+      "speaker_evidence_fa": "پس از یادگیری نوا",
+      "applied_tone_fa": "شاد و گرم",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x10AD",
+      "profile_id": "saria",
+      "speaker_status": "Saria",
+      "speaker_evidence_fa": "پس از یادگیری نوا",
+      "applied_tone_fa": "گرم",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x10AE",
+      "profile_id": "saria",
+      "speaker_status": "Saria",
+      "speaker_evidence_fa": "اوکارینای پریان هدیهٔ ساریا",
+      "applied_tone_fa": "صمیمی",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x10AF",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous (Lost Woods target)",
+      "speaker_evidence_fa": "بازی هدف در بیشهٔ سرگردانی",
+      "applied_tone_fa": "هیجان‌زده",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x10B0",
+      "profile_id": "kokiri-villagers",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "هفت سال بعد",
+      "applied_tone_fa": "کمک‌کننده",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x10B1",
+      "profile_id": "narration",
+      "speaker_status": "narration",
+      "speaker_evidence_fa": "توصیف وضعیت",
+      "applied_tone_fa": "خنثی",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x10B2",
+      "profile_id": "grog",
+      "speaker_status": "Grog",
+      "speaker_evidence_fa": "بیشهٔ سرگردانی، بزرگسالی؛ زنجیرهٔ معامله",
+      "applied_tone_fa": "ناامید و ملتمس",
+      "text_fragment_count": 14,
+      "status": "draft"
+    },
+    {
+      "id": "0x10B3",
+      "profile_id": "grog",
+      "speaker_status": "Grog",
+      "speaker_evidence_fa": "زنجیرهٔ معامله",
+      "applied_tone_fa": "عجول",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x10B4",
+      "profile_id": "grog",
+      "speaker_status": "Grog",
+      "speaker_evidence_fa": "رد کردن",
+      "applied_tone_fa": "رنجیده و تلخ",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x10B5",
+      "profile_id": "kokiri-villagers",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "کودکی",
+      "applied_tone_fa": "دوستانه",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x10B6",
+      "profile_id": "grog",
+      "speaker_status": "Grog",
+      "speaker_evidence_fa": "زنجیرهٔ معامله",
+      "applied_tone_fa": "عجول و تلخ",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x10B7",
+      "profile_id": "fado",
+      "speaker_status": "Fado (adult Lost Woods)",
+      "speaker_evidence_fa": "زنجیرهٔ معامله؛ گروگ رفته",
+      "applied_tone_fa": "مرموز و ترسناک",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x10B8",
+      "profile_id": "fado",
+      "speaker_status": "Fado (adult Lost Woods)",
+      "speaker_evidence_fa": "زنجیرهٔ معامله",
+      "applied_tone_fa": "مرموز",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x10B9",
+      "profile_id": "fado",
+      "speaker_status": "Fado (adult Lost Woods)",
+      "speaker_evidence_fa": "زنجیرهٔ معامله",
+      "applied_tone_fa": "مرموز و ترسناک",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x10BA",
+      "profile_id": "forest-shopkeeper",
+      "speaker_status": "Kokiri Shopkeeper",
+      "speaker_evidence_fa": "فروشگاه بیشه",
+      "applied_tone_fa": "خوش‌برخورد",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x10BB",
+      "profile_id": "skull-kid",
+      "speaker_status": "Skull Kid",
+      "speaker_evidence_fa": "بیشهٔ سرگردانی؛ پارهٔ گوهر جان",
+      "applied_tone_fa": "شاد و بازیگوش",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x10BC",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "احتمالاً مربوط به نقاب‌ها",
+      "applied_tone_fa": "دلخور و بامزه",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x10BD",
+      "profile_id": "skull-kid",
+      "speaker_status": "ambiguous (Skull Kid?)",
+      "speaker_evidence_fa": "بیشهٔ سرگردانی",
+      "applied_tone_fa": "بازیگوش",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x10BE",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous (Lost Woods ocarina game group)",
+      "speaker_evidence_fa": "بازی اوکارینا",
+      "applied_tone_fa": "دوستانه",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x10BF",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous (Lost Woods ocarina game group)",
+      "speaker_evidence_fa": "پایان بازی اوکارینا",
+      "applied_tone_fa": "دوستانه",
+      "text_fragment_count": 3,
+      "status": "draft"
+    }
+  ],
+  "revision_note_fa": "اصلاح‌های این نشست در reviews/discovery-audit-20261103.json ثبت شده؛ تأیید انسانی و داخل بازی انجام نشده."
 }

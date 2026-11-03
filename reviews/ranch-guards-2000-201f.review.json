@@ -1,299 +1,300 @@
 {
- "format": "ootfa-retranslation-review-v1",
- "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
- "translation_file": "translations/ranch-guards-2000-201f.json",
- "translation_sha256": "ae1d9cdcc4a555e7c9448b7895a2fd4c98c8c7a60ff9e73517ca5b2f4c2b84ba",
- "scope_fa": "",
- "terms_applied_fa": [],
- "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
- "entries": [
-  {
-   "id": "0x2000",
-   "profile_id": "malon",
-   "speaker_status": "Malon (adult)",
-   "speaker_evidence_fa": "پس از آزادسازی چراگاه لون‌لون",
-   "applied_tone_fa": "شاد و صمیمی",
-   "text_fragment_count": 31,
-   "status": "draft"
-  },
-  {
-   "id": "0x2001",
-   "profile_id": "malon",
-   "speaker_status": "Malon (adult)",
-   "speaker_evidence_fa": "پس از گرفتن اپونا",
-   "applied_tone_fa": "گرم",
-   "text_fragment_count": 12,
-   "status": "draft"
-  },
-  {
-   "id": "0x2002",
-   "profile_id": "malon",
-   "speaker_status": "Malon (adult)",
-   "speaker_evidence_fa": "چراگاه",
-   "applied_tone_fa": "شاد",
-   "text_fragment_count": 5,
-   "status": "draft"
-  },
-  {
-   "id": "0x2003",
-   "profile_id": "malon",
-   "speaker_status": "Malon (adult)",
-   "speaker_evidence_fa": "مسیر مانع",
-   "applied_tone_fa": "پرشور",
-   "text_fragment_count": 14,
-   "status": "draft"
-  },
-  {
-   "id": "0x2004",
-   "profile_id": "malon",
-   "speaker_status": "Malon (adult)",
-   "speaker_evidence_fa": "نتیجهٔ مسیر مانع",
-   "applied_tone_fa": "دلگرم‌کننده",
-   "text_fragment_count": 7,
-   "status": "draft"
-  },
-  {
-   "id": "0x2005",
-   "profile_id": "princess-zelda",
-   "speaker_status": "Princess Zelda",
-   "speaker_evidence_fa": "پیام ذهنی",
-   "applied_tone_fa": "آرام و فوری",
-   "text_fragment_count": 2,
-   "status": "draft"
-  },
-  {
-   "id": "0x2006",
-   "profile_id": "ambiguous",
-   "speaker_status": "Cow",
-   "speaker_evidence_fa": "نواختن نوای اپونا برای گاو",
-   "applied_tone_fa": "بامزه",
-   "text_fragment_count": 5,
-   "status": "draft"
-  },
-  {
-   "id": "0x2007",
-   "profile_id": "ambiguous",
-   "speaker_status": "Cow",
-   "speaker_evidence_fa": "گاو",
-   "applied_tone_fa": "بامزه",
-   "text_fragment_count": 2,
-   "status": "draft"
-  },
-  {
-   "id": "0x2008",
-   "profile_id": "princess-zelda",
-   "speaker_status": "Princess Zelda",
-   "speaker_evidence_fa": "پیام زلدا هنگام گرفتن اوکارینای زمان",
-   "applied_tone_fa": "آرام و اندوهگین",
-   "text_fragment_count": 9,
-   "status": "draft"
-  },
-  {
-   "id": "0x2009",
-   "profile_id": "princess-zelda",
-   "speaker_status": "Princess Zelda",
-   "speaker_evidence_fa": "ادامهٔ 0x2008",
-   "applied_tone_fa": "جدی و فوری",
-   "text_fragment_count": 5,
-   "status": "draft"
-  },
-  {
-   "id": "0x200A",
-   "profile_id": "death-mountain-gatekeeper",
-   "speaker_status": "Kakariko gate guard",
-   "speaker_evidence_fa": "نقاب کیتون",
-   "applied_tone_fa": "شوخ و خودمانی",
-   "text_fragment_count": 9,
-   "status": "draft"
-  },
-  {
-   "id": "0x200B",
-   "profile_id": "death-mountain-gatekeeper",
-   "speaker_status": "Kakariko gate guard",
-   "speaker_evidence_fa": "نقاب کیتون",
-   "applied_tone_fa": "ملتمس",
-   "text_fragment_count": 3,
-   "status": "draft"
-  },
-  {
-   "id": "0x200C",
-   "profile_id": "death-mountain-gatekeeper",
-   "speaker_status": "Kakariko gate guard",
-   "speaker_evidence_fa": "رد فروش",
-   "applied_tone_fa": "شوخ",
-   "text_fragment_count": 3,
-   "status": "draft"
-  },
-  {
-   "id": "0x200D",
-   "profile_id": "talon",
-   "speaker_status": "Talon",
-   "speaker_evidence_fa": "پس از بیدارشدن در کاخ",
-   "applied_tone_fa": "خواب‌آلود و خوش‌قلب",
-   "text_fragment_count": 12,
-   "status": "draft"
-  },
-  {
-   "id": "0x200E",
-   "profile_id": "death-mountain-gatekeeper",
-   "speaker_status": "Death Mountain gate guard",
-   "speaker_evidence_fa": "دروازهٔ کوهستان مرگ",
-   "applied_tone_fa": "شوخ و تحقیرآمیز",
-   "text_fragment_count": 9,
-   "status": "draft"
-  },
-  {
-   "id": "0x200F",
-   "profile_id": "ambiguous",
-   "speaker_status": "ambiguous",
-   "speaker_evidence_fa": "رد آیتم",
-   "applied_tone_fa": "خنثی",
-   "text_fragment_count": 1,
-   "status": "draft"
-  },
-  {
-   "id": "0x2010",
-   "profile_id": "death-mountain-gatekeeper",
-   "speaker_status": "Death Mountain gate guard",
-   "speaker_evidence_fa": "نامهٔ زلدا",
-   "applied_tone_fa": "شوخ و خودمانی",
-   "text_fragment_count": 24,
-   "status": "draft"
-  },
-  {
-   "id": "0x2011",
-   "profile_id": "death-mountain-gatekeeper",
-   "speaker_status": "Death Mountain gate guard",
-   "speaker_evidence_fa": "پس از نامه",
-   "applied_tone_fa": "شوخ",
-   "text_fragment_count": 10,
-   "status": "draft"
-  },
-  {
-   "id": "0x2012",
-   "profile_id": "malon",
-   "speaker_status": "Malon (adult)",
-   "speaker_evidence_fa": "رکورد مسیر مانع",
-   "applied_tone_fa": "هیجان‌زده",
-   "text_fragment_count": 5,
-   "status": "draft"
-  },
-  {
-   "id": "0x2013",
-   "profile_id": "malon",
-   "speaker_status": "Malon",
-   "speaker_evidence_fa": "شیر بدون بطری",
-   "applied_tone_fa": "مهربان",
-   "text_fragment_count": 3,
-   "status": "draft"
-  },
-  {
-   "id": "0x2014",
-   "profile_id": "ingo",
-   "speaker_status": "Ingo",
-   "speaker_evidence_fa": "چراگاه لون‌لون، کودکی",
-   "applied_tone_fa": "بداخلاق و تحقیرآمیز",
-   "text_fragment_count": 6,
-   "status": "draft"
-  },
-  {
-   "id": "0x2015",
-   "profile_id": "death-mountain-gatekeeper",
-   "speaker_status": "Death Mountain gate guard",
-   "speaker_evidence_fa": "پس از نامه؛ درخواست نقاب",
-   "applied_tone_fa": "خودمانی و پرحرف",
-   "text_fragment_count": 36,
-   "status": "draft"
-  },
-  {
-   "id": "0x2016",
-   "profile_id": "death-mountain-gatekeeper",
-   "speaker_status": "Death Mountain gate guard",
-   "speaker_evidence_fa": "درخواست نقاب",
-   "applied_tone_fa": "آه‌کشان",
-   "text_fragment_count": 6,
-   "status": "draft"
-  },
-  {
-   "id": "0x2017",
-   "profile_id": "ambiguous",
-   "speaker_status": "ambiguous",
-   "speaker_evidence_fa": "نامشخص",
-   "applied_tone_fa": "وحشت‌زده",
-   "text_fragment_count": 1,
-   "status": "draft"
-  },
-  {
-   "id": "0x2018",
-   "profile_id": "ambiguous",
-   "speaker_status": "ambiguous",
-   "speaker_evidence_fa": "واکنش کوتاه",
-   "applied_tone_fa": "شگفت‌زده",
-   "text_fragment_count": 1,
-   "status": "draft"
-  },
-  {
-   "id": "0x2019",
-   "profile_id": "ganondorf",
-   "speaker_status": "Ganondorf",
-   "speaker_evidence_fa": "فرار ایمپا و زلدا",
-   "applied_tone_fa": "خشمگین",
-   "text_fragment_count": 2,
-   "status": "draft"
-  },
-  {
-   "id": "0x201A",
-   "profile_id": "ganondorf",
-   "speaker_status": "Ganondorf",
-   "speaker_evidence_fa": "پل متحرک کاخ",
-   "applied_tone_fa": "آمرانه",
-   "text_fragment_count": 2,
-   "status": "draft"
-  },
-  {
-   "id": "0x201B",
-   "profile_id": "ganondorf",
-   "speaker_status": "Ganondorf",
-   "speaker_evidence_fa": "پل متحرک کاخ",
-   "applied_tone_fa": "تحقیرآمیز",
-   "text_fragment_count": 9,
-   "status": "draft"
-  },
-  {
-   "id": "0x201C",
-   "profile_id": "ganondorf",
-   "speaker_status": "Ganondorf",
-   "speaker_evidence_fa": "پل متحرک کاخ",
-   "applied_tone_fa": "تهدیدآمیز",
-   "text_fragment_count": 3,
-   "status": "draft"
-  },
-  {
-   "id": "0x201D",
-   "profile_id": "ganondorf",
-   "speaker_status": "Ganondorf",
-   "speaker_evidence_fa": "پل متحرک کاخ",
-   "applied_tone_fa": "مغرور و تهدیدآمیز",
-   "text_fragment_count": 4,
-   "status": "draft"
-  },
-  {
-   "id": "0x201E",
-   "profile_id": "ganondorf",
-   "speaker_status": "Ganondorf",
-   "speaker_evidence_fa": "پل متحرک کاخ",
-   "applied_tone_fa": "آمرانه و خشمگین",
-   "text_fragment_count": 4,
-   "status": "draft"
-  },
-  {
-   "id": "0x201F",
-   "profile_id": "ingo",
-   "speaker_status": "Ingo",
-   "speaker_evidence_fa": "چراگاه، اسب‌سواری",
-   "applied_tone_fa": "بداخلاق",
-   "text_fragment_count": 2,
-   "status": "draft"
-  }
- ]
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/ranch-guards-2000-201f.json",
+  "translation_sha256": "572f81fea976145222f44cedd400985a109dd73f4dbe32a88e521f842e982d5f",
+  "scope_fa": "",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x2000",
+      "profile_id": "malon",
+      "speaker_status": "Malon (adult)",
+      "speaker_evidence_fa": "پس از آزادسازی چراگاه لون‌لون",
+      "applied_tone_fa": "شاد و صمیمی",
+      "text_fragment_count": 31,
+      "status": "draft"
+    },
+    {
+      "id": "0x2001",
+      "profile_id": "malon",
+      "speaker_status": "Malon (adult)",
+      "speaker_evidence_fa": "پس از گرفتن اپونا",
+      "applied_tone_fa": "گرم",
+      "text_fragment_count": 12,
+      "status": "draft"
+    },
+    {
+      "id": "0x2002",
+      "profile_id": "malon",
+      "speaker_status": "Malon (adult)",
+      "speaker_evidence_fa": "چراگاه",
+      "applied_tone_fa": "شاد",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x2003",
+      "profile_id": "malon",
+      "speaker_status": "Malon (adult)",
+      "speaker_evidence_fa": "مسیر مانع",
+      "applied_tone_fa": "پرشور",
+      "text_fragment_count": 14,
+      "status": "draft"
+    },
+    {
+      "id": "0x2004",
+      "profile_id": "malon",
+      "speaker_status": "Malon (adult)",
+      "speaker_evidence_fa": "نتیجهٔ مسیر مانع",
+      "applied_tone_fa": "دلگرم‌کننده",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x2005",
+      "profile_id": "princess-zelda",
+      "speaker_status": "Princess Zelda",
+      "speaker_evidence_fa": "پیام ذهنی",
+      "applied_tone_fa": "آرام و فوری",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x2006",
+      "profile_id": "ambiguous",
+      "speaker_status": "Cow",
+      "speaker_evidence_fa": "نواختن نوای اپونا برای گاو",
+      "applied_tone_fa": "بامزه",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x2007",
+      "profile_id": "ambiguous",
+      "speaker_status": "Cow",
+      "speaker_evidence_fa": "گاو",
+      "applied_tone_fa": "بامزه",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x2008",
+      "profile_id": "princess-zelda",
+      "speaker_status": "Princess Zelda",
+      "speaker_evidence_fa": "پیام زلدا هنگام گرفتن اوکارینای زمان",
+      "applied_tone_fa": "آرام و اندوهگین",
+      "text_fragment_count": 9,
+      "status": "draft"
+    },
+    {
+      "id": "0x2009",
+      "profile_id": "princess-zelda",
+      "speaker_status": "Princess Zelda",
+      "speaker_evidence_fa": "ادامهٔ 0x2008",
+      "applied_tone_fa": "جدی و فوری",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x200A",
+      "profile_id": "death-mountain-gatekeeper",
+      "speaker_status": "Kakariko gate guard",
+      "speaker_evidence_fa": "نقاب کیتون",
+      "applied_tone_fa": "شوخ و خودمانی",
+      "text_fragment_count": 9,
+      "status": "draft"
+    },
+    {
+      "id": "0x200B",
+      "profile_id": "death-mountain-gatekeeper",
+      "speaker_status": "Kakariko gate guard",
+      "speaker_evidence_fa": "نقاب کیتون",
+      "applied_tone_fa": "ملتمس",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x200C",
+      "profile_id": "death-mountain-gatekeeper",
+      "speaker_status": "Kakariko gate guard",
+      "speaker_evidence_fa": "رد فروش",
+      "applied_tone_fa": "شوخ",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x200D",
+      "profile_id": "talon",
+      "speaker_status": "Talon",
+      "speaker_evidence_fa": "پس از بیدارشدن در کاخ",
+      "applied_tone_fa": "خواب‌آلود و خوش‌قلب",
+      "text_fragment_count": 12,
+      "status": "draft"
+    },
+    {
+      "id": "0x200E",
+      "profile_id": "death-mountain-gatekeeper",
+      "speaker_status": "Death Mountain gate guard",
+      "speaker_evidence_fa": "دروازهٔ کوهستان مرگ",
+      "applied_tone_fa": "شوخ و تحقیرآمیز",
+      "text_fragment_count": 9,
+      "status": "draft"
+    },
+    {
+      "id": "0x200F",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "رد آیتم",
+      "applied_tone_fa": "خنثی",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x2010",
+      "profile_id": "death-mountain-gatekeeper",
+      "speaker_status": "Death Mountain gate guard",
+      "speaker_evidence_fa": "نامهٔ زلدا",
+      "applied_tone_fa": "شوخ و خودمانی",
+      "text_fragment_count": 24,
+      "status": "draft"
+    },
+    {
+      "id": "0x2011",
+      "profile_id": "death-mountain-gatekeeper",
+      "speaker_status": "Death Mountain gate guard",
+      "speaker_evidence_fa": "پس از نامه",
+      "applied_tone_fa": "شوخ",
+      "text_fragment_count": 10,
+      "status": "draft"
+    },
+    {
+      "id": "0x2012",
+      "profile_id": "malon",
+      "speaker_status": "Malon (adult)",
+      "speaker_evidence_fa": "رکورد مسیر مانع",
+      "applied_tone_fa": "هیجان‌زده",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x2013",
+      "profile_id": "malon",
+      "speaker_status": "Malon",
+      "speaker_evidence_fa": "شیر بدون بطری",
+      "applied_tone_fa": "مهربان",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x2014",
+      "profile_id": "ingo",
+      "speaker_status": "Ingo",
+      "speaker_evidence_fa": "چراگاه لون‌لون، کودکی",
+      "applied_tone_fa": "بداخلاق و تحقیرآمیز",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x2015",
+      "profile_id": "death-mountain-gatekeeper",
+      "speaker_status": "Death Mountain gate guard",
+      "speaker_evidence_fa": "پس از نامه؛ درخواست نقاب",
+      "applied_tone_fa": "خودمانی و پرحرف",
+      "text_fragment_count": 36,
+      "status": "draft"
+    },
+    {
+      "id": "0x2016",
+      "profile_id": "death-mountain-gatekeeper",
+      "speaker_status": "Death Mountain gate guard",
+      "speaker_evidence_fa": "درخواست نقاب",
+      "applied_tone_fa": "آه‌کشان",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x2017",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "نامشخص",
+      "applied_tone_fa": "وحشت‌زده",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x2018",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش کوتاه",
+      "applied_tone_fa": "شگفت‌زده",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x2019",
+      "profile_id": "ganondorf",
+      "speaker_status": "Ganondorf",
+      "speaker_evidence_fa": "فرار ایمپا و زلدا",
+      "applied_tone_fa": "خشمگین",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x201A",
+      "profile_id": "ganondorf",
+      "speaker_status": "Ganondorf",
+      "speaker_evidence_fa": "پل متحرک کاخ",
+      "applied_tone_fa": "آمرانه",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x201B",
+      "profile_id": "ganondorf",
+      "speaker_status": "Ganondorf",
+      "speaker_evidence_fa": "پل متحرک کاخ",
+      "applied_tone_fa": "تحقیرآمیز",
+      "text_fragment_count": 9,
+      "status": "draft"
+    },
+    {
+      "id": "0x201C",
+      "profile_id": "ganondorf",
+      "speaker_status": "Ganondorf",
+      "speaker_evidence_fa": "پل متحرک کاخ",
+      "applied_tone_fa": "تهدیدآمیز",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x201D",
+      "profile_id": "ganondorf",
+      "speaker_status": "Ganondorf",
+      "speaker_evidence_fa": "پل متحرک کاخ",
+      "applied_tone_fa": "مغرور و تهدیدآمیز",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x201E",
+      "profile_id": "ganondorf",
+      "speaker_status": "Ganondorf",
+      "speaker_evidence_fa": "پل متحرک کاخ",
+      "applied_tone_fa": "آمرانه و خشمگین",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x201F",
+      "profile_id": "ingo",
+      "speaker_status": "Ingo",
+      "speaker_evidence_fa": "چراگاه، اسب‌سواری",
+      "applied_tone_fa": "بداخلاق",
+      "text_fragment_count": 2,
+      "status": "draft"
+    }
+  ],
+  "revision_note_fa": "اصلاح‌های این نشست در reviews/discovery-audit-20261103.json ثبت شده؛ تأیید انسانی و داخل بازی انجام نشده."
 }

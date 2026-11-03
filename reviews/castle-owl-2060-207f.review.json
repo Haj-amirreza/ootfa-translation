@@ -1,0 +1,311 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/castle-owl-2060-207f.json",
+  "translation_sha256": "ed2a3f56a1ea3ba028356cb44f7d2cdfc93ba1e1704210a17ae6fea4c70ea451",
+  "scope_fa": "",
+  "terms_applied_fa": [
+    "هایرول",
+    "کاخ هایرول",
+    "دهکدهٔ کاکاریکو",
+    "گوهر روحانی",
+    "سه فروغ",
+    "قلمرو مقدس",
+    "اوکارینای زمان",
+    "چراگاه لون‌لون",
+    "درهٔ گرودو",
+    "دریاچهٔ هایلیا"
+  ],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x2060",
+      "profile_id": "impa",
+      "speaker_status": "inferred_from_message_sequence",
+      "speaker_evidence_fa": "انتساب از محتوای پیام و دنبالهٔ گفت‌وگو است؛ actor/callsite مستقلاً تأیید نشده.",
+      "applied_tone_fa": "رسمی، مقتدر و روشن؛ گزینهٔ مصوب A",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x2061",
+      "profile_id": "impa",
+      "speaker_status": "inferred_from_message_sequence",
+      "speaker_evidence_fa": "انتساب از محتوای پیام و دنبالهٔ گفت‌وگو است؛ actor/callsite مستقلاً تأیید نشده.",
+      "applied_tone_fa": "رسمی، مقتدر و روشن؛ گزینهٔ مصوب A",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x2062",
+      "profile_id": "impa",
+      "speaker_status": "inferred_from_message_sequence",
+      "speaker_evidence_fa": "انتساب از محتوای پیام و دنبالهٔ گفت‌وگو است؛ actor/callsite مستقلاً تأیید نشده.",
+      "applied_tone_fa": "رسمی، مقتدر و روشن؛ گزینهٔ مصوب A",
+      "text_fragment_count": 9,
+      "status": "draft"
+    },
+    {
+      "id": "0x2063",
+      "profile_id": "impa",
+      "speaker_status": "inferred_from_message_sequence",
+      "speaker_evidence_fa": "انتساب از محتوای پیام و دنبالهٔ گفت‌وگو است؛ actor/callsite مستقلاً تأیید نشده.",
+      "applied_tone_fa": "رسمی، مقتدر و روشن؛ گزینهٔ مصوب A",
+      "text_fragment_count": 11,
+      "status": "draft"
+    },
+    {
+      "id": "0x2064",
+      "profile_id": "kaepora-gaebora",
+      "speaker_status": "inferred_from_message_sequence",
+      "speaker_evidence_fa": "انتساب از محتوای پیام و دنبالهٔ گفت‌وگو است؛ actor/callsite مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خوش‌برخورد و توضیح‌دهنده، با حفظ آوای جغد و ترتیب گزینه‌ها؛ D",
+      "text_fragment_count": 10,
+      "status": "draft"
+    },
+    {
+      "id": "0x2065",
+      "profile_id": "kaepora-gaebora",
+      "speaker_status": "inferred_from_message_sequence",
+      "speaker_evidence_fa": "انتساب از محتوای پیام و دنبالهٔ گفت‌وگو است؛ actor/callsite مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خوش‌برخورد و توضیح‌دهنده، با حفظ آوای جغد و ترتیب گزینه‌ها؛ D",
+      "text_fragment_count": 25,
+      "status": "draft"
+    },
+    {
+      "id": "0x2066",
+      "profile_id": "kaepora-gaebora",
+      "speaker_status": "inferred_from_message_sequence",
+      "speaker_evidence_fa": "انتساب از محتوای پیام و دنبالهٔ گفت‌وگو است؛ actor/callsite مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خوش‌برخورد و توضیح‌دهنده، با حفظ آوای جغد و ترتیب گزینه‌ها؛ D",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x2067",
+      "profile_id": "kaepora-gaebora",
+      "speaker_status": "inferred_from_message_sequence",
+      "speaker_evidence_fa": "انتساب از محتوای پیام و دنبالهٔ گفت‌وگو است؛ actor/callsite مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خوش‌برخورد و توضیح‌دهنده، با حفظ آوای جغد و ترتیب گزینه‌ها؛ D",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x2068",
+      "profile_id": "kaepora-gaebora",
+      "speaker_status": "inferred_from_message_sequence",
+      "speaker_evidence_fa": "انتساب از محتوای پیام و دنبالهٔ گفت‌وگو است؛ actor/callsite مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خوش‌برخورد و توضیح‌دهنده، با حفظ آوای جغد و ترتیب گزینه‌ها؛ D",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x2069",
+      "profile_id": "kaepora-gaebora",
+      "speaker_status": "inferred_from_message_sequence",
+      "speaker_evidence_fa": "انتساب از محتوای پیام و دنبالهٔ گفت‌وگو است؛ actor/callsite مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خوش‌برخورد و توضیح‌دهنده، با حفظ آوای جغد و ترتیب گزینه‌ها؛ D",
+      "text_fragment_count": 9,
+      "status": "draft"
+    },
+    {
+      "id": "0x206A",
+      "profile_id": "kaepora-gaebora",
+      "speaker_status": "inferred_from_message_sequence",
+      "speaker_evidence_fa": "انتساب از محتوای پیام و دنبالهٔ گفت‌وگو است؛ actor/callsite مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خوش‌برخورد و توضیح‌دهنده، با حفظ آوای جغد و ترتیب گزینه‌ها؛ D",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x206B",
+      "profile_id": "kaepora-gaebora",
+      "speaker_status": "inferred_from_message_sequence",
+      "speaker_evidence_fa": "انتساب از محتوای پیام و دنبالهٔ گفت‌وگو است؛ actor/callsite مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خوش‌برخورد و توضیح‌دهنده، با حفظ آوای جغد و ترتیب گزینه‌ها؛ D",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x206C",
+      "profile_id": "kaepora-gaebora",
+      "speaker_status": "inferred_from_message_sequence",
+      "speaker_evidence_fa": "انتساب از محتوای پیام و دنبالهٔ گفت‌وگو است؛ actor/callsite مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خوش‌برخورد و توضیح‌دهنده، با حفظ آوای جغد و ترتیب گزینه‌ها؛ D",
+      "text_fragment_count": 8,
+      "status": "draft"
+    },
+    {
+      "id": "0x206D",
+      "profile_id": "kaepora-gaebora",
+      "speaker_status": "inferred_from_message_sequence",
+      "speaker_evidence_fa": "انتساب از محتوای پیام و دنبالهٔ گفت‌وگو است؛ actor/callsite مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خوش‌برخورد و توضیح‌دهنده، با حفظ آوای جغد و ترتیب گزینه‌ها؛ D",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x206E",
+      "profile_id": "kaepora-gaebora",
+      "speaker_status": "inferred_from_message_sequence",
+      "speaker_evidence_fa": "انتساب از محتوای پیام و دنبالهٔ گفت‌وگو است؛ actor/callsite مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خوش‌برخورد و توضیح‌دهنده، با حفظ آوای جغد و ترتیب گزینه‌ها؛ D",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x206F",
+      "profile_id": "kaepora-gaebora",
+      "speaker_status": "inferred_from_message_sequence",
+      "speaker_evidence_fa": "انتساب از محتوای پیام و دنبالهٔ گفت‌وگو است؛ actor/callsite مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خوش‌برخورد و توضیح‌دهنده، با حفظ آوای جغد و ترتیب گزینه‌ها؛ D",
+      "text_fragment_count": 13,
+      "status": "draft"
+    },
+    {
+      "id": "0x2070",
+      "profile_id": "kaepora-gaebora",
+      "speaker_status": "inferred_from_message_sequence",
+      "speaker_evidence_fa": "انتساب از محتوای پیام و دنبالهٔ گفت‌وگو است؛ actor/callsite مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خوش‌برخورد و توضیح‌دهنده، با حفظ آوای جغد و ترتیب گزینه‌ها؛ D",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x2071",
+      "profile_id": "kaepora-gaebora",
+      "speaker_status": "inferred_from_message_sequence",
+      "speaker_evidence_fa": "انتساب از محتوای پیام و دنبالهٔ گفت‌وگو است؛ actor/callsite مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خوش‌برخورد و توضیح‌دهنده، با حفظ آوای جغد و ترتیب گزینه‌ها؛ D",
+      "text_fragment_count": 19,
+      "status": "draft"
+    },
+    {
+      "id": "0x2072",
+      "profile_id": "kaepora-gaebora",
+      "speaker_status": "inferred_from_message_sequence",
+      "speaker_evidence_fa": "انتساب از محتوای پیام و دنبالهٔ گفت‌وگو است؛ actor/callsite مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خوش‌برخورد و توضیح‌دهنده، با حفظ آوای جغد و ترتیب گزینه‌ها؛ D",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x2073",
+      "profile_id": "princess-zelda",
+      "speaker_status": "inferred_from_message_sequence",
+      "speaker_evidence_fa": "انتساب از محتوای پیام و دنبالهٔ گفت‌وگو است؛ actor/callsite مستقلاً تأیید نشده.",
+      "applied_tone_fa": "کودکی: صمیمی، مصمم و نگران؛ D",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x2074",
+      "profile_id": "princess-zelda",
+      "speaker_status": "inferred_from_message_sequence",
+      "speaker_evidence_fa": "انتساب از محتوای پیام و دنبالهٔ گفت‌وگو است؛ actor/callsite مستقلاً تأیید نشده.",
+      "applied_tone_fa": "کودکی: صمیمی، مصمم و نگران؛ D",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x2075",
+      "profile_id": "princess-zelda",
+      "speaker_status": "inferred_from_message_sequence",
+      "speaker_evidence_fa": "انتساب از محتوای پیام و دنبالهٔ گفت‌وگو است؛ actor/callsite مستقلاً تأیید نشده.",
+      "applied_tone_fa": "کودکی: صمیمی، مصمم و نگران؛ D",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x2076",
+      "profile_id": "princess-zelda",
+      "speaker_status": "inferred_from_message_sequence",
+      "speaker_evidence_fa": "انتساب از محتوای پیام و دنبالهٔ گفت‌وگو است؛ actor/callsite مستقلاً تأیید نشده.",
+      "applied_tone_fa": "کودکی: صمیمی، مصمم و نگران؛ D",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x2077",
+      "profile_id": "princess-zelda",
+      "speaker_status": "inferred_from_message_sequence",
+      "speaker_evidence_fa": "انتساب از محتوای پیام و دنبالهٔ گفت‌وگو است؛ actor/callsite مستقلاً تأیید نشده.",
+      "applied_tone_fa": "کودکی: صمیمی، مصمم و نگران؛ D",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x2078",
+      "profile_id": "princess-zelda",
+      "speaker_status": "inferred_from_message_sequence",
+      "speaker_evidence_fa": "انتساب از محتوای پیام و دنبالهٔ گفت‌وگو است؛ actor/callsite مستقلاً تأیید نشده.",
+      "applied_tone_fa": "کودکی: صمیمی، مصمم و نگران؛ D",
+      "text_fragment_count": 12,
+      "status": "draft"
+    },
+    {
+      "id": "0x2079",
+      "profile_id": "princess-zelda",
+      "speaker_status": "inferred_from_message_sequence",
+      "speaker_evidence_fa": "انتساب از محتوای پیام و دنبالهٔ گفت‌وگو است؛ actor/callsite مستقلاً تأیید نشده.",
+      "applied_tone_fa": "کودکی: صمیمی، مصمم و نگران؛ D",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x207A",
+      "profile_id": "princess-zelda",
+      "speaker_status": "inferred_from_message_sequence",
+      "speaker_evidence_fa": "انتساب از محتوای پیام و دنبالهٔ گفت‌وگو است؛ actor/callsite مستقلاً تأیید نشده.",
+      "applied_tone_fa": "کودکی: صمیمی، مصمم و نگران؛ D",
+      "text_fragment_count": 8,
+      "status": "draft"
+    },
+    {
+      "id": "0x207B",
+      "profile_id": "princess-zelda",
+      "speaker_status": "inferred_from_message_sequence",
+      "speaker_evidence_fa": "انتساب از محتوای پیام و دنبالهٔ گفت‌وگو است؛ actor/callsite مستقلاً تأیید نشده.",
+      "applied_tone_fa": "کودکی: صمیمی، مصمم و نگران؛ D",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x207C",
+      "profile_id": "princess-zelda",
+      "speaker_status": "inferred_from_message_sequence",
+      "speaker_evidence_fa": "انتساب از محتوای پیام و دنبالهٔ گفت‌وگو است؛ actor/callsite مستقلاً تأیید نشده.",
+      "applied_tone_fa": "کودکی: صمیمی، مصمم و نگران؛ D",
+      "text_fragment_count": 13,
+      "status": "draft"
+    },
+    {
+      "id": "0x207D",
+      "profile_id": "princess-zelda",
+      "speaker_status": "inferred_from_message_sequence",
+      "speaker_evidence_fa": "انتساب از محتوای پیام و دنبالهٔ گفت‌وگو است؛ actor/callsite مستقلاً تأیید نشده.",
+      "applied_tone_fa": "کودکی: صمیمی، مصمم و نگران؛ D",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x207E",
+      "profile_id": "talon",
+      "speaker_status": "inferred_from_message_sequence",
+      "speaker_evidence_fa": "انتساب از محتوای پیام و دنبالهٔ گفت‌وگو است؛ actor/callsite مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خواب‌آلود، سپس خوش‌مشرب و بازیگوش؛ D",
+      "text_fragment_count": 30,
+      "status": "draft"
+    },
+    {
+      "id": "0x207F",
+      "profile_id": "talon",
+      "speaker_status": "inferred_from_message_sequence",
+      "speaker_evidence_fa": "انتساب از محتوای پیام و دنبالهٔ گفت‌وگو است؛ actor/callsite مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خواب‌آلود، سپس خوش‌مشرب و بازیگوش؛ D",
+      "text_fragment_count": 20,
+      "status": "draft"
+    }
+  ],
+  "revision_note_fa": "اصلاح‌های این نشست در reviews/discovery-audit-20261103.json ثبت شده؛ تأیید انسانی و داخل بازی انجام نشده."
+}
