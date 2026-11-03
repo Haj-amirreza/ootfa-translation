@@ -1,0 +1,318 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/session5x-25-601d-603c.json",
+  "translation_sha256": "86d3fafe3658d12da1fa0e42ec5f0a0385e0374e44f6212483ccb9504ec27790",
+  "scope_fa": "بازبینی و بازنویسی از پیش‌نویس قدیمی با مقابلهٔ تک‌تک پیام‌ها و کنترل‌ها با منبع؛ تعویض اصطلاح به‌تنهایی پذیرش نیست.",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x601D",
+      "profile_id": "nabooru",
+      "speaker_status": "نابورو",
+      "speaker_evidence_fa": "پیوستگی گفت‌وگوی معبد روح، معرفی نابورو و خاطرهٔ هفت سال؛ انتساب بافتی، بدون تطبیق مستقل بازیگر.",
+      "applied_tone_fa": "انتخاب مصوب D؛ جسور، صریح و کمی محاوره‌ای با تغییر موقعیتی واقعی.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x601E",
+      "profile_id": "nabooru",
+      "speaker_status": "نابورو",
+      "speaker_evidence_fa": "پیوستگی گفت‌وگوی معبد روح، معرفی نابورو و خاطرهٔ هفت سال؛ انتساب بافتی، بدون تطبیق مستقل بازیگر.",
+      "applied_tone_fa": "انتخاب مصوب D؛ جسور، صریح و کمی محاوره‌ای با تغییر موقعیتی واقعی.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x601F",
+      "profile_id": "nabooru",
+      "speaker_status": "نابورو",
+      "speaker_evidence_fa": "پیوستگی گفت‌وگوی معبد روح، معرفی نابورو و خاطرهٔ هفت سال؛ انتساب بافتی، بدون تطبیق مستقل بازیگر.",
+      "applied_tone_fa": "انتخاب مصوب D؛ جسور، صریح و کمی محاوره‌ای با تغییر موقعیتی واقعی.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x6020",
+      "profile_id": "nabooru",
+      "speaker_status": "نابورو",
+      "speaker_evidence_fa": "پیوستگی گفت‌وگوی معبد روح، معرفی نابورو و خاطرهٔ هفت سال؛ انتساب بافتی، بدون تطبیق مستقل بازیگر.",
+      "applied_tone_fa": "انتخاب مصوب D؛ جسور، صریح و کمی محاوره‌ای با تغییر موقعیتی واقعی.",
+      "text_fragment_count": 9,
+      "status": "draft"
+    },
+    {
+      "id": "0x6021",
+      "profile_id": "nabooru",
+      "speaker_status": "نابورو",
+      "speaker_evidence_fa": "پیوستگی گفت‌وگوی معبد روح، معرفی نابورو و خاطرهٔ هفت سال؛ انتساب بافتی، بدون تطبیق مستقل بازیگر.",
+      "applied_tone_fa": "انتخاب مصوب D؛ جسور، صریح و کمی محاوره‌ای با تغییر موقعیتی واقعی.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x6022",
+      "profile_id": "nabooru",
+      "speaker_status": "نابورو",
+      "speaker_evidence_fa": "پیوستگی گفت‌وگوی معبد روح، معرفی نابورو و خاطرهٔ هفت سال؛ انتساب بافتی، بدون تطبیق مستقل بازیگر.",
+      "applied_tone_fa": "انتخاب مصوب D؛ جسور، صریح و کمی محاوره‌ای با تغییر موقعیتی واقعی.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x6023",
+      "profile_id": "nabooru",
+      "speaker_status": "نابورو",
+      "speaker_evidence_fa": "پیوستگی گفت‌وگوی معبد روح، معرفی نابورو و خاطرهٔ هفت سال؛ انتساب بافتی، بدون تطبیق مستقل بازیگر.",
+      "applied_tone_fa": "انتخاب مصوب D؛ جسور، صریح و کمی محاوره‌ای با تغییر موقعیتی واقعی.",
+      "text_fragment_count": 25,
+      "status": "draft"
+    },
+    {
+      "id": "0x6024",
+      "profile_id": "nabooru",
+      "speaker_status": "نابورو",
+      "speaker_evidence_fa": "پیوستگی گفت‌وگوی معبد روح، معرفی نابورو و خاطرهٔ هفت سال؛ انتساب بافتی، بدون تطبیق مستقل بازیگر.",
+      "applied_tone_fa": "انتخاب مصوب D؛ جسور، صریح و کمی محاوره‌ای با تغییر موقعیتی واقعی.",
+      "text_fragment_count": 28,
+      "status": "draft"
+    },
+    {
+      "id": "0x6025",
+      "profile_id": "nabooru",
+      "speaker_status": "نابورو",
+      "speaker_evidence_fa": "پیوستگی گفت‌وگوی معبد روح، معرفی نابورو و خاطرهٔ هفت سال؛ انتساب بافتی، بدون تطبیق مستقل بازیگر.",
+      "applied_tone_fa": "انتخاب مصوب D؛ جسور، صریح و کمی محاوره‌ای با تغییر موقعیتی واقعی.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x6026",
+      "profile_id": "nabooru",
+      "speaker_status": "نابورو",
+      "speaker_evidence_fa": "پیوستگی گفت‌وگوی معبد روح، معرفی نابورو و خاطرهٔ هفت سال؛ انتساب بافتی، بدون تطبیق مستقل بازیگر.",
+      "applied_tone_fa": "انتخاب مصوب D؛ جسور، صریح و کمی محاوره‌ای با تغییر موقعیتی واقعی.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x6027",
+      "profile_id": "nabooru",
+      "speaker_status": "نابورو",
+      "speaker_evidence_fa": "پیوستگی گفت‌وگوی معبد روح، معرفی نابورو و خاطرهٔ هفت سال؛ انتساب بافتی، بدون تطبیق مستقل بازیگر.",
+      "applied_tone_fa": "انتخاب مصوب D؛ جسور، صریح و کمی محاوره‌ای با تغییر موقعیتی واقعی.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x6028",
+      "profile_id": "nabooru",
+      "speaker_status": "نابورو",
+      "speaker_evidence_fa": "پیوستگی گفت‌وگوی معبد روح، معرفی نابورو و خاطرهٔ هفت سال؛ انتساب بافتی، بدون تطبیق مستقل بازیگر.",
+      "applied_tone_fa": "بحران و اسارت؛ فوری و نگران، بدون شوخی.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x6029",
+      "profile_id": "kotake",
+      "speaker_status": "کوتاکه؛ انتساب بافتی",
+      "speaker_evidence_fa": "خطاب صریح به کومه؛ خواهر مقابل کوتاکه است.",
+      "applied_tone_fa": "محاورهٔ ملایم، موذی و نمایشی؛ پروندهٔ عمومی و فاقد تأیید موردی.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x602A",
+      "profile_id": "koume",
+      "speaker_status": "کومه؛ انتساب بافتی",
+      "speaker_evidence_fa": "خطاب صریح به کوتاکه؛ خواهر مقابل کومه است.",
+      "applied_tone_fa": "محاورهٔ ملایم، موذی و نمایشی؛ پروندهٔ عمومی و فاقد تأیید موردی.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x602B",
+      "profile_id": "kotake",
+      "speaker_status": "کوتاکه؛ انتساب احتمالی",
+      "speaker_evidence_fa": "خندهٔ هوهوهو مطابق 6029؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم، موذی و نمایشی؛ پروندهٔ عمومی و فاقد تأیید موردی.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x602C",
+      "profile_id": "koume",
+      "speaker_status": "کومه؛ انتساب احتمالی",
+      "speaker_evidence_fa": "خندهٔ هی‌هی‌هی مطابق 602A؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم، موذی و نمایشی؛ پروندهٔ عمومی و فاقد تأیید موردی.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x602D",
+      "profile_id": "witch-sisters",
+      "speaker_status": "یکی از خواهران جادوگر؛ دقیق نامطمئن",
+      "speaker_evidence_fa": "گفت‌وگوی دو خواهر در معبد؛ گویندهٔ دقیق فقط با خطاب صریح یا قرینهٔ خنده استنباط شده.",
+      "applied_tone_fa": "محاورهٔ ملایم، موذی و نمایشی؛ پروندهٔ عمومی و فاقد تأیید موردی.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x602E",
+      "profile_id": "witch-sisters",
+      "speaker_status": "یکی از خواهران جادوگر؛ دقیق نامطمئن",
+      "speaker_evidence_fa": "گفت‌وگوی دو خواهر در معبد؛ گویندهٔ دقیق فقط با خطاب صریح یا قرینهٔ خنده استنباط شده.",
+      "applied_tone_fa": "محاورهٔ ملایم، موذی و نمایشی؛ پروندهٔ عمومی و فاقد تأیید موردی.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x602F",
+      "profile_id": "nabooru",
+      "speaker_status": "نابورو",
+      "speaker_evidence_fa": "خدمتگزار زره‌پوش در صحنهٔ نابوروی تحت کنترل؛ انتساب بافتی، نیازمند تأیید actor.",
+      "applied_tone_fa": "نابورو در حالت کنترل‌شده؛ بریده، بی‌اختیار و تهدیدآمیز.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x6030",
+      "profile_id": "nabooru",
+      "speaker_status": "نابورو",
+      "speaker_evidence_fa": "پیوستگی گفت‌وگوی معبد روح، معرفی نابورو و خاطرهٔ هفت سال؛ انتساب بافتی، بدون تطبیق مستقل بازیگر.",
+      "applied_tone_fa": "رهایی از کنترل؛ گیج و کوتاه.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x6031",
+      "profile_id": "kotake",
+      "speaker_status": "کوتاکه؛ انتساب بافتی",
+      "speaker_evidence_fa": "خطاب به کومه در منبع.",
+      "applied_tone_fa": "محاورهٔ ملایم، موذی و نمایشی؛ پروندهٔ عمومی و فاقد تأیید موردی.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x6032",
+      "profile_id": "koume",
+      "speaker_status": "کومه؛ انتساب بافتی",
+      "speaker_evidence_fa": "خطاب به کوتاکه در منبع؛ تحقیر کوچک‌خواندن حفظ شد.",
+      "applied_tone_fa": "محاورهٔ ملایم، موذی و نمایشی؛ پروندهٔ عمومی و فاقد تأیید موردی.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x6033",
+      "profile_id": "kotake",
+      "speaker_status": "کوتاکه؛ انتساب احتمالی",
+      "speaker_evidence_fa": "خنده و توالی با خطاب‌های قبلی؛ actor قطعی نیست.",
+      "applied_tone_fa": "محاورهٔ ملایم، موذی و نمایشی؛ پروندهٔ عمومی و فاقد تأیید موردی.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x6034",
+      "profile_id": "koume",
+      "speaker_status": "کومه؛ انتساب احتمالی",
+      "speaker_evidence_fa": "خنده و توالی با خطاب‌های قبلی؛ actor قطعی نیست.",
+      "applied_tone_fa": "محاورهٔ ملایم، موذی و نمایشی؛ پروندهٔ عمومی و فاقد تأیید موردی.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x6035",
+      "profile_id": "nabooru",
+      "speaker_status": "نابورو",
+      "speaker_evidence_fa": "پیوستگی گفت‌وگوی معبد روح، معرفی نابورو و خاطرهٔ هفت سال؛ انتساب بافتی، بدون تطبیق مستقل بازیگر.",
+      "applied_tone_fa": "انتخاب D؛ صمیمی، تحسین‌کننده و شوخ پس از رهایی.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x6036",
+      "profile_id": "nabooru",
+      "speaker_status": "نابورو",
+      "speaker_evidence_fa": "پیوستگی گفت‌وگوی معبد روح، معرفی نابورو و خاطرهٔ هفت سال؛ انتساب بافتی، بدون تطبیق مستقل بازیگر.",
+      "applied_tone_fa": "انتخاب D؛ طعنهٔ صمیمی و اشارهٔ مبهم به قول گذشته، بدون افزودن محتوا.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x6037",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "هدیه و وعدهٔ مسابقه، بدون نام یا قرینهٔ کافی برای تعیین گوینده.",
+      "applied_tone_fa": "صمیمی و تشویق‌کننده؛ انتساب نیازمند تأیید.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x6038",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "وداع خطاب به NAME؛ هویت از خود این پیام قطعی نیست.",
+      "applied_tone_fa": "وداع صمیمی و کوتاه.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x6039",
+      "profile_id": "nabooru",
+      "speaker_status": "نابورو",
+      "speaker_evidence_fa": "پیوستگی گفت‌وگوی معبد روح، معرفی نابورو و خاطرهٔ هفت سال؛ انتساب بافتی، بدون تطبیق مستقل بازیگر.",
+      "applied_tone_fa": "انتخاب D؛ مسئول و جسور در مقام فرزانه با طنز شخصی محفوظ.",
+      "text_fragment_count": 14,
+      "status": "draft"
+    },
+    {
+      "id": "0x603A",
+      "profile_id": "nabooru",
+      "speaker_status": "نابورو",
+      "speaker_evidence_fa": "پیوستگی گفت‌وگوی معبد روح، معرفی نابورو و خاطرهٔ هفت سال؛ انتساب بافتی، بدون تطبیق مستقل بازیگر.",
+      "applied_tone_fa": "انتخاب D؛ قدرشناس و مصمم، با حفظ اشاره به قول.",
+      "text_fragment_count": 8,
+      "status": "draft"
+    },
+    {
+      "id": "0x603B",
+      "profile_id": "nabooru",
+      "speaker_status": "نابورو",
+      "speaker_evidence_fa": "پیوستگی گفت‌وگوی معبد روح، معرفی نابورو و خاطرهٔ هفت سال؛ انتساب بافتی، بدون تطبیق مستقل بازیگر.",
+      "applied_tone_fa": "اسارت؛ فریاد فوری، بدون شوخی.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x603C",
+      "profile_id": "nabooru",
+      "speaker_status": "نابورو",
+      "speaker_evidence_fa": "پیوستگی گفت‌وگوی معبد روح، معرفی نابورو و خاطرهٔ هفت سال؛ انتساب بافتی، بدون تطبیق مستقل بازیگر.",
+      "applied_tone_fa": "اسارت؛ خشم و مقاومت فوری، بدون شوخی.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    }
+  ],
+  "final_assistant_checks": {
+    "agent_review_sha256": "65fc34107c374a4d599e9785c33dbf6b646fb2a12b9c598075cc5f8232b8f0fd",
+    "source_structure": "passed",
+    "fixed_digit_sequence": "passed",
+    "word_lint": "passed",
+    "inline_word_boundaries": "passed",
+    "nonprose_ids": [],
+    "human_approved": false,
+    "font_fit": "not-run; no private/font.json",
+    "in_game": "not-run"
+  },
+  "notes_fa": [
+    "هر ۳۲ پیام با منبع/قطعه‌های رنگی/کنترل‌ها مقابله شد؛ شش فرزانه در6039 و هفت سال در6035 محفوظ است.",
+    "King of the Gerudo در6023 با تعبیر موقت پادشاه گرودو آمده؛ انتخاب نهایی عنوان هنوز باز است.",
+    "کومه و کوتاکه آوانویسی موقت‌اند؛ عجوج و معجوج به خواهر منفرد تخصیص داده نشد. 602D–602E گویندهٔ دقیق میان خواهران و6037–6038 هویت قطعی ندارند.",
+    "دستکش‌های نقره‌ای ترجمهٔ توصیفی فاقد مدخل مستقل است؛ نابورو طبق انتخاب D مصوب نوشته شد.",
+    "سنجش عرض، اجرا و تأیید انسانی انجام نشد.",
+    "QA مستقل: هر ۳۲ پیام/قطعه/کنترل بازخوانی شد؛ act cool در 6021 به ادا درنیار اصلاح شد تا با تکبر اشتباه نشود. هفت سال، صد سال، شش فرزانه، انتخاب‌ها، قول مبهم و نام‌های موقت خواهران حفظ‌اند."
+  ]
+}
