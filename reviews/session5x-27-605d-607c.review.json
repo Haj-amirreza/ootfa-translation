@@ -1,0 +1,320 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/session5x-27-605d-607c.json",
+  "translation_sha256": "48186795e7b3544117b7170b99cd57d863bd369638d79896187e89525c62ef07",
+  "scope_fa": "بازبینی و بازنویسی از پیش‌نویس قدیمی با مقابلهٔ تک‌تک پیام‌ها و کنترل‌ها با منبع؛ تعویض اصطلاح به‌تنهایی پذیرش نیست.",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x605D",
+      "profile_id": "carpenters",
+      "speaker_status": "سابورو؛ آوانویسی موقت",
+      "speaker_evidence_fa": "معرفی صریح نام و شغل در منبع.",
+      "applied_tone_fa": "سپاسگزار و مشتاق بازگشت؛ محاورهٔ ملایم.",
+      "text_fragment_count": 11,
+      "status": "draft"
+    },
+    {
+      "id": "0x605E",
+      "profile_id": "carpenters",
+      "speaker_status": "شیرو؛ آوانویسی موقت",
+      "speaker_evidence_fa": "معرفی صریح نجار و خبر شنیده از گرودوها.",
+      "applied_tone_fa": "آسوده و سپاسگزار؛ خبر به‌صورت نقل‌قول و بدرود کشیده حفظ شد.",
+      "text_fragment_count": 20,
+      "status": "draft"
+    },
+    {
+      "id": "0x605F",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "گوینده از متن به‌تنهایی قطعی نیست؛ نیازمند تطبیق صحنه/بازیگر.",
+      "applied_tone_fa": "روشن و کمی محاوره‌ای؛ بدون افزودن هویت یا احساس تازه.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x6060",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "گوینده از متن به‌تنهایی قطعی نیست؛ نیازمند تطبیق صحنه/بازیگر.",
+      "applied_tone_fa": "روشن و کمی محاوره‌ای؛ بدون افزودن هویت یا احساس تازه.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x6061",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "گوینده از متن به‌تنهایی قطعی نیست؛ نیازمند تطبیق صحنه/بازیگر.",
+      "applied_tone_fa": "روشن و کمی محاوره‌ای؛ بدون افزودن هویت یا احساس تازه.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x6062",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "گوینده از متن به‌تنهایی قطعی نیست؛ نیازمند تطبیق صحنه/بازیگر.",
+      "applied_tone_fa": "روشن و کمی محاوره‌ای؛ بدون افزودن هویت یا احساس تازه.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x6063",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "گوینده از متن به‌تنهایی قطعی نیست؛ نیازمند تطبیق صحنه/بازیگر.",
+      "applied_tone_fa": "روشن و کمی محاوره‌ای؛ بدون افزودن هویت یا احساس تازه.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x6064",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "گوینده از متن به‌تنهایی قطعی نیست؛ نیازمند تطبیق صحنه/بازیگر.",
+      "applied_tone_fa": "روشن و کمی محاوره‌ای؛ بدون افزودن هویت یا احساس تازه.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x6065",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "گوینده از متن به‌تنهایی قطعی نیست؛ نیازمند تطبیق صحنه/بازیگر.",
+      "applied_tone_fa": "روشن و کمی محاوره‌ای؛ بدون افزودن هویت یا احساس تازه.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x6066",
+      "profile_id": "carpenters",
+      "speaker_status": "نجار؛ انتساب احتمالی",
+      "speaker_evidence_fa": "بافت بازگشت نجاران؛ خود پیام نام ندارد، actor تأیید نشده.",
+      "applied_tone_fa": "قدردان و خودمانی.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x6067",
+      "profile_id": "carpenters",
+      "speaker_status": "نجار؛ انتساب بافتی",
+      "speaker_evidence_fa": "اشاره به جمع‌شدن کارگران و ساخت پل در منبع.",
+      "applied_tone_fa": "آسوده و اهل کار؛ محاورهٔ ملایم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x6068",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "گوینده از متن به‌تنهایی قطعی نیست؛ نیازمند تطبیق صحنه/بازیگر.",
+      "applied_tone_fa": "روشن و کمی محاوره‌ای؛ بدون افزودن هویت یا احساس تازه.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x6069",
+      "profile_id": "gerudo-guards",
+      "speaker_status": "نگهبان گرودو؛ انتساب بافتی",
+      "speaker_evidence_fa": "کنترل ورود از دروازه به دژ؛ actor قطعی تأیید نشده.",
+      "applied_tone_fa": "محکم و کوتاه؛ محاورهٔ ملایم.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x606A",
+      "profile_id": "carpenters-boss",
+      "speaker_status": "رئیس نجاران",
+      "speaker_evidence_fa": "خودمعرفی استادکار/کارگران و ارهٔ شخصی؛ بافت پیوسته، actor مستقل تأیید نشده.",
+      "applied_tone_fa": "صریح و غرغرو؛ پس از نجات قدردان اما کارمحور؛ پروندهٔ عمومی.",
+      "text_fragment_count": 12,
+      "status": "draft"
+    },
+    {
+      "id": "0x606B",
+      "profile_id": "carpenters-boss",
+      "speaker_status": "رئیس نجاران",
+      "speaker_evidence_fa": "خودمعرفی استادکار/کارگران و ارهٔ شخصی؛ بافت پیوسته، actor مستقل تأیید نشده.",
+      "applied_tone_fa": "صریح و غرغرو؛ پس از نجات قدردان اما کارمحور؛ پروندهٔ عمومی.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x606C",
+      "profile_id": "carpenters-boss",
+      "speaker_status": "رئیس نجاران",
+      "speaker_evidence_fa": "خودمعرفی استادکار/کارگران و ارهٔ شخصی؛ بافت پیوسته، actor مستقل تأیید نشده.",
+      "applied_tone_fa": "صریح و غرغرو؛ پس از نجات قدردان اما کارمحور؛ پروندهٔ عمومی.",
+      "text_fragment_count": 8,
+      "status": "draft"
+    },
+    {
+      "id": "0x606D",
+      "profile_id": "carpenters-boss",
+      "speaker_status": "رئیس نجاران",
+      "speaker_evidence_fa": "خودمعرفی استادکار/کارگران و ارهٔ شخصی؛ بافت پیوسته، actor مستقل تأیید نشده.",
+      "applied_tone_fa": "صریح و غرغرو؛ پس از نجات قدردان اما کارمحور؛ پروندهٔ عمومی.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x606E",
+      "profile_id": "carpenters-boss",
+      "speaker_status": "رئیس نجاران",
+      "speaker_evidence_fa": "خودمعرفی استادکار/کارگران و ارهٔ شخصی؛ بافت پیوسته، actor مستقل تأیید نشده.",
+      "applied_tone_fa": "صریح و غرغرو؛ پس از نجات قدردان اما کارمحور؛ پروندهٔ عمومی.",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x606F",
+      "profile_id": "carpenters-boss",
+      "speaker_status": "رئیس نجاران",
+      "speaker_evidence_fa": "خودمعرفی استادکار/کارگران و ارهٔ شخصی؛ بافت پیوسته، actor مستقل تأیید نشده.",
+      "applied_tone_fa": "صریح و غرغرو؛ پس از نجات قدردان اما کارمحور؛ پروندهٔ عمومی.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x6070",
+      "profile_id": "gerudo-guards",
+      "speaker_status": "نگهبان رزمگاه گرودو",
+      "speaker_evidence_fa": "اعلام مقررات ورود رزمگاه در منبع.",
+      "applied_tone_fa": "قاطع و روشن با محاورهٔ ملایم؛ پروندهٔ عمومی.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x6071",
+      "profile_id": "gerudo-guards",
+      "speaker_status": "نگهبان رزمگاه گرودو",
+      "speaker_evidence_fa": "اعلام مقررات ورود رزمگاه در منبع.",
+      "applied_tone_fa": "قاطع و روشن با محاورهٔ ملایم؛ پروندهٔ عمومی.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x6072",
+      "profile_id": "gerudo-guards",
+      "speaker_status": "نگهبان رزمگاه گرودو",
+      "speaker_evidence_fa": "اعلام مقررات ورود رزمگاه در منبع.",
+      "applied_tone_fa": "قاطع و روشن با محاورهٔ ملایم؛ پروندهٔ عمومی.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x6073",
+      "profile_id": "narration",
+      "speaker_status": "جای‌نگهدار شناسه",
+      "speaker_evidence_fa": "منبع فقط6073؛ بایت‌های متن عیناً محفوظ‌اند.",
+      "applied_tone_fa": "فاقد نثر؛ بدون ترجمه.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x6074",
+      "profile_id": "carpet-merchant",
+      "speaker_status": "بازرگان قالیچه‌نشین",
+      "speaker_evidence_fa": "کالای مرموز،۲۰۰روپی و راهنمای پرچم بیابان؛ انتساب بافتی.",
+      "applied_tone_fa": "بازاری و نمایشی، معامله روشن؛ پروندهٔ عمومی، بدون لهجهٔ ساختگی.",
+      "text_fragment_count": 8,
+      "status": "draft"
+    },
+    {
+      "id": "0x6075",
+      "profile_id": "carpet-merchant",
+      "speaker_status": "بازرگان قالیچه‌نشین",
+      "speaker_evidence_fa": "کالای مرموز،۲۰۰روپی و راهنمای پرچم بیابان؛ انتساب بافتی.",
+      "applied_tone_fa": "بازاری و نمایشی، معامله روشن؛ پروندهٔ عمومی، بدون لهجهٔ ساختگی.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x6076",
+      "profile_id": "running-man",
+      "speaker_status": "مرد دونده؛ انتساب بافتی",
+      "speaker_evidence_fa": "شرط مسابقه و نبود حواس‌پرتی؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "رقابتی و مستقیم؛ محاورهٔ ملایم، پروندهٔ عمومی.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x6077",
+      "profile_id": "carpet-merchant",
+      "speaker_status": "بازرگان قالیچه‌نشین",
+      "speaker_evidence_fa": "کالای مرموز،۲۰۰روپی و راهنمای پرچم بیابان؛ انتساب بافتی.",
+      "applied_tone_fa": "بازاری و نمایشی، معامله روشن؛ پروندهٔ عمومی، بدون لهجهٔ ساختگی.",
+      "text_fragment_count": 14,
+      "status": "draft"
+    },
+    {
+      "id": "0x6078",
+      "profile_id": "carpet-merchant",
+      "speaker_status": "بازرگان قالیچه‌نشین",
+      "speaker_evidence_fa": "کالای مرموز،۲۰۰روپی و راهنمای پرچم بیابان؛ انتساب بافتی.",
+      "applied_tone_fa": "بازاری و نمایشی، معامله روشن؛ پروندهٔ عمومی، بدون لهجهٔ ساختگی.",
+      "text_fragment_count": 10,
+      "status": "draft"
+    },
+    {
+      "id": "0x6079",
+      "profile_id": "kaepora-gaebora",
+      "speaker_status": "کپورا گبورا",
+      "speaker_evidence_fa": "آوای جغد، نصیحت نهایی و دیدار قهرمان بالغ؛ انتساب بافتی.",
+      "applied_tone_fa": "انتخاب D مصوب؛ آرام، صمیمی و راهنما، در دیدار بزرگسال محترمانه‌تر؛ تکرار دقیق.",
+      "text_fragment_count": 12,
+      "status": "draft"
+    },
+    {
+      "id": "0x607A",
+      "profile_id": "kaepora-gaebora",
+      "speaker_status": "کپورا گبورا",
+      "speaker_evidence_fa": "آوای جغد، نصیحت نهایی و دیدار قهرمان بالغ؛ انتساب بافتی.",
+      "applied_tone_fa": "انتخاب D مصوب؛ آرام، صمیمی و راهنما، در دیدار بزرگسال محترمانه‌تر؛ تکرار دقیق.",
+      "text_fragment_count": 11,
+      "status": "draft"
+    },
+    {
+      "id": "0x607B",
+      "profile_id": "kaepora-gaebora",
+      "speaker_status": "کپورا گبورا",
+      "speaker_evidence_fa": "آوای جغد، نصیحت نهایی و دیدار قهرمان بالغ؛ انتساب بافتی.",
+      "applied_tone_fa": "انتخاب D مصوب؛ آرام، صمیمی و راهنما، در دیدار بزرگسال محترمانه‌تر؛ تکرار دقیق.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x607C",
+      "profile_id": "kaepora-gaebora",
+      "speaker_status": "کپورا گبورا",
+      "speaker_evidence_fa": "آوای جغد، نصیحت نهایی و دیدار قهرمان بالغ؛ انتساب بافتی.",
+      "applied_tone_fa": "انتخاب D مصوب؛ آرام، صمیمی و راهنما، در دیدار بزرگسال محترمانه‌تر؛ تکرار دقیق.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    }
+  ],
+  "final_assistant_checks": {
+    "agent_review_sha256": "f08bb128fb10aa5c4910979152ff62b326a1333696d96749a2e1dcc2b790464f",
+    "source_structure": "passed",
+    "fixed_digit_sequence": "passed; thousands separators normalized",
+    "word_lint": "passed",
+    "inline_word_boundaries": "passed",
+    "nonprose_ids": [
+      "0x6073"
+    ],
+    "human_approved": false,
+    "font_fit": "not-run; no private/font.json",
+    "in_game": "not-run"
+  },
+  "notes_fa": [
+    "تمام۳۲پیام/قطعه‌ها با منبع مقابله شد؛6073فاقد نثر عیناً محفوظ است.",
+    "هویت605F–6065 و6068از خود متن قطعی نیست و ambiguousماند؛ خبرهای غلط/بعداً اصلاح‌شده دربارهٔ نابورو مطابق دیدگاه گوینده حفظ شد.",
+    "عنوان مصوب شاه اهریمن برای Evil King و رزمگاه گرودو اعمال شد؛ چشم حقیقت در نقل‌قول605E،درهٔ گرودو و برهوت نفرین‌شده محفوظ‌اند.",
+    "نام‌های نجارها و بمبچو فاقد مدخل مستقل و توصیفی/موقت‌اند؛ بازرگان و رئیس نجاران پروندهٔ عمومی دارند، جغد انتخاب Dمصوب دارد.",
+    "۲۰۰روپی،نشانهٔ پرچم چپ،ترتیب گزینه‌ها وNAMEمحفوظ؛ عرض/بازی/تأیید انسانی انجام نشد.",
+    "QA مستقل: هر ۳۲ پیام/قطعه/کنترل بازخوانی شد؛ Colossus در 605E با نام مصوب تندیس عظیم صحرا یکدست شد؛ تأکید افزودهٔ کسی نیست جز در605F حذف و فاصلهٔ نقطه پس از رنگ اصلاح شد. حرف‌های نادرست دربارهٔ نابورو به‌صورت خبر گوینده و سپس اصلاح آن محفوظ است."
+  ]
+}
