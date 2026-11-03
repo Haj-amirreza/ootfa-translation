@@ -1,0 +1,311 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/session5x-13-304e-306d.json",
+  "translation_sha256": "850c6df56052a249834982baf14425420fc425bc62cc002455751ce552909f86",
+  "scope_fa": "بازبینی و بازنویسی از پیش‌نویس قدیمی با مقابلهٔ تک‌تک پیام‌ها و کنترل‌ها با منبع؛ تعویض اصطلاح به‌تنهایی پذیرش نیست.",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x304E",
+      "profile_id": "medigoron",
+      "speaker_status": "medigoron (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "مصوب D و موقعیت‌محور برای گورون کوه‌پیکر، دارونیا و کپورا؛ دیگر شخصیت‌ها طبق الگوی عمومی پروندهٔ خوانده‌شده؛ روایت سیستم روشن.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x304F",
+      "profile_id": "medigoron",
+      "speaker_status": "medigoron (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "مصوب D و موقعیت‌محور برای گورون کوه‌پیکر، دارونیا و کپورا؛ دیگر شخصیت‌ها طبق الگوی عمومی پروندهٔ خوانده‌شده؛ روایت سیستم روشن.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x3050",
+      "profile_id": "medigoron",
+      "speaker_status": "medigoron (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "مصوب D و موقعیت‌محور برای گورون کوه‌پیکر، دارونیا و کپورا؛ دیگر شخصیت‌ها طبق الگوی عمومی پروندهٔ خوانده‌شده؛ روایت سیستم روشن.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x3051",
+      "profile_id": "goron-villagers",
+      "speaker_status": "goron-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "مصوب D و موقعیت‌محور برای گورون کوه‌پیکر، دارونیا و کپورا؛ دیگر شخصیت‌ها طبق الگوی عمومی پروندهٔ خوانده‌شده؛ روایت سیستم روشن.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x3052",
+      "profile_id": "goron-villagers",
+      "speaker_status": "goron-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "مصوب D و موقعیت‌محور برای گورون کوه‌پیکر، دارونیا و کپورا؛ دیگر شخصیت‌ها طبق الگوی عمومی پروندهٔ خوانده‌شده؛ روایت سیستم روشن.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x3053",
+      "profile_id": "biggoron",
+      "speaker_status": "biggoron (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "مصوب D و موقعیت‌محور برای گورون کوه‌پیکر، دارونیا و کپورا؛ دیگر شخصیت‌ها طبق الگوی عمومی پروندهٔ خوانده‌شده؛ روایت سیستم روشن.",
+      "text_fragment_count": 10,
+      "status": "draft"
+    },
+    {
+      "id": "0x3054",
+      "profile_id": "biggoron",
+      "speaker_status": "biggoron (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "مصوب D و موقعیت‌محور برای گورون کوه‌پیکر، دارونیا و کپورا؛ دیگر شخصیت‌ها طبق الگوی عمومی پروندهٔ خوانده‌شده؛ روایت سیستم روشن.",
+      "text_fragment_count": 11,
+      "status": "draft"
+    },
+    {
+      "id": "0x3055",
+      "profile_id": "biggoron",
+      "speaker_status": "biggoron (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "مصوب D و موقعیت‌محور برای گورون کوه‌پیکر، دارونیا و کپورا؛ دیگر شخصیت‌ها طبق الگوی عمومی پروندهٔ خوانده‌شده؛ روایت سیستم روشن.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x3056",
+      "profile_id": "biggoron",
+      "speaker_status": "biggoron (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "مصوب D و موقعیت‌محور برای گورون کوه‌پیکر، دارونیا و کپورا؛ دیگر شخصیت‌ها طبق الگوی عمومی پروندهٔ خوانده‌شده؛ روایت سیستم روشن.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x3057",
+      "profile_id": "goron-shopkeeper",
+      "speaker_status": "goron-shopkeeper (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "مصوب D و موقعیت‌محور برای گورون کوه‌پیکر، دارونیا و کپورا؛ دیگر شخصیت‌ها طبق الگوی عمومی پروندهٔ خوانده‌شده؛ روایت سیستم روشن.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x3058",
+      "profile_id": "biggoron",
+      "speaker_status": "biggoron (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "مصوب D و موقعیت‌محور برای گورون کوه‌پیکر، دارونیا و کپورا؛ دیگر شخصیت‌ها طبق الگوی عمومی پروندهٔ خوانده‌شده؛ روایت سیستم روشن.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x3059",
+      "profile_id": "biggoron",
+      "speaker_status": "biggoron (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "مصوب D و موقعیت‌محور برای گورون کوه‌پیکر، دارونیا و کپورا؛ دیگر شخصیت‌ها طبق الگوی عمومی پروندهٔ خوانده‌شده؛ روایت سیستم روشن.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x305A",
+      "profile_id": "biggoron",
+      "speaker_status": "biggoron (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "مصوب D و موقعیت‌محور برای گورون کوه‌پیکر، دارونیا و کپورا؛ دیگر شخصیت‌ها طبق الگوی عمومی پروندهٔ خوانده‌شده؛ روایت سیستم روشن.",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x305B",
+      "profile_id": "goron-shopkeeper",
+      "speaker_status": "goron-shopkeeper (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "مصوب D و موقعیت‌محور برای گورون کوه‌پیکر، دارونیا و کپورا؛ دیگر شخصیت‌ها طبق الگوی عمومی پروندهٔ خوانده‌شده؛ روایت سیستم روشن.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x305C",
+      "profile_id": "biggoron",
+      "speaker_status": "biggoron (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "مصوب D و موقعیت‌محور برای گورون کوه‌پیکر، دارونیا و کپورا؛ دیگر شخصیت‌ها طبق الگوی عمومی پروندهٔ خوانده‌شده؛ روایت سیستم روشن.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x305D",
+      "profile_id": "biggoron",
+      "speaker_status": "biggoron (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "مصوب D و موقعیت‌محور برای گورون کوه‌پیکر، دارونیا و کپورا؛ دیگر شخصیت‌ها طبق الگوی عمومی پروندهٔ خوانده‌شده؛ روایت سیستم روشن.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x305E",
+      "profile_id": "biggoron",
+      "speaker_status": "biggoron (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "مصوب D و موقعیت‌محور برای گورون کوه‌پیکر، دارونیا و کپورا؛ دیگر شخصیت‌ها طبق الگوی عمومی پروندهٔ خوانده‌شده؛ روایت سیستم روشن.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x305F",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "رابط سیستم برای از دست دادن تجهیزات/بیرون‌آمدن جوجه.",
+      "applied_tone_fa": "مصوب D و موقعیت‌محور برای گورون کوه‌پیکر، دارونیا و کپورا؛ دیگر شخصیت‌ها طبق الگوی عمومی پروندهٔ خوانده‌شده؛ روایت سیستم روشن.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x3060",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "رابط سیستم برای از دست دادن تجهیزات/بیرون‌آمدن جوجه.",
+      "applied_tone_fa": "مصوب D و موقعیت‌محور برای گورون کوه‌پیکر، دارونیا و کپورا؛ دیگر شخصیت‌ها طبق الگوی عمومی پروندهٔ خوانده‌شده؛ روایت سیستم روشن.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x3061",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "رابط سیستم برای از دست دادن تجهیزات/بیرون‌آمدن جوجه.",
+      "applied_tone_fa": "مصوب D و موقعیت‌محور برای گورون کوه‌پیکر، دارونیا و کپورا؛ دیگر شخصیت‌ها طبق الگوی عمومی پروندهٔ خوانده‌شده؛ روایت سیستم روشن.",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x3062",
+      "profile_id": "kaepora-gaebora",
+      "speaker_status": "kaepora-gaebora (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "مصوب D و موقعیت‌محور برای گورون کوه‌پیکر، دارونیا و کپورا؛ دیگر شخصیت‌ها طبق الگوی عمومی پروندهٔ خوانده‌شده؛ روایت سیستم روشن.",
+      "text_fragment_count": 23,
+      "status": "draft"
+    },
+    {
+      "id": "0x3063",
+      "profile_id": "kaepora-gaebora",
+      "speaker_status": "kaepora-gaebora (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "مصوب D و موقعیت‌محور برای گورون کوه‌پیکر، دارونیا و کپورا؛ دیگر شخصیت‌ها طبق الگوی عمومی پروندهٔ خوانده‌شده؛ روایت سیستم روشن.",
+      "text_fragment_count": 13,
+      "status": "draft"
+    },
+    {
+      "id": "0x3064",
+      "profile_id": "goron-villagers",
+      "speaker_status": "goron-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "مصوب D و موقعیت‌محور برای گورون کوه‌پیکر، دارونیا و کپورا؛ دیگر شخصیت‌ها طبق الگوی عمومی پروندهٔ خوانده‌شده؛ روایت سیستم روشن.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x3065",
+      "profile_id": "goron-villagers",
+      "speaker_status": "goron-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "مصوب D و موقعیت‌محور برای گورون کوه‌پیکر، دارونیا و کپورا؛ دیگر شخصیت‌ها طبق الگوی عمومی پروندهٔ خوانده‌شده؛ روایت سیستم روشن.",
+      "text_fragment_count": 8,
+      "status": "draft"
+    },
+    {
+      "id": "0x3066",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "رابط سیستم برای از دست دادن تجهیزات/بیرون‌آمدن جوجه.",
+      "applied_tone_fa": "مصوب D و موقعیت‌محور برای گورون کوه‌پیکر، دارونیا و کپورا؛ دیگر شخصیت‌ها طبق الگوی عمومی پروندهٔ خوانده‌شده؛ روایت سیستم روشن.",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x3067",
+      "profile_id": "goron-villagers",
+      "speaker_status": "goron-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "مصوب D و موقعیت‌محور برای گورون کوه‌پیکر، دارونیا و کپورا؛ دیگر شخصیت‌ها طبق الگوی عمومی پروندهٔ خوانده‌شده؛ روایت سیستم روشن.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x3068",
+      "profile_id": "darunia",
+      "speaker_status": "darunia (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "مصوب D و موقعیت‌محور برای گورون کوه‌پیکر، دارونیا و کپورا؛ دیگر شخصیت‌ها طبق الگوی عمومی پروندهٔ خوانده‌شده؛ روایت سیستم روشن.",
+      "text_fragment_count": 9,
+      "status": "draft"
+    },
+    {
+      "id": "0x3069",
+      "profile_id": "goron-villagers",
+      "speaker_status": "goron-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "مصوب D و موقعیت‌محور برای گورون کوه‌پیکر، دارونیا و کپورا؛ دیگر شخصیت‌ها طبق الگوی عمومی پروندهٔ خوانده‌شده؛ روایت سیستم روشن.",
+      "text_fragment_count": 11,
+      "status": "draft"
+    },
+    {
+      "id": "0x306A",
+      "profile_id": "goron-villagers",
+      "speaker_status": "goron-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "مصوب D و موقعیت‌محور برای گورون کوه‌پیکر، دارونیا و کپورا؛ دیگر شخصیت‌ها طبق الگوی عمومی پروندهٔ خوانده‌شده؛ روایت سیستم روشن.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x306B",
+      "profile_id": "goron-villagers",
+      "speaker_status": "goron-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "مصوب D و موقعیت‌محور برای گورون کوه‌پیکر، دارونیا و کپورا؛ دیگر شخصیت‌ها طبق الگوی عمومی پروندهٔ خوانده‌شده؛ روایت سیستم روشن.",
+      "text_fragment_count": 8,
+      "status": "draft"
+    },
+    {
+      "id": "0x306C",
+      "profile_id": "goron-villagers",
+      "speaker_status": "goron-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "مصوب D و موقعیت‌محور برای گورون کوه‌پیکر، دارونیا و کپورا؛ دیگر شخصیت‌ها طبق الگوی عمومی پروندهٔ خوانده‌شده؛ روایت سیستم روشن.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x306D",
+      "profile_id": "goron-villagers",
+      "speaker_status": "goron-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از متن و پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "مصوب D و موقعیت‌محور برای گورون کوه‌پیکر، دارونیا و کپورا؛ دیگر شخصیت‌ها طبق الگوی عمومی پروندهٔ خوانده‌شده؛ روایت سیستم روشن.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    }
+  ],
+  "final_assistant_checks": {
+    "agent_review_sha256": "a356312f28dbd3c62f0bd34dd656a6c228fff85452b37c022be6e7451fe6b52b",
+    "source_structure": "passed",
+    "fixed_digit_sequence": "passed",
+    "word_lint": "passed",
+    "inline_word_boundaries": "passed",
+    "nonprose_ids": [],
+    "human_approved": false,
+    "font_fit": "not-run; no private/font.json",
+    "in_game": "not-run"
+  },
+  "notes_fa": []
+}
