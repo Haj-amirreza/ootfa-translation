@@ -2,7 +2,7 @@
  "format": "ootfa-retranslation-review-v1",
  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
  "translation_file": "translations/kokiri-1060-107f.json",
- "translation_sha256": "115e57453775e9bf11f1a038ce789b9d2a41e75a45ba17ae1df49ba67a0304c8",
+ "translation_sha256": "61a519408251404638cbcd316d18e3800ee18f3cedf220e44443b8110a5750bd",
  "scope_fa": "",
  "terms_applied_fa": [],
  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
@@ -91,7 +91,7 @@
   {
    "id": "0x1069",
    "profile_id": "ganondorf",
-   "speaker_status": "Phantom Ganon (ambiguous)",
+   "speaker_status": "Phantom Ganon (دژروانِ گانون)",
    "speaker_evidence_fa": "نبرد معبد جنگل",
    "applied_tone_fa": "تهدیدآمیز و رسمی",
    "text_fragment_count": 4,
