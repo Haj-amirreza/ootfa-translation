@@ -1,0 +1,311 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/session5x-12-302e-304d.json",
+  "translation_sha256": "81114a54d114930235bc9bce641caa6e3667cffadc5f2c3c2bfdca6f0c1f228a",
+  "scope_fa": "بازبینی و بازنویسی از پیش‌نویس قدیمی با مقابلهٔ تک‌تک پیام‌ها و کنترل‌ها با منبع؛ تعویض اصطلاح به‌تنهایی پذیرش نیست.",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x302E",
+      "profile_id": "goron-shopkeeper",
+      "speaker_status": "goron-shopkeeper (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای صحنه و پیوستگی گفتار؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم و موقعیت‌محور؛ لحن مصوب D دارونیا/ناوی در صورت انتخاب، سایر پرونده‌ها الگوی عمومی و فاقد تصویب مستقل‌اند.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x302F",
+      "profile_id": "goron-villagers",
+      "speaker_status": "goron-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای صحنه و پیوستگی گفتار؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم و موقعیت‌محور؛ لحن مصوب D دارونیا/ناوی در صورت انتخاب، سایر پرونده‌ها الگوی عمومی و فاقد تصویب مستقل‌اند.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x3030",
+      "profile_id": "goron-child-link",
+      "speaker_status": "goron-child-link (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای صحنه و پیوستگی گفتار؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم و موقعیت‌محور؛ لحن مصوب D دارونیا/ناوی در صورت انتخاب، سایر پرونده‌ها الگوی عمومی و فاقد تصویب مستقل‌اند.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x3031",
+      "profile_id": "goron-child-link",
+      "speaker_status": "goron-child-link (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای صحنه و پیوستگی گفتار؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم و موقعیت‌محور؛ لحن مصوب D دارونیا/ناوی در صورت انتخاب، سایر پرونده‌ها الگوی عمومی و فاقد تصویب مستقل‌اند.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x3032",
+      "profile_id": "goron-child-link",
+      "speaker_status": "goron-child-link (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای صحنه و پیوستگی گفتار؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم و موقعیت‌محور؛ لحن مصوب D دارونیا/ناوی در صورت انتخاب، سایر پرونده‌ها الگوی عمومی و فاقد تصویب مستقل‌اند.",
+      "text_fragment_count": 32,
+      "status": "draft"
+    },
+    {
+      "id": "0x3033",
+      "profile_id": "goron-child-link",
+      "speaker_status": "goron-child-link (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای صحنه و پیوستگی گفتار؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم و موقعیت‌محور؛ لحن مصوب D دارونیا/ناوی در صورت انتخاب، سایر پرونده‌ها الگوی عمومی و فاقد تصویب مستقل‌اند.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x3034",
+      "profile_id": "navi",
+      "speaker_status": "navi (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای صحنه و پیوستگی گفتار؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم و موقعیت‌محور؛ لحن مصوب D دارونیا/ناوی در صورت انتخاب، سایر پرونده‌ها الگوی عمومی و فاقد تصویب مستقل‌اند.",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x3035",
+      "profile_id": "goron-child-link",
+      "speaker_status": "goron-child-link (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای صحنه و پیوستگی گفتار؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم و موقعیت‌محور؛ لحن مصوب D دارونیا/ناوی در صورت انتخاب، سایر پرونده‌ها الگوی عمومی و فاقد تصویب مستقل‌اند.",
+      "text_fragment_count": 14,
+      "status": "draft"
+    },
+    {
+      "id": "0x3036",
+      "profile_id": "goron-child-link",
+      "speaker_status": "goron-child-link (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای صحنه و پیوستگی گفتار؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم و موقعیت‌محور؛ لحن مصوب D دارونیا/ناوی در صورت انتخاب، سایر پرونده‌ها الگوی عمومی و فاقد تصویب مستقل‌اند.",
+      "text_fragment_count": 25,
+      "status": "draft"
+    },
+    {
+      "id": "0x3037",
+      "profile_id": "goron-child-link",
+      "speaker_status": "goron-child-link (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای صحنه و پیوستگی گفتار؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم و موقعیت‌محور؛ لحن مصوب D دارونیا/ناوی در صورت انتخاب، سایر پرونده‌ها الگوی عمومی و فاقد تصویب مستقل‌اند.",
+      "text_fragment_count": 10,
+      "status": "draft"
+    },
+    {
+      "id": "0x3038",
+      "profile_id": "goron-child-link",
+      "speaker_status": "goron-child-link (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای صحنه و پیوستگی گفتار؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم و موقعیت‌محور؛ لحن مصوب D دارونیا/ناوی در صورت انتخاب، سایر پرونده‌ها الگوی عمومی و فاقد تصویب مستقل‌اند.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x3039",
+      "profile_id": "darunia",
+      "speaker_status": "darunia (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای صحنه و پیوستگی گفتار؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم و موقعیت‌محور؛ لحن مصوب D دارونیا/ناوی در صورت انتخاب، سایر پرونده‌ها الگوی عمومی و فاقد تصویب مستقل‌اند.",
+      "text_fragment_count": 33,
+      "status": "draft"
+    },
+    {
+      "id": "0x303A",
+      "profile_id": "goron-villagers",
+      "speaker_status": "goron-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای صحنه و پیوستگی گفتار؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم و موقعیت‌محور؛ لحن مصوب D دارونیا/ناوی در صورت انتخاب، سایر پرونده‌ها الگوی عمومی و فاقد تصویب مستقل‌اند.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x303B",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "گوینده از این خط کوتاه به‌تنهایی مشخص نیست؛ انتساب قطعی نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم و موقعیت‌محور؛ لحن مصوب D دارونیا/ناوی در صورت انتخاب، سایر پرونده‌ها الگوی عمومی و فاقد تصویب مستقل‌اند.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x303C",
+      "profile_id": "darunia",
+      "speaker_status": "darunia (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای صحنه و پیوستگی گفتار؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم و موقعیت‌محور؛ لحن مصوب D دارونیا/ناوی در صورت انتخاب، سایر پرونده‌ها الگوی عمومی و فاقد تصویب مستقل‌اند.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x303D",
+      "profile_id": "darunia",
+      "speaker_status": "darunia (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای صحنه و پیوستگی گفتار؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم و موقعیت‌محور؛ لحن مصوب D دارونیا/ناوی در صورت انتخاب، سایر پرونده‌ها الگوی عمومی و فاقد تصویب مستقل‌اند.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x303E",
+      "profile_id": "sheik",
+      "speaker_status": "sheik (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای صحنه و پیوستگی گفتار؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "شیخ D: شاعرانه و سنجیده، بدون افشای هویت.",
+      "text_fragment_count": 13,
+      "status": "draft"
+    },
+    {
+      "id": "0x303F",
+      "profile_id": "sheik",
+      "speaker_status": "sheik (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای صحنه و پیوستگی گفتار؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "شیخ D: شاعرانه و سنجیده، بدون افشای هویت.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x3040",
+      "profile_id": "navi",
+      "speaker_status": "navi (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای صحنه و پیوستگی گفتار؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم و موقعیت‌محور؛ لحن مصوب D دارونیا/ناوی در صورت انتخاب، سایر پرونده‌ها الگوی عمومی و فاقد تصویب مستقل‌اند.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x3041",
+      "profile_id": "goron-child-link",
+      "speaker_status": "goron-child-link (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای صحنه و پیوستگی گفتار؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم و موقعیت‌محور؛ لحن مصوب D دارونیا/ناوی در صورت انتخاب، سایر پرونده‌ها الگوی عمومی و فاقد تصویب مستقل‌اند.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x3042",
+      "profile_id": "goron-child-link",
+      "speaker_status": "goron-child-link (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای صحنه و پیوستگی گفتار؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم و موقعیت‌محور؛ لحن مصوب D دارونیا/ناوی در صورت انتخاب، سایر پرونده‌ها الگوی عمومی و فاقد تصویب مستقل‌اند.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x3043",
+      "profile_id": "goron-child-link",
+      "speaker_status": "goron-child-link (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای صحنه و پیوستگی گفتار؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم و موقعیت‌محور؛ لحن مصوب D دارونیا/ناوی در صورت انتخاب، سایر پرونده‌ها الگوی عمومی و فاقد تصویب مستقل‌اند.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x3044",
+      "profile_id": "goron-shopkeeper",
+      "speaker_status": "goron-shopkeeper (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای صحنه و پیوستگی گفتار؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم و موقعیت‌محور؛ لحن مصوب D دارونیا/ناوی در صورت انتخاب، سایر پرونده‌ها الگوی عمومی و فاقد تصویب مستقل‌اند.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x3045",
+      "profile_id": "darunia",
+      "speaker_status": "darunia (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای صحنه و پیوستگی گفتار؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم و موقعیت‌محور؛ لحن مصوب D دارونیا/ناوی در صورت انتخاب، سایر پرونده‌ها الگوی عمومی و فاقد تصویب مستقل‌اند.",
+      "text_fragment_count": 10,
+      "status": "draft"
+    },
+    {
+      "id": "0x3046",
+      "profile_id": "darunia",
+      "speaker_status": "darunia (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای صحنه و پیوستگی گفتار؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم و موقعیت‌محور؛ لحن مصوب D دارونیا/ناوی در صورت انتخاب، سایر پرونده‌ها الگوی عمومی و فاقد تصویب مستقل‌اند.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x3047",
+      "profile_id": "goron-shopkeeper",
+      "speaker_status": "goron-shopkeeper (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای صحنه و پیوستگی گفتار؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم و موقعیت‌محور؛ لحن مصوب D دارونیا/ناوی در صورت انتخاب، سایر پرونده‌ها الگوی عمومی و فاقد تصویب مستقل‌اند.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x3048",
+      "profile_id": "darunia",
+      "speaker_status": "darunia (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای صحنه و پیوستگی گفتار؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم و موقعیت‌محور؛ لحن مصوب D دارونیا/ناوی در صورت انتخاب، سایر پرونده‌ها الگوی عمومی و فاقد تصویب مستقل‌اند.",
+      "text_fragment_count": 19,
+      "status": "draft"
+    },
+    {
+      "id": "0x3049",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "گوینده از این خط کوتاه به‌تنهایی مشخص نیست؛ انتساب قطعی نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم و موقعیت‌محور؛ لحن مصوب D دارونیا/ناوی در صورت انتخاب، سایر پرونده‌ها الگوی عمومی و فاقد تصویب مستقل‌اند.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x304A",
+      "profile_id": "medigoron",
+      "speaker_status": "medigoron (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای صحنه و پیوستگی گفتار؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم و موقعیت‌محور؛ لحن مصوب D دارونیا/ناوی در صورت انتخاب، سایر پرونده‌ها الگوی عمومی و فاقد تصویب مستقل‌اند.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x304B",
+      "profile_id": "medigoron",
+      "speaker_status": "medigoron (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای صحنه و پیوستگی گفتار؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم و موقعیت‌محور؛ لحن مصوب D دارونیا/ناوی در صورت انتخاب، سایر پرونده‌ها الگوی عمومی و فاقد تصویب مستقل‌اند.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x304C",
+      "profile_id": "medigoron",
+      "speaker_status": "medigoron (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای صحنه و پیوستگی گفتار؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم و موقعیت‌محور؛ لحن مصوب D دارونیا/ناوی در صورت انتخاب، سایر پرونده‌ها الگوی عمومی و فاقد تصویب مستقل‌اند.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x304D",
+      "profile_id": "medigoron",
+      "speaker_status": "medigoron (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای صحنه و پیوستگی گفتار؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم و موقعیت‌محور؛ لحن مصوب D دارونیا/ناوی در صورت انتخاب، سایر پرونده‌ها الگوی عمومی و فاقد تصویب مستقل‌اند.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    }
+  ],
+  "final_assistant_checks": {
+    "agent_review_sha256": "12b83ae8118528820b0ad7f3e6028071fb99a7497ab3c8ec91456e4c51a83f49",
+    "source_structure": "passed",
+    "fixed_digit_sequence": "passed",
+    "word_lint": "passed",
+    "inline_word_boundaries": "passed",
+    "nonprose_ids": [],
+    "human_approved": false,
+    "font_fit": "not-run; no private/font.json",
+    "in_game": "not-run"
+  },
+  "notes_fa": []
+}
