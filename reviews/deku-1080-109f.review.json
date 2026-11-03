@@ -1,0 +1,299 @@
+{
+ "format": "ootfa-retranslation-review-v1",
+ "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+ "translation_file": "translations/deku-1080-109f.json",
+ "translation_sha256": "0fd19a2cb416398e243d603a02468839743dcd1d11425edcc3b173a35a0dd1b0",
+ "scope_fa": "",
+ "terms_applied_fa": [],
+ "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+ "entries": [
+  {
+   "id": "0x1080",
+   "profile_id": "great-deku-tree",
+   "speaker_status": "Great Deku Tree",
+   "speaker_evidence_fa": "افسانهٔ آفرینش",
+   "applied_tone_fa": "کهن و حماسی",
+   "text_fragment_count": 2,
+   "status": "draft"
+  },
+  {
+   "id": "0x1081",
+   "profile_id": "great-deku-tree",
+   "speaker_status": "Great Deku Tree",
+   "speaker_evidence_fa": "افسانهٔ آفرینش",
+   "applied_tone_fa": "کهن و حماسی",
+   "text_fragment_count": 1,
+   "status": "draft"
+  },
+  {
+   "id": "0x1082",
+   "profile_id": "great-deku-tree",
+   "speaker_status": "Great Deku Tree",
+   "speaker_evidence_fa": "افسانهٔ آفرینش",
+   "applied_tone_fa": "کهن و حماسی",
+   "text_fragment_count": 1,
+   "status": "draft"
+  },
+  {
+   "id": "0x1083",
+   "profile_id": "great-deku-tree",
+   "speaker_status": "Great Deku Tree",
+   "speaker_evidence_fa": "افسانهٔ آفرینش",
+   "applied_tone_fa": "کهن و حماسی",
+   "text_fragment_count": 1,
+   "status": "draft"
+  },
+  {
+   "id": "0x1084",
+   "profile_id": "great-deku-tree",
+   "speaker_status": "Great Deku Tree",
+   "speaker_evidence_fa": "افسانهٔ آفرینش",
+   "applied_tone_fa": "کهن و حماسی",
+   "text_fragment_count": 1,
+   "status": "draft"
+  },
+  {
+   "id": "0x1085",
+   "profile_id": "great-deku-tree",
+   "speaker_status": "Great Deku Tree",
+   "speaker_evidence_fa": "افسانهٔ آفرینش",
+   "applied_tone_fa": "کهن و حماسی",
+   "text_fragment_count": 3,
+   "status": "draft"
+  },
+  {
+   "id": "0x1086",
+   "profile_id": "great-deku-tree",
+   "speaker_status": "Great Deku Tree",
+   "speaker_evidence_fa": "افسانهٔ آفرینش",
+   "applied_tone_fa": "کهن و حماسی",
+   "text_fragment_count": 1,
+   "status": "draft"
+  },
+  {
+   "id": "0x1087",
+   "profile_id": "great-deku-tree",
+   "speaker_status": "Great Deku Tree",
+   "speaker_evidence_fa": "افسانهٔ آفرینش",
+   "applied_tone_fa": "کهن و حماسی",
+   "text_fragment_count": 3,
+   "status": "draft"
+  },
+  {
+   "id": "0x1088",
+   "profile_id": "great-deku-tree",
+   "speaker_status": "Great Deku Tree",
+   "speaker_evidence_fa": "افسانهٔ آفرینش",
+   "applied_tone_fa": "کهن و حماسی",
+   "text_fragment_count": 1,
+   "status": "draft"
+  },
+  {
+   "id": "0x1089",
+   "profile_id": "great-deku-tree",
+   "speaker_status": "Great Deku Tree",
+   "speaker_evidence_fa": "افسانهٔ آفرینش",
+   "applied_tone_fa": "کهن و حماسی",
+   "text_fragment_count": 3,
+   "status": "draft"
+  },
+  {
+   "id": "0x108A",
+   "profile_id": "great-deku-tree",
+   "speaker_status": "Great Deku Tree",
+   "speaker_evidence_fa": "افسانهٔ آفرینش",
+   "applied_tone_fa": "کهن و حماسی",
+   "text_fragment_count": 3,
+   "status": "draft"
+  },
+  {
+   "id": "0x108B",
+   "profile_id": "great-deku-tree",
+   "speaker_status": "Great Deku Tree",
+   "speaker_evidence_fa": "افسانهٔ آفرینش",
+   "applied_tone_fa": "کهن و حماسی",
+   "text_fragment_count": 3,
+   "status": "draft"
+  },
+  {
+   "id": "0x108C",
+   "profile_id": "great-deku-tree",
+   "speaker_status": "Great Deku Tree",
+   "speaker_evidence_fa": "افسانهٔ آفرینش",
+   "applied_tone_fa": "کهن و حماسی",
+   "text_fragment_count": 3,
+   "status": "draft"
+  },
+  {
+   "id": "0x108D",
+   "profile_id": "great-deku-tree",
+   "speaker_status": "Great Deku Tree",
+   "speaker_evidence_fa": "افسانهٔ آفرینش",
+   "applied_tone_fa": "کهن و حماسی",
+   "text_fragment_count": 3,
+   "status": "draft"
+  },
+  {
+   "id": "0x108E",
+   "profile_id": "ganondorf",
+   "speaker_status": "Ganondorf (voice after Phantom Ganon)",
+   "speaker_evidence_fa": "پس از شکست دژروان گانون",
+   "applied_tone_fa": "تحقیرآمیز و تهدیدآمیز",
+   "text_fragment_count": 10,
+   "status": "draft"
+  },
+  {
+   "id": "0x108F",
+   "profile_id": "saria",
+   "speaker_status": "Saria",
+   "speaker_evidence_fa": "محفل فرزانگان",
+   "applied_tone_fa": "لطیف و صادق، بدون ملودرام",
+   "text_fragment_count": 7,
+   "status": "draft"
+  },
+  {
+   "id": "0x1090",
+   "profile_id": "saria",
+   "speaker_status": "Saria",
+   "speaker_evidence_fa": "دادن نشان جنگل",
+   "applied_tone_fa": "آرام و امیدوارکننده",
+   "text_fragment_count": 5,
+   "status": "draft"
+  },
+  {
+   "id": "0x1091",
+   "profile_id": "great-deku-tree",
+   "speaker_status": "Great Deku Tree",
+   "speaker_evidence_fa": "پس از نجات درون درخت کهن دکو",
+   "applied_tone_fa": "کهن و پدرانه",
+   "text_fragment_count": 4,
+   "status": "draft"
+  },
+  {
+   "id": "0x1092",
+   "profile_id": "great-deku-tree",
+   "speaker_status": "Great Deku Tree",
+   "speaker_evidence_fa": "پس از نجات درون درخت کهن دکو",
+   "applied_tone_fa": "کهن و پدرانه",
+   "text_fragment_count": 4,
+   "status": "draft"
+  },
+  {
+   "id": "0x1093",
+   "profile_id": "great-deku-tree",
+   "speaker_status": "Great Deku Tree",
+   "speaker_evidence_fa": "واپسین سخنان درخت کهن دکو",
+   "applied_tone_fa": "کهن، پدرانه و رو به پایان",
+   "text_fragment_count": 12,
+   "status": "draft"
+  },
+  {
+   "id": "0x1094",
+   "profile_id": "saria",
+   "speaker_status": "Saria",
+   "speaker_evidence_fa": "خداحافظی روی پل",
+   "applied_tone_fa": "لطیف و اندوهگین",
+   "text_fragment_count": 10,
+   "status": "draft"
+  },
+  {
+   "id": "0x1095",
+   "profile_id": "navi",
+   "speaker_status": "Navi",
+   "speaker_evidence_fa": "آغاز بازی؛ بیدارکردن لینک",
+   "applied_tone_fa": "سریع، صمیمی و پرانرژی",
+   "text_fragment_count": 8,
+   "status": "draft"
+  },
+  {
+   "id": "0x1096",
+   "profile_id": "navi",
+   "speaker_status": "Navi",
+   "speaker_evidence_fa": "آغاز بازی",
+   "applied_tone_fa": "شوخ و بی‌حوصله",
+   "text_fragment_count": 4,
+   "status": "draft"
+  },
+  {
+   "id": "0x1097",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "بیشه‌زاد",
+   "applied_tone_fa": "پرشور و کودکانه",
+   "text_fragment_count": 5,
+   "status": "draft"
+  },
+  {
+   "id": "0x1098",
+   "profile_id": "navi",
+   "speaker_status": "Navi",
+   "speaker_evidence_fa": "آغاز بازی",
+   "applied_tone_fa": "پرانرژی",
+   "text_fragment_count": 4,
+   "status": "draft"
+  },
+  {
+   "id": "0x1099",
+   "profile_id": "great-deku-tree",
+   "speaker_status": "Great Deku Tree",
+   "speaker_evidence_fa": "آغاز بازی",
+   "applied_tone_fa": "کهن و آرام",
+   "text_fragment_count": 3,
+   "status": "draft"
+  },
+  {
+   "id": "0x109A",
+   "profile_id": "great-deku-tree",
+   "speaker_status": "Great Deku Tree",
+   "speaker_evidence_fa": "آغاز بازی",
+   "applied_tone_fa": "کهن و حماسی",
+   "text_fragment_count": 37,
+   "status": "draft"
+  },
+  {
+   "id": "0x109B",
+   "profile_id": "deku-scrub-brothers",
+   "speaker_status": "Deku Scrub (Inside the Deku Tree)",
+   "speaker_evidence_fa": "درون درخت کهن دکو",
+   "applied_tone_fa": "ترسیده و چاپلوس",
+   "text_fragment_count": 10,
+   "status": "draft"
+  },
+  {
+   "id": "0x109C",
+   "profile_id": "deku-scrub-brothers",
+   "speaker_status": "Deku Scrub (Inside the Deku Tree)",
+   "speaker_evidence_fa": "درون درخت کهن دکو",
+   "applied_tone_fa": "دلخور و بامزه",
+   "text_fragment_count": 14,
+   "status": "draft"
+  },
+  {
+   "id": "0x109D",
+   "profile_id": "great-deku-tree",
+   "speaker_status": "Great Deku Tree",
+   "speaker_evidence_fa": "روایت آغاز بازی",
+   "applied_tone_fa": "کهن و حماسی",
+   "text_fragment_count": 4,
+   "status": "draft"
+  },
+  {
+   "id": "0x109E",
+   "profile_id": "great-deku-tree",
+   "speaker_status": "Great Deku Tree",
+   "speaker_evidence_fa": "روایت آغاز بازی",
+   "applied_tone_fa": "کهن و آرام",
+   "text_fragment_count": 4,
+   "status": "draft"
+  },
+  {
+   "id": "0x109F",
+   "profile_id": "great-deku-tree",
+   "speaker_status": "Great Deku Tree",
+   "speaker_evidence_fa": "روایت آغاز بازی",
+   "applied_tone_fa": "کهن و آرام",
+   "text_fragment_count": 4,
+   "status": "draft"
+  }
+ ]
+}
