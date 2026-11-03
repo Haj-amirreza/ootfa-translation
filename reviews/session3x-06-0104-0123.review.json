@@ -1,0 +1,340 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/session3x-06-0104-0123.json",
+  "translation_sha256": "8c0d78136236fe9c2afb94c7390cd85c3c04b93d79bf15e0296b98dee609470a",
+  "scope_fa": "بازبینی و بازنویسی از پیش‌نویس قدیمی با مقابلهٔ تک‌تک پیام‌ها و کنترل‌ها با منبع؛ تعویض اصطلاح به‌تنهایی پذیرش نیست.",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x0104",
+      "profile_id": "navi",
+      "speaker_status": "inferred_companion_hint",
+      "speaker_evidence_fa": "خانوادهٔ راهنمای محیطی و خطاب NAME؛ متن با منبع مقابله شد، actor مستقل بررسی نشده.",
+      "applied_tone_fa": "ناوی D: روشن و کنجکاو، هنگام گدازه جدی و کوتاه؛ حدس به قطعیت تبدیل نشد.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x0105",
+      "profile_id": "navi",
+      "speaker_status": "inferred_companion_hint",
+      "speaker_evidence_fa": "خانوادهٔ راهنمای محیطی و خطاب NAME؛ متن با منبع مقابله شد، actor مستقل بررسی نشده.",
+      "applied_tone_fa": "ناوی D: روشن و کنجکاو، هنگام گدازه جدی و کوتاه؛ حدس به قطعیت تبدیل نشد.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x0106",
+      "profile_id": "navi",
+      "speaker_status": "inferred_companion_hint",
+      "speaker_evidence_fa": "خانوادهٔ راهنمای محیطی و خطاب NAME؛ متن با منبع مقابله شد، actor مستقل بررسی نشده.",
+      "applied_tone_fa": "ناوی D: روشن و کنجکاو، هنگام گدازه جدی و کوتاه؛ حدس به قطعیت تبدیل نشد.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x0107",
+      "profile_id": "navi",
+      "speaker_status": "inferred_companion_hint",
+      "speaker_evidence_fa": "خانوادهٔ راهنمای محیطی و خطاب NAME؛ متن با منبع مقابله شد، actor مستقل بررسی نشده.",
+      "applied_tone_fa": "ناوی D: روشن و کنجکاو، هنگام گدازه جدی و کوتاه؛ حدس به قطعیت تبدیل نشد.",
+      "text_fragment_count": 17,
+      "status": "draft"
+    },
+    {
+      "id": "0x0108",
+      "profile_id": "navi",
+      "speaker_status": "inferred_companion_hint",
+      "speaker_evidence_fa": "خانوادهٔ راهنمای محیطی و خطاب NAME؛ متن با منبع مقابله شد، actor مستقل بررسی نشده.",
+      "applied_tone_fa": "ناوی D: روشن و کنجکاو، هنگام گدازه جدی و کوتاه؛ حدس به قطعیت تبدیل نشد.",
+      "text_fragment_count": 18,
+      "status": "draft"
+    },
+    {
+      "id": "0x0109",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع فقط شناسه است؛ متن تألیفی جای آن گذاشته نشد.",
+      "applied_tone_fa": "فاقد نثر؛ بدون تغییر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x010A",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع فقط شناسه است؛ متن تألیفی جای آن گذاشته نشد.",
+      "applied_tone_fa": "فاقد نثر؛ بدون تغییر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x010B",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع فقط شناسه است؛ متن تألیفی جای آن گذاشته نشد.",
+      "applied_tone_fa": "فاقد نثر؛ بدون تغییر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x010C",
+      "profile_id": "navi",
+      "speaker_status": "inferred_companion_hint",
+      "speaker_evidence_fa": "خانوادهٔ راهنمای محیطی و خطاب NAME؛ متن با منبع مقابله شد، actor مستقل بررسی نشده.",
+      "applied_tone_fa": "ناوی D: روشن و کنجکاو، هنگام گدازه جدی و کوتاه؛ حدس به قطعیت تبدیل نشد.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x010D",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع فقط شناسه است؛ متن تألیفی جای آن گذاشته نشد.",
+      "applied_tone_fa": "فاقد نثر؛ بدون تغییر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x010E",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع فقط شناسه است؛ متن تألیفی جای آن گذاشته نشد.",
+      "applied_tone_fa": "فاقد نثر؛ بدون تغییر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x010F",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع فقط شناسه است؛ متن تألیفی جای آن گذاشته نشد.",
+      "applied_tone_fa": "فاقد نثر؛ بدون تغییر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x0110",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع فقط شناسه است؛ متن تألیفی جای آن گذاشته نشد.",
+      "applied_tone_fa": "فاقد نثر؛ بدون تغییر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x0111",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع فقط شناسه است؛ متن تألیفی جای آن گذاشته نشد.",
+      "applied_tone_fa": "فاقد نثر؛ بدون تغییر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x0112",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع فقط شناسه است؛ متن تألیفی جای آن گذاشته نشد.",
+      "applied_tone_fa": "فاقد نثر؛ بدون تغییر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x0113",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع فقط شناسه است؛ متن تألیفی جای آن گذاشته نشد.",
+      "applied_tone_fa": "فاقد نثر؛ بدون تغییر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x0114",
+      "profile_id": "navi",
+      "speaker_status": "inferred_companion_hint",
+      "speaker_evidence_fa": "خانوادهٔ راهنمای محیطی و خطاب NAME؛ متن با منبع مقابله شد، actor مستقل بررسی نشده.",
+      "applied_tone_fa": "ناوی D: روشن و کنجکاو، هنگام گدازه جدی و کوتاه؛ حدس به قطعیت تبدیل نشد.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x0115",
+      "profile_id": "navi",
+      "speaker_status": "inferred_companion_hint",
+      "speaker_evidence_fa": "خانوادهٔ راهنمای محیطی و خطاب NAME؛ متن با منبع مقابله شد، actor مستقل بررسی نشده.",
+      "applied_tone_fa": "ناوی D: روشن و کنجکاو، هنگام گدازه جدی و کوتاه؛ حدس به قطعیت تبدیل نشد.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x0116",
+      "profile_id": "navi",
+      "speaker_status": "inferred_companion_hint",
+      "speaker_evidence_fa": "خانوادهٔ راهنمای محیطی و خطاب NAME؛ متن با منبع مقابله شد، actor مستقل بررسی نشده.",
+      "applied_tone_fa": "ناوی D: روشن و کنجکاو، هنگام گدازه جدی و کوتاه؛ حدس به قطعیت تبدیل نشد.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x0117",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع فقط شناسه است؛ متن تألیفی جای آن گذاشته نشد.",
+      "applied_tone_fa": "فاقد نثر؛ بدون تغییر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x0118",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع فقط شناسه است؛ متن تألیفی جای آن گذاشته نشد.",
+      "applied_tone_fa": "فاقد نثر؛ بدون تغییر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x0119",
+      "profile_id": "navi",
+      "speaker_status": "inferred_companion_hint",
+      "speaker_evidence_fa": "خانوادهٔ راهنمای محیطی و خطاب NAME؛ متن با منبع مقابله شد، actor مستقل بررسی نشده.",
+      "applied_tone_fa": "ناوی D: روشن و کنجکاو، هنگام گدازه جدی و کوتاه؛ حدس به قطعیت تبدیل نشد.",
+      "text_fragment_count": 8,
+      "status": "draft"
+    },
+    {
+      "id": "0x011A",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع فقط شناسه است؛ متن تألیفی جای آن گذاشته نشد.",
+      "applied_tone_fa": "فاقد نثر؛ بدون تغییر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x011B",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع فقط شناسه است؛ متن تألیفی جای آن گذاشته نشد.",
+      "applied_tone_fa": "فاقد نثر؛ بدون تغییر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x011C",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع فقط شناسه است؛ متن تألیفی جای آن گذاشته نشد.",
+      "applied_tone_fa": "فاقد نثر؛ بدون تغییر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x011D",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع فقط شناسه است؛ متن تألیفی جای آن گذاشته نشد.",
+      "applied_tone_fa": "فاقد نثر؛ بدون تغییر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x011E",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع فقط شناسه است؛ متن تألیفی جای آن گذاشته نشد.",
+      "applied_tone_fa": "فاقد نثر؛ بدون تغییر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x011F",
+      "profile_id": "navi",
+      "speaker_status": "inferred_companion_hint",
+      "speaker_evidence_fa": "خانوادهٔ راهنمای محیطی و خطاب NAME؛ متن با منبع مقابله شد، actor مستقل بررسی نشده.",
+      "applied_tone_fa": "ناوی D: روشن و کنجکاو، هنگام گدازه جدی و کوتاه؛ حدس به قطعیت تبدیل نشد.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x0120",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع فقط شناسه است؛ متن تألیفی جای آن گذاشته نشد.",
+      "applied_tone_fa": "فاقد نثر؛ بدون تغییر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x0121",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع فقط شناسه است؛ متن تألیفی جای آن گذاشته نشد.",
+      "applied_tone_fa": "فاقد نثر؛ بدون تغییر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x0122",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع فقط شناسه است؛ متن تألیفی جای آن گذاشته نشد.",
+      "applied_tone_fa": "فاقد نثر؛ بدون تغییر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x0123",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع فقط شناسه است؛ متن تألیفی جای آن گذاشته نشد.",
+      "applied_tone_fa": "فاقد نثر؛ بدون تغییر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    }
+  ],
+  "validation": {
+    "catalog_and_independent_validator": "passed",
+    "fixed_digit_sequences_preserved": true,
+    "nonprose_ids_unchanged": [
+      "0x0109",
+      "0x010A",
+      "0x010B",
+      "0x010D",
+      "0x010E",
+      "0x010F",
+      "0x0110",
+      "0x0111",
+      "0x0112",
+      "0x0113",
+      "0x0117",
+      "0x0118",
+      "0x011A",
+      "0x011B",
+      "0x011C",
+      "0x011D",
+      "0x011E",
+      "0x0120",
+      "0x0121",
+      "0x0122",
+      "0x0123"
+    ],
+    "assistant_source_review": true,
+    "human_approved": false,
+    "font_fit": "not-run; private/font.json absent",
+    "in_game": "not-run",
+    "reused_old_draft_as_review_input": true,
+    "review_notes_fa": [
+      "همهٔ۳۲شناسه با source مقابله شد؛ مواردی که فقطcodeبودند عیناًماندند و درmetadata جدا شمرده می‌شوند.",
+      "درگاهِ زمان مطابق املای مصوب؛ حرکت از پهلو با نگه‌داشتنZ و صعود بلوک با A+جهت هم‌زمان حفظ شد.",
+      "جهت درست با صرفاً روبه‌رو یکی فرض نشد؛ شاید و بعضی دشمن‌ها از منبع حذف نشدند.",
+      "نام بلوک/گل بمب/نماد کنش توصیفی‌اند؛ fontfit/runtime unrun."
+    ]
+  },
+  "policy_file_hashes": {
+    "navi": "0de32a3ef29a8acbeb5e644ce9f469dba5505257bb7cb21f00477f911c1e532f"
+  }
+}
