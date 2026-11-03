@@ -1,0 +1,325 @@
+{
+  "format": "ootfa-translation-segments-v1",
+  "entries": [
+    {
+      "id": "0x0124",
+      "source_sha256": "e211532a2df7b068d0f4ab36d81c6d16f65287c9f76539f15066839ff97d0855",
+      "texts": [
+        "چهرهٔ تندیس عظیم صحرا...",
+        "واقعاً پلید به نظر می‌رسه!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x0125",
+      "source_sha256": "7145b37cb7c663efcca25484f992ed432d8eabb1d199f7b7e4eca81a537ed07e",
+      "texts": [
+        "0125"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x0126",
+      "source_sha256": "739908efddf9bae83c64f71adf63cf29b1f6db6857bedb7efbce4b0170bc71e3",
+      "texts": [
+        "توی این اتاق صدای نجوا کردن",
+        "ارواح رو می‌شنوم...",
+        "«در جست‌وجوی چشم حقیقت باش...»",
+        "دارن این رو می‌گن!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x0127",
+      "source_sha256": "d8ed347acfbf5870e5d513dc286e700b01ec80795b124f2b12d3778f42378998",
+      "texts": [
+        "0127"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x0128",
+      "source_sha256": "919b2676a6ecbbc08e7260fa6487f5620d70bb69bf65b5dc0138402e5536397b",
+      "texts": [
+        "اینجا... توی این اتاق،",
+        "صدای نجوا کردن ارواح رو می‌شنوم...",
+        "«آنان که ",
+        "پاهای مقدس ",
+        "دارند، باید بگذارند باد راهنمایشان باشد.",
+        "آن‌گاه به راه پنهان",
+        "هدایت خواهند شد.»",
+        "دارن این رو می‌گن!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x0129",
+      "source_sha256": "4a972169aa7dbb2fc4e09168eef8787bb6c0a6b5e8b2c0c93b21f7374d56351d",
+      "texts": [
+        "این دیوار... اینجا چیزی نوشته...",
+        "«خطر در بالاست...»",
+        "این رو نوشته."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x012A",
+      "source_sha256": "aaf1d6ba5ed65859c5fa0832d8b4013a2cca9580e9c23ffe25df4638c2a00065",
+      "texts": [
+        "این دیوار... اینجا چیزی نوشته...",
+        "«خطر در پایینست...»",
+        "این رو نوشته."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x012B",
+      "source_sha256": "5c8677c0df5fad157906b6ee53c39c31a96639c1dfe72dd02a55e45fb4cd3bed",
+      "texts": [
+        "آبی که از این مجسمه بیرون میاد،",
+        "داره تمام این طبقه رو می‌گیره."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x012C",
+      "source_sha256": "8ff4c215ea48f0bdfea334bfa0af03edabbbb556c47447a10b348ee7c14c3224",
+      "texts": [
+        "012c"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x012D",
+      "source_sha256": "1815b59beaec07937d14af3d2180e07a84621459d4937c21209eea95fd3764e4",
+      "texts": [
+        "012d"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x012E",
+      "source_sha256": "a53146112c25aea5504a89cf16fcbbe9832b4f31f62c739e77e86c1b44d40b34",
+      "texts": [
+        "012e"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x012F",
+      "source_sha256": "671a477962f089ac305c072ff73e71bc93c2ce06ce6cd667a82179aaa643ee2c",
+      "texts": [
+        "مواظب باش، ",
+        "!",
+        "برق داره از توی",
+        "این ",
+        "چیز لزج سبز",
+        " می‌گذره!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x0130",
+      "source_sha256": "73b9507170042b6067a45f2f8262897136f7df66661d58365ad1da42282ca9e3",
+      "texts": [
+        "0130"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x0131",
+      "source_sha256": "9abf4d7cd899b6b0a0ceffac75e2a4decfcfe1c5af7862eba53d41a61e578121",
+      "texts": [
+        "مواظب باش، ",
+        "!",
+        "برق داره از توی",
+        "این ",
+        "چیز لزج قرمز",
+        " می‌گذره!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x0132",
+      "source_sha256": "8414719c9668e1b07986c1711e4f5a94c1f4c6dd35cac609f07f761655f2998d",
+      "texts": [
+        "مواظب باش، ",
+        "!",
+        "برق داره از توی",
+        "این ",
+        "چیز لزج آبی",
+        " می‌گذره!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x0133",
+      "source_sha256": "175110405f971b23885ececa080351ce3b046b1dc4401f4cd1a61b79f9afc420",
+      "texts": [
+        "این ",
+        "کلید",
+        "...",
+        "انگار وزن خودت به‌تنهایی",
+        "برای فشردنش کافی نیست، ",
+        "..."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x0134",
+      "source_sha256": "bf1e05a5fd92fd8c8f55f9af04b20f020c01abe782c21deca9c5a430eae9b946",
+      "texts": [
+        "0134"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x0135",
+      "source_sha256": "ecc22520e49f62ed6da14954375ddc58b54aafa277f2d1b02310717dd12e80b8",
+      "texts": [
+        "0135"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x0136",
+      "source_sha256": "f5f815e940d1ce7bdd1989c8132ac4fc17a33cb3bf68c30f18935e4d6909e062",
+      "texts": [
+        "0136"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x0137",
+      "source_sha256": "ee00662716696f261d94efd97273bf11aeca37f693675ea2512a74a186598d13",
+      "texts": [
+        "اون ",
+        "چیز لزج قرمز ",
+        "ناپدید شد!",
+        "حتماً چون ",
+        "دم قرمز",
+        " رو بریدی! برای بقیه هم",
+        "همین کار جواب می‌ده؟"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x0138",
+      "source_sha256": "b7b775c27cc1f72faa7ef20dbf431a1d94a98f311778f5ed2d7aaefb657786b9",
+      "texts": [
+        "0138"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x0139",
+      "source_sha256": "42e8424f404b436f81a60c002c6ef52cdbb4162a3866ba836e03c81dce4204ee",
+      "texts": [
+        "اون‌طرف این دیوار",
+        "یه کلید هست!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x013A",
+      "source_sha256": "444b96022ed2fbf1ed3b43c3f0bfee33ee6d9efadb1590bb6e3f2312fa010d4c",
+      "texts": [
+        "انگار اون بالا، روی سکو،",
+        "چیزی هست!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x013B",
+      "source_sha256": "a9e9c0494f24ebb6f1d4debcfdfd8283612502a18ca3fdbb3e4eddfc84cf9699",
+      "texts": [
+        "013b"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x013C",
+      "source_sha256": "4d64ae7191950d1a1432969557c8de177646a8c6939d731d1c7b92a97f35b3d7",
+      "texts": [
+        "013c"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x013D",
+      "source_sha256": "1bab5300266c81edfe182e368b8e1cfbb3b451cc0ba88f2ae6cbcc696cce56b1",
+      "texts": [
+        "چییی؟!",
+        "اون همه ",
+        "پرچم",
+        " رو ببین!",
+        "می‌تونی بفهمی کدوم‌هاشون",
+        "واقعی‌ان؟"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x013E",
+      "source_sha256": "b2477e583627e1a80ee318924b337776942dff476599f2e906b76eb991478c4b",
+      "texts": [
+        "013e"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x013F",
+      "source_sha256": "e494e7bd30daa172cd545d8fd28f153b3aa1471d0178c44a0830991c0fafda05",
+      "texts": [
+        "013f"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x0140",
+      "source_sha256": "23cc863228ce3d4012d935ad5e0ed0805c0ff2c341308698005e95d523f0ec1e",
+      "texts": [
+        "",
+        "درخت کهن دکو",
+        " ",
+        "تو رو",
+        "خواسته!",
+        "لطفاً با من بیا!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x0141",
+      "source_sha256": "a5d46ab57f659db03250e5dda533ac4e58485bd9d70e5413ff5f45bcb883c604",
+      "texts": [
+        "یالا! شجاع باش!",
+        "بیا بریم توی",
+        "درخت کهن دکو!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x0142",
+      "source_sha256": "6d6f68a7d284c22586fe330c567f3f21cb02b5281bc46ec6f43c5d238bec1ea6",
+      "texts": [
+        "درخت کهن دکو ازمون خواست",
+        "بریم دیدن شاهدخت در",
+        "کاخ هایرول",
+        "... بهتر نیست",
+        "راه بیفتیم؟"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x0143",
+      "source_sha256": "93d55973af5bc4e2d7007f048669f05bd5ed9944ca2ed2b5846d2100648e226f",
+      "texts": [
+        "اون دخترِ چراگاه ازمون خواست",
+        "که ",
+        "پدرش",
+        " رو پیدا کنیم... به نظرت",
+        "کجاست؟"
+      ],
+      "status": "draft"
+    }
+  ]
+}
