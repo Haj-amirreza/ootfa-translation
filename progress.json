@@ -2,8 +2,8 @@
  "format": "ootfa-translation-progress-v1",
  "policy": "Haj-amirreza/ootfa-helper@cb61ded3",
  "target_messages": 2114,
- "retranslated": 1117,
- "remaining": 997,
+ "retranslated": 1149,
+ "remaining": 965,
  "batches": {
   "castle-owl-2060-207f.json": 32,
   "curse-gear-0021-002f-0050-0060.json": 32,
@@ -38,6 +38,7 @@
   "session5x-08-0620-063f.json": 32,
   "session5x-09-0640-088d.json": 32,
   "session5x-10-088e-300d.json": 32,
+  "session5x-11-300e-302d.json": 32,
   "time-ocarina-feedback.json": 27,
   "trade-masks-0001-0020.json": 32
  },
@@ -1151,16 +1152,6 @@
   "0x300B",
   "0x300C",
   "0x300D",
-  "0x5063",
-  "0x5064",
-  "0x5065",
-  "0x5067",
-  "0x506B",
-  "0x5077",
-  "0x5078",
-  "0x71B1"
- ],
- "remaining_message_ids": [
   "0x300E",
   "0x300F",
   "0x3010",
@@ -1193,6 +1184,16 @@
   "0x302B",
   "0x302C",
   "0x302D",
+  "0x5063",
+  "0x5064",
+  "0x5065",
+  "0x5067",
+  "0x506B",
+  "0x5077",
+  "0x5078",
+  "0x71B1"
+ ],
+ "remaining_message_ids": [
   "0x302E",
   "0x302F",
   "0x3030",

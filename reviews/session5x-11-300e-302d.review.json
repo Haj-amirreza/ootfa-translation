@@ -1,0 +1,311 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/session5x-11-300e-302d.json",
+  "translation_sha256": "4bf3dc5fc6d5c462913ec372cb60dd59ff67ef24737038f1fb26aa4a6945e81d",
+  "scope_fa": "بازبینی و بازنویسی از پیش‌نویس قدیمی با مقابلهٔ تک‌تک پیام‌ها و کنترل‌ها با منبع؛ تعویض اصطلاح به‌تنهایی پذیرش نیست.",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x300E",
+      "profile_id": "goron-villagers",
+      "speaker_status": "goron-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از متن/پیوستگی صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "الگوی عمومی پروندهٔ خوانده‌شده؛ محاورهٔ ملایم متناسب با آموزش، اضطراب، معامله یا غلت‌زدن؛ تصویب مستقل ندارد.",
+      "text_fragment_count": 17,
+      "status": "draft"
+    },
+    {
+      "id": "0x300F",
+      "profile_id": "goron-shopkeeper",
+      "speaker_status": "goron-shopkeeper (inferred)",
+      "speaker_evidence_fa": "استنباط از متن/پیوستگی صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "الگوی عمومی پروندهٔ خوانده‌شده؛ محاورهٔ ملایم متناسب با آموزش، اضطراب، معامله یا غلت‌زدن؛ تصویب مستقل ندارد.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x3010",
+      "profile_id": "goron-shopkeeper",
+      "speaker_status": "goron-shopkeeper (inferred)",
+      "speaker_evidence_fa": "استنباط از متن/پیوستگی صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "الگوی عمومی پروندهٔ خوانده‌شده؛ محاورهٔ ملایم متناسب با آموزش، اضطراب، معامله یا غلت‌زدن؛ تصویب مستقل ندارد.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x3011",
+      "profile_id": "hot-rodder-goron",
+      "speaker_status": "hot-rodder-goron (inferred)",
+      "speaker_evidence_fa": "استنباط از متن/پیوستگی صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "الگوی عمومی پروندهٔ خوانده‌شده؛ محاورهٔ ملایم متناسب با آموزش، اضطراب، معامله یا غلت‌زدن؛ تصویب مستقل ندارد.",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x3012",
+      "profile_id": "hot-rodder-goron",
+      "speaker_status": "hot-rodder-goron (inferred)",
+      "speaker_evidence_fa": "استنباط از متن/پیوستگی صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "الگوی عمومی پروندهٔ خوانده‌شده؛ محاورهٔ ملایم متناسب با آموزش، اضطراب، معامله یا غلت‌زدن؛ تصویب مستقل ندارد.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x3013",
+      "profile_id": "hot-rodder-goron",
+      "speaker_status": "hot-rodder-goron (inferred)",
+      "speaker_evidence_fa": "استنباط از متن/پیوستگی صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "الگوی عمومی پروندهٔ خوانده‌شده؛ محاورهٔ ملایم متناسب با آموزش، اضطراب، معامله یا غلت‌زدن؛ تصویب مستقل ندارد.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x3014",
+      "profile_id": "goron-villagers",
+      "speaker_status": "goron-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از متن/پیوستگی صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "الگوی عمومی پروندهٔ خوانده‌شده؛ محاورهٔ ملایم متناسب با آموزش، اضطراب، معامله یا غلت‌زدن؛ تصویب مستقل ندارد.",
+      "text_fragment_count": 18,
+      "status": "draft"
+    },
+    {
+      "id": "0x3015",
+      "profile_id": "goron-villagers",
+      "speaker_status": "goron-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از متن/پیوستگی صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "الگوی عمومی پروندهٔ خوانده‌شده؛ محاورهٔ ملایم متناسب با آموزش، اضطراب، معامله یا غلت‌زدن؛ تصویب مستقل ندارد.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x3016",
+      "profile_id": "goron-villagers",
+      "speaker_status": "goron-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از متن/پیوستگی صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "الگوی عمومی پروندهٔ خوانده‌شده؛ محاورهٔ ملایم متناسب با آموزش، اضطراب، معامله یا غلت‌زدن؛ تصویب مستقل ندارد.",
+      "text_fragment_count": 22,
+      "status": "draft"
+    },
+    {
+      "id": "0x3017",
+      "profile_id": "goron-villagers",
+      "speaker_status": "goron-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از متن/پیوستگی صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "الگوی عمومی پروندهٔ خوانده‌شده؛ محاورهٔ ملایم متناسب با آموزش، اضطراب، معامله یا غلت‌زدن؛ تصویب مستقل ندارد.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x3018",
+      "profile_id": "goron-villagers",
+      "speaker_status": "goron-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از متن/پیوستگی صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "الگوی عمومی پروندهٔ خوانده‌شده؛ محاورهٔ ملایم متناسب با آموزش، اضطراب، معامله یا غلت‌زدن؛ تصویب مستقل ندارد.",
+      "text_fragment_count": 11,
+      "status": "draft"
+    },
+    {
+      "id": "0x3019",
+      "profile_id": "goron-villagers",
+      "speaker_status": "goron-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از متن/پیوستگی صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "الگوی عمومی پروندهٔ خوانده‌شده؛ محاورهٔ ملایم متناسب با آموزش، اضطراب، معامله یا غلت‌زدن؛ تصویب مستقل ندارد.",
+      "text_fragment_count": 8,
+      "status": "draft"
+    },
+    {
+      "id": "0x301A",
+      "profile_id": "darunia",
+      "speaker_status": "darunia (inferred)",
+      "speaker_evidence_fa": "استنباط از متن/پیوستگی صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "دارونیا D مصوب؛ تند و آمرانه در دیدار اول، شاد پس از نوا و گرم پس از نجات.",
+      "text_fragment_count": 24,
+      "status": "draft"
+    },
+    {
+      "id": "0x301B",
+      "profile_id": "darunia",
+      "speaker_status": "darunia (inferred)",
+      "speaker_evidence_fa": "استنباط از متن/پیوستگی صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "دارونیا D مصوب؛ تند و آمرانه در دیدار اول، شاد پس از نوا و گرم پس از نجات.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x301C",
+      "profile_id": "darunia",
+      "speaker_status": "darunia (inferred)",
+      "speaker_evidence_fa": "استنباط از متن/پیوستگی صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "دارونیا D مصوب؛ تند و آمرانه در دیدار اول، شاد پس از نوا و گرم پس از نجات.",
+      "text_fragment_count": 39,
+      "status": "draft"
+    },
+    {
+      "id": "0x301D",
+      "profile_id": "darunia",
+      "speaker_status": "darunia (inferred)",
+      "speaker_evidence_fa": "استنباط از متن/پیوستگی صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "دارونیا D مصوب؛ تند و آمرانه در دیدار اول، شاد پس از نوا و گرم پس از نجات.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x301E",
+      "profile_id": "darunia",
+      "speaker_status": "darunia (inferred)",
+      "speaker_evidence_fa": "استنباط از متن/پیوستگی صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "دارونیا D مصوب؛ تند و آمرانه در دیدار اول، شاد پس از نوا و گرم پس از نجات.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x301F",
+      "profile_id": "darunia",
+      "speaker_status": "darunia (inferred)",
+      "speaker_evidence_fa": "استنباط از متن/پیوستگی صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "دارونیا D مصوب؛ تند و آمرانه در دیدار اول، شاد پس از نوا و گرم پس از نجات.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x3020",
+      "profile_id": "darunia",
+      "speaker_status": "darunia (inferred)",
+      "speaker_evidence_fa": "استنباط از متن/پیوستگی صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "دارونیا D مصوب؛ تند و آمرانه در دیدار اول، شاد پس از نوا و گرم پس از نجات.",
+      "text_fragment_count": 8,
+      "status": "draft"
+    },
+    {
+      "id": "0x3021",
+      "profile_id": "goron-villagers",
+      "speaker_status": "goron-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از متن/پیوستگی صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "الگوی عمومی پروندهٔ خوانده‌شده؛ محاورهٔ ملایم متناسب با آموزش، اضطراب، معامله یا غلت‌زدن؛ تصویب مستقل ندارد.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x3022",
+      "profile_id": "goron-villagers",
+      "speaker_status": "goron-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از متن/پیوستگی صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "الگوی عمومی پروندهٔ خوانده‌شده؛ محاورهٔ ملایم متناسب با آموزش، اضطراب، معامله یا غلت‌زدن؛ تصویب مستقل ندارد.",
+      "text_fragment_count": 8,
+      "status": "draft"
+    },
+    {
+      "id": "0x3023",
+      "profile_id": "darunia",
+      "speaker_status": "darunia (inferred)",
+      "speaker_evidence_fa": "استنباط از متن/پیوستگی صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "دارونیا D مصوب؛ تند و آمرانه در دیدار اول، شاد پس از نوا و گرم پس از نجات.",
+      "text_fragment_count": 8,
+      "status": "draft"
+    },
+    {
+      "id": "0x3024",
+      "profile_id": "goron-villagers",
+      "speaker_status": "goron-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از متن/پیوستگی صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "الگوی عمومی پروندهٔ خوانده‌شده؛ محاورهٔ ملایم متناسب با آموزش، اضطراب، معامله یا غلت‌زدن؛ تصویب مستقل ندارد.",
+      "text_fragment_count": 16,
+      "status": "draft"
+    },
+    {
+      "id": "0x3025",
+      "profile_id": "goron-villagers",
+      "speaker_status": "goron-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از متن/پیوستگی صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "الگوی عمومی پروندهٔ خوانده‌شده؛ محاورهٔ ملایم متناسب با آموزش، اضطراب، معامله یا غلت‌زدن؛ تصویب مستقل ندارد.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x3026",
+      "profile_id": "goron-villagers",
+      "speaker_status": "goron-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از متن/پیوستگی صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "الگوی عمومی پروندهٔ خوانده‌شده؛ محاورهٔ ملایم متناسب با آموزش، اضطراب، معامله یا غلت‌زدن؛ تصویب مستقل ندارد.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x3027",
+      "profile_id": "goron-villagers",
+      "speaker_status": "goron-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از متن/پیوستگی صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "الگوی عمومی پروندهٔ خوانده‌شده؛ محاورهٔ ملایم متناسب با آموزش، اضطراب، معامله یا غلت‌زدن؛ تصویب مستقل ندارد.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x3028",
+      "profile_id": "goron-shopkeeper",
+      "speaker_status": "goron-shopkeeper (inferred)",
+      "speaker_evidence_fa": "استنباط از متن/پیوستگی صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "الگوی عمومی پروندهٔ خوانده‌شده؛ محاورهٔ ملایم متناسب با آموزش، اضطراب، معامله یا غلت‌زدن؛ تصویب مستقل ندارد.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x3029",
+      "profile_id": "darunia",
+      "speaker_status": "darunia (inferred)",
+      "speaker_evidence_fa": "استنباط از متن/پیوستگی صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "دارونیا D مصوب؛ تند و آمرانه در دیدار اول، شاد پس از نوا و گرم پس از نجات.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x302A",
+      "profile_id": "goron-villagers",
+      "speaker_status": "goron-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از متن/پیوستگی صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "الگوی عمومی پروندهٔ خوانده‌شده؛ محاورهٔ ملایم متناسب با آموزش، اضطراب، معامله یا غلت‌زدن؛ تصویب مستقل ندارد.",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x302B",
+      "profile_id": "goron-villagers",
+      "speaker_status": "goron-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از متن/پیوستگی صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "الگوی عمومی پروندهٔ خوانده‌شده؛ محاورهٔ ملایم متناسب با آموزش، اضطراب، معامله یا غلت‌زدن؛ تصویب مستقل ندارد.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x302C",
+      "profile_id": "goron-villagers",
+      "speaker_status": "goron-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از متن/پیوستگی صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "الگوی عمومی پروندهٔ خوانده‌شده؛ محاورهٔ ملایم متناسب با آموزش، اضطراب، معامله یا غلت‌زدن؛ تصویب مستقل ندارد.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x302D",
+      "profile_id": "goron-shopkeeper",
+      "speaker_status": "goron-shopkeeper (inferred)",
+      "speaker_evidence_fa": "استنباط از متن/پیوستگی صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "الگوی عمومی پروندهٔ خوانده‌شده؛ محاورهٔ ملایم متناسب با آموزش، اضطراب، معامله یا غلت‌زدن؛ تصویب مستقل ندارد.",
+      "text_fragment_count": 12,
+      "status": "draft"
+    }
+  ],
+  "final_assistant_checks": {
+    "agent_review_sha256": "5dc89c25c197c3467c28d314fc657f8eb7e0343271cfaac3b0709b0481f4ef00",
+    "source_structure": "passed",
+    "fixed_digit_sequence": "passed",
+    "word_lint": "passed",
+    "inline_word_boundaries": "passed",
+    "nonprose_ids": [],
+    "human_approved": false,
+    "font_fit": "not-run; no private/font.json",
+    "in_game": "not-run"
+  },
+  "notes_fa": []
+}
