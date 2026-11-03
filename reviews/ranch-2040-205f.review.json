@@ -1,0 +1,299 @@
+{
+ "format": "ootfa-retranslation-review-v1",
+ "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+ "translation_file": "translations/ranch-2040-205f.json",
+ "translation_sha256": "7261adbc16322c35c17b7f37d83861f1a76ca04b49ea9f9a8a3609413d0ab956",
+ "scope_fa": "",
+ "terms_applied_fa": [],
+ "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+ "entries": [
+  {
+   "id": "0x2040",
+   "profile_id": "talon",
+   "speaker_status": "Talon",
+   "speaker_evidence_fa": "خواب‌آلود",
+   "applied_tone_fa": "خسته و تنبل",
+   "text_fragment_count": 2,
+   "status": "draft"
+  },
+  {
+   "id": "0x2041",
+   "profile_id": "malon",
+   "speaker_status": "Malon (child)",
+   "speaker_evidence_fa": "دیدار اول در پایتخت",
+   "applied_tone_fa": "کنجکاو و شاد",
+   "text_fragment_count": 11,
+   "status": "draft"
+  },
+  {
+   "id": "0x2042",
+   "profile_id": "malon",
+   "speaker_status": "Malon (child)",
+   "speaker_evidence_fa": "پایتخت",
+   "applied_tone_fa": "نگران",
+   "text_fragment_count": 3,
+   "status": "draft"
+  },
+  {
+   "id": "0x2043",
+   "profile_id": "malon",
+   "speaker_status": "Malon (child)",
+   "speaker_evidence_fa": "دادن تخم",
+   "applied_tone_fa": "شوخ و صمیمی",
+   "text_fragment_count": 14,
+   "status": "draft"
+  },
+  {
+   "id": "0x2044",
+   "profile_id": "malon",
+   "speaker_status": "Malon (child)",
+   "speaker_evidence_fa": "تخم",
+   "applied_tone_fa": "شوخ",
+   "text_fragment_count": 6,
+   "status": "draft"
+  },
+  {
+   "id": "0x2045",
+   "profile_id": "ingo",
+   "speaker_status": "Ingo (child era)",
+   "speaker_evidence_fa": "چراگاه",
+   "applied_tone_fa": "غرغرو و متکبر",
+   "text_fragment_count": 7,
+   "status": "draft"
+  },
+  {
+   "id": "0x2046",
+   "profile_id": "ingo",
+   "speaker_status": "Ingo (child era)",
+   "speaker_evidence_fa": "چراگاه",
+   "applied_tone_fa": "غرغرو",
+   "text_fragment_count": 5,
+   "status": "draft"
+  },
+  {
+   "id": "0x2047",
+   "profile_id": "malon",
+   "speaker_status": "Malon (child)",
+   "speaker_evidence_fa": "چراگاه لون‌لون",
+   "applied_tone_fa": "شاد و صمیمی",
+   "text_fragment_count": 11,
+   "status": "draft"
+  },
+  {
+   "id": "0x2048",
+   "profile_id": "malon",
+   "speaker_status": "Malon (child)",
+   "speaker_evidence_fa": "اپونا",
+   "applied_tone_fa": "مهربان",
+   "text_fragment_count": 2,
+   "status": "draft"
+  },
+  {
+   "id": "0x2049",
+   "profile_id": "malon",
+   "speaker_status": "Malon (child)",
+   "speaker_evidence_fa": "نوای اپونا",
+   "applied_tone_fa": "گرم",
+   "text_fragment_count": 2,
+   "status": "draft"
+  },
+  {
+   "id": "0x204A",
+   "profile_id": "malon",
+   "speaker_status": "Malon (child)",
+   "speaker_evidence_fa": "اپونا",
+   "applied_tone_fa": "شاد",
+   "text_fragment_count": 2,
+   "status": "draft"
+  },
+  {
+   "id": "0x204B",
+   "profile_id": "talon",
+   "speaker_status": "Talon",
+   "speaker_evidence_fa": "خواب",
+   "applied_tone_fa": "خواب‌آلود",
+   "text_fragment_count": 2,
+   "status": "draft"
+  },
+  {
+   "id": "0x204C",
+   "profile_id": "malon",
+   "speaker_status": "Malon (adult)",
+   "speaker_evidence_fa": "چراگاه تحت کنترل اینگو",
+   "applied_tone_fa": "اندوهگین و درمانده",
+   "text_fragment_count": 18,
+   "status": "draft"
+  },
+  {
+   "id": "0x204D",
+   "profile_id": "ambiguous",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "نامشخص",
+   "applied_tone_fa": "دوگانه",
+   "text_fragment_count": 3,
+   "status": "draft"
+  },
+  {
+   "id": "0x204E",
+   "profile_id": "talon",
+   "speaker_status": "Talon",
+   "speaker_evidence_fa": "خواب؛ نواختن آهنگ",
+   "applied_tone_fa": "خواب‌آلود",
+   "text_fragment_count": 4,
+   "status": "draft"
+  },
+  {
+   "id": "0x204F",
+   "profile_id": "impa",
+   "speaker_status": "ambiguous (Impa?)",
+   "speaker_evidence_fa": "پس از دیدار زلدا",
+   "applied_tone_fa": "جدی و روشن",
+   "text_fragment_count": 6,
+   "status": "draft"
+  },
+  {
+   "id": "0x2050",
+   "profile_id": "malon",
+   "speaker_status": "Malon (adult)",
+   "speaker_evidence_fa": "چراگاه",
+   "applied_tone_fa": "نگران",
+   "text_fragment_count": 2,
+   "status": "draft"
+  },
+  {
+   "id": "0x2051",
+   "profile_id": "malon",
+   "speaker_status": "Malon (adult)",
+   "speaker_evidence_fa": "نوای اپونا",
+   "applied_tone_fa": "دلتنگ",
+   "text_fragment_count": 10,
+   "status": "draft"
+  },
+  {
+   "id": "0x2052",
+   "profile_id": "malon",
+   "speaker_status": "Malon (adult)",
+   "speaker_evidence_fa": "ادامهٔ 0x2051",
+   "applied_tone_fa": "گرم و شوخ",
+   "text_fragment_count": 5,
+   "status": "draft"
+  },
+  {
+   "id": "0x2053",
+   "profile_id": "narration",
+   "speaker_status": "narration (Gossip Stone)",
+   "speaker_evidence_fa": "سنگ نجواگر",
+   "applied_tone_fa": "مرموز",
+   "text_fragment_count": 2,
+   "status": "draft"
+  },
+  {
+   "id": "0x2054",
+   "profile_id": "narration",
+   "speaker_status": "narration (Gossip Stone)",
+   "speaker_evidence_fa": "نقاب حقیقت",
+   "applied_tone_fa": "مرموز",
+   "text_fragment_count": 4,
+   "status": "draft"
+  },
+  {
+   "id": "0x2055",
+   "profile_id": "ingo",
+   "speaker_status": "Ingo (reformed)",
+   "speaker_evidence_fa": "پس از آزادی چراگاه",
+   "applied_tone_fa": "پشیمان",
+   "text_fragment_count": 2,
+   "status": "draft"
+  },
+  {
+   "id": "0x2056",
+   "profile_id": "malon",
+   "speaker_status": "Malon (adult)",
+   "speaker_evidence_fa": "پس از آزادی چراگاه",
+   "applied_tone_fa": "مهربان",
+   "text_fragment_count": 4,
+   "status": "draft"
+  },
+  {
+   "id": "0x2057",
+   "profile_id": "talon",
+   "speaker_status": "Talon",
+   "speaker_evidence_fa": "خواب",
+   "applied_tone_fa": "خواب‌آلود",
+   "text_fragment_count": 3,
+   "status": "draft"
+  },
+  {
+   "id": "0x2058",
+   "profile_id": "ingo",
+   "speaker_status": "Ingo (adult)",
+   "speaker_evidence_fa": "مسابقهٔ اسب",
+   "applied_tone_fa": "طعنه‌آمیز",
+   "text_fragment_count": 4,
+   "status": "draft"
+  },
+  {
+   "id": "0x2059",
+   "profile_id": "ingo",
+   "speaker_status": "Ingo (adult)",
+   "speaker_evidence_fa": "رد مسابقه",
+   "applied_tone_fa": "طعنه‌آمیز",
+   "text_fragment_count": 2,
+   "status": "draft"
+  },
+  {
+   "id": "0x205A",
+   "profile_id": "ingo",
+   "speaker_status": "Ingo (adult)",
+   "speaker_evidence_fa": "رد مسابقه",
+   "applied_tone_fa": "بداخلاق",
+   "text_fragment_count": 2,
+   "status": "draft"
+  },
+  {
+   "id": "0x205B",
+   "profile_id": "ingo",
+   "speaker_status": "Ingo (adult)",
+   "speaker_evidence_fa": "مسابقهٔ دوباره",
+   "applied_tone_fa": "طعنه‌آمیز",
+   "text_fragment_count": 8,
+   "status": "draft"
+  },
+  {
+   "id": "0x205C",
+   "profile_id": "ingo",
+   "speaker_status": "Ingo (adult)",
+   "speaker_evidence_fa": "گرفتن شرط",
+   "applied_tone_fa": "طعنه‌آمیز",
+   "text_fragment_count": 1,
+   "status": "draft"
+  },
+  {
+   "id": "0x205D",
+   "profile_id": "talon",
+   "speaker_status": "Talon",
+   "speaker_evidence_fa": "فروش شیر",
+   "applied_tone_fa": "خوش‌قلب و محتاط",
+   "text_fragment_count": 4,
+   "status": "draft"
+  },
+  {
+   "id": "0x205E",
+   "profile_id": "talon",
+   "speaker_status": "Talon",
+   "speaker_evidence_fa": "فروش شیر",
+   "applied_tone_fa": "فروشنده",
+   "text_fragment_count": 5,
+   "status": "draft"
+  },
+  {
+   "id": "0x205F",
+   "profile_id": "ingo",
+   "speaker_status": "Ingo (reformed)",
+   "speaker_evidence_fa": "پس از آزادی چراگاه",
+   "applied_tone_fa": "مودب و پشیمان",
+   "text_fragment_count": 3,
+   "status": "draft"
+  }
+ ]
+}
