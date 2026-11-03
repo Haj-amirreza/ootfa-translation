@@ -1,0 +1,317 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/session5x-04-0308-0327.json",
+  "translation_sha256": "05e806f0a31f57ed46c15892403aa7d804cc52561e9ecb2336c0c2993678763e",
+  "scope_fa": "بازبینی و بازنویسی از پیش‌نویس قدیمی با مقابلهٔ تک‌تک پیام‌ها و کنترل‌ها با منبع؛ تعویض اصطلاح به‌تنهایی پذیرش نیست.",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x0308",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو یا کتیبهٔ محیط؛ نوشتهٔ منبع و نه گفت‌وگوی زندهٔ شخصیت.",
+      "applied_tone_fa": "تابلوی روشن و موجز؛ هشدار مستقیم و کتیبه رسمی.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0309",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو یا کتیبهٔ محیط؛ نوشتهٔ منبع و نه گفت‌وگوی زندهٔ شخصیت.",
+      "applied_tone_fa": "تابلوی روشن و موجز؛ هشدار مستقیم و کتیبه رسمی.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x030A",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو یا کتیبهٔ محیط؛ نوشتهٔ منبع و نه گفت‌وگوی زندهٔ شخصیت.",
+      "applied_tone_fa": "تابلوی روشن و موجز؛ هشدار مستقیم و کتیبه رسمی.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x030B",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو یا کتیبهٔ محیط؛ نوشتهٔ منبع و نه گفت‌وگوی زندهٔ شخصیت.",
+      "applied_tone_fa": "تابلوی روشن و موجز؛ هشدار مستقیم و کتیبه رسمی.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x030C",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو یا کتیبهٔ محیط؛ نوشتهٔ منبع و نه گفت‌وگوی زندهٔ شخصیت.",
+      "applied_tone_fa": "تابلوی روشن و موجز؛ هشدار مستقیم و کتیبه رسمی.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x030D",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو یا کتیبهٔ محیط؛ نوشتهٔ منبع و نه گفت‌وگوی زندهٔ شخصیت.",
+      "applied_tone_fa": "تابلوی روشن و موجز؛ هشدار مستقیم و کتیبه رسمی.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x030E",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو یا کتیبهٔ محیط؛ نوشتهٔ منبع و نه گفت‌وگوی زندهٔ شخصیت.",
+      "applied_tone_fa": "تابلوی روشن و موجز؛ هشدار مستقیم و کتیبه رسمی.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x030F",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو یا کتیبهٔ محیط؛ نوشتهٔ منبع و نه گفت‌وگوی زندهٔ شخصیت.",
+      "applied_tone_fa": "تابلوی روشن و موجز؛ هشدار مستقیم و کتیبه رسمی.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0310",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو یا کتیبهٔ محیط؛ نوشتهٔ منبع و نه گفت‌وگوی زندهٔ شخصیت.",
+      "applied_tone_fa": "تابلوی روشن و موجز؛ هشدار مستقیم و کتیبه رسمی.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0311",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو یا کتیبهٔ محیط؛ نوشتهٔ منبع و نه گفت‌وگوی زندهٔ شخصیت.",
+      "applied_tone_fa": "تابلوی روشن و موجز؛ هشدار مستقیم و کتیبه رسمی.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x0312",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو یا کتیبهٔ محیط؛ نوشتهٔ منبع و نه گفت‌وگوی زندهٔ شخصیت.",
+      "applied_tone_fa": "تابلوی روشن و موجز؛ هشدار مستقیم و کتیبه رسمی.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x0313",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو یا کتیبهٔ محیط؛ نوشتهٔ منبع و نه گفت‌وگوی زندهٔ شخصیت.",
+      "applied_tone_fa": "تابلوی روشن و موجز؛ هشدار مستقیم و کتیبه رسمی.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x0314",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو یا کتیبهٔ محیط؛ نوشتهٔ منبع و نه گفت‌وگوی زندهٔ شخصیت.",
+      "applied_tone_fa": "تابلوی روشن و موجز؛ هشدار مستقیم و کتیبه رسمی.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x0315",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو یا کتیبهٔ محیط؛ نوشتهٔ منبع و نه گفت‌وگوی زندهٔ شخصیت.",
+      "applied_tone_fa": "تابلوی روشن و موجز؛ هشدار مستقیم و کتیبه رسمی.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x0316",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو یا کتیبهٔ محیط؛ نوشتهٔ منبع و نه گفت‌وگوی زندهٔ شخصیت.",
+      "applied_tone_fa": "تابلوی روشن و موجز؛ هشدار مستقیم و کتیبه رسمی.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x0317",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو یا کتیبهٔ محیط؛ نوشتهٔ منبع و نه گفت‌وگوی زندهٔ شخصیت.",
+      "applied_tone_fa": "تابلوی روشن و موجز؛ هشدار مستقیم و کتیبه رسمی.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x0318",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو یا کتیبهٔ محیط؛ نوشتهٔ منبع و نه گفت‌وگوی زندهٔ شخصیت.",
+      "applied_tone_fa": "تابلوی روشن و موجز؛ هشدار مستقیم و کتیبه رسمی.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x0319",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو یا کتیبهٔ محیط؛ نوشتهٔ منبع و نه گفت‌وگوی زندهٔ شخصیت.",
+      "applied_tone_fa": "تابلوی روشن و موجز؛ هشدار مستقیم و کتیبه رسمی.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x031A",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو یا کتیبهٔ محیط؛ نوشتهٔ منبع و نه گفت‌وگوی زندهٔ شخصیت.",
+      "applied_tone_fa": "تابلوی روشن و موجز؛ هشدار مستقیم و کتیبه رسمی.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x031B",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو یا کتیبهٔ محیط؛ نوشتهٔ منبع و نه گفت‌وگوی زندهٔ شخصیت.",
+      "applied_tone_fa": "تابلوی روشن و موجز؛ هشدار مستقیم و کتیبه رسمی.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x031C",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو یا کتیبهٔ محیط؛ نوشتهٔ منبع و نه گفت‌وگوی زندهٔ شخصیت.",
+      "applied_tone_fa": "تابلوی روشن و موجز؛ هشدار مستقیم و کتیبه رسمی.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x031D",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو یا کتیبهٔ محیط؛ نوشتهٔ منبع و نه گفت‌وگوی زندهٔ شخصیت.",
+      "applied_tone_fa": "تابلوی روشن و موجز؛ هشدار مستقیم و کتیبه رسمی.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x031E",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو یا کتیبهٔ محیط؛ نوشتهٔ منبع و نه گفت‌وگوی زندهٔ شخصیت.",
+      "applied_tone_fa": "تابلوی روشن و موجز؛ هشدار مستقیم و کتیبه رسمی.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x031F",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو یا کتیبهٔ محیط؛ نوشتهٔ منبع و نه گفت‌وگوی زندهٔ شخصیت.",
+      "applied_tone_fa": "تابلوی روشن و موجز؛ هشدار مستقیم و کتیبه رسمی.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x0320",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو یا کتیبهٔ محیط؛ نوشتهٔ منبع و نه گفت‌وگوی زندهٔ شخصیت.",
+      "applied_tone_fa": "تابلوی روشن و موجز؛ هشدار مستقیم و کتیبه رسمی.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x0321",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو یا کتیبهٔ محیط؛ نوشتهٔ منبع و نه گفت‌وگوی زندهٔ شخصیت.",
+      "applied_tone_fa": "تابلوی روشن و موجز؛ هشدار مستقیم و کتیبه رسمی.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x0322",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو یا کتیبهٔ محیط؛ نوشتهٔ منبع و نه گفت‌وگوی زندهٔ شخصیت.",
+      "applied_tone_fa": "تابلوی روشن و موجز؛ هشدار مستقیم و کتیبه رسمی.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0323",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو یا کتیبهٔ محیط؛ نوشتهٔ منبع و نه گفت‌وگوی زندهٔ شخصیت.",
+      "applied_tone_fa": "تابلوی روشن و موجز؛ هشدار مستقیم و کتیبه رسمی.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0324",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو یا کتیبهٔ محیط؛ نوشتهٔ منبع و نه گفت‌وگوی زندهٔ شخصیت.",
+      "applied_tone_fa": "تابلوی روشن و موجز؛ هشدار مستقیم و کتیبه رسمی.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x0325",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو یا کتیبهٔ محیط؛ نوشتهٔ منبع و نه گفت‌وگوی زندهٔ شخصیت.",
+      "applied_tone_fa": "تابلوی روشن و موجز؛ هشدار مستقیم و کتیبه رسمی.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x0326",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو یا کتیبهٔ محیط؛ نوشتهٔ منبع و نه گفت‌وگوی زندهٔ شخصیت.",
+      "applied_tone_fa": "تابلوی روشن و موجز؛ هشدار مستقیم و کتیبه رسمی.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x0327",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو یا کتیبهٔ محیط؛ نوشتهٔ منبع و نه گفت‌وگوی زندهٔ شخصیت.",
+      "applied_tone_fa": "تابلوی روشن و موجز؛ هشدار مستقیم و کتیبه رسمی.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    }
+  ],
+  "validation": {
+    "catalog_and_independent_validator": "passed",
+    "fixed_digit_sequences_preserved": true,
+    "nonprose_ids_unchanged": [],
+    "assistant_source_review": true,
+    "human_approved": false,
+    "font_fit": "not-run; private/font.json absent",
+    "in_game": "not-run",
+    "reused_old_draft_as_review_input": true,
+    "review_notes_fa": [
+      "همهٔ ۳۲ تابلو و کتیبه با متن و کنترل‌های منبع مقابله شد.",
+      "0315 و0316 جابه‌جایی قدیمی متن نام مکان و مالک اصلاح شد تا نام مکان دقیقاً داخل رنگ اصلی بماند.",
+      "آشیانهٔ دودونگو، گورون‌شهر، چشمهٔ آب‌زادان، رزمگاه گرودو و برهوت نفرین‌شده مطابق مدخل مصوب اصلاح شد.",
+      "نام گل بمبی، گورون تندرو، آموزشگاه جنگل و آزمایشگاه توصیفی‌اند؛ برای آن‌ها تأیید مستقل ادعا نمی‌شود.",
+      "همه نوشتهٔ محیط‌اند؛ رکورد پویا و NAME حفظ شد؛ سنجش فونت/اجرا/تأیید انسانی انجام نشده."
+    ]
+  },
+  "policy_file_hashes": {}
+}
