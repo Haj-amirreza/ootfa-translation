@@ -1,0 +1,299 @@
+{
+ "format": "ootfa-retranslation-review-v1",
+ "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+ "translation_file": "translations/forest-10c0-10df.json",
+ "translation_sha256": "4998b6fec4f6faae1da0a4cff8a40e34e5ae739b7bb47982b42d8bec8fb59c0a",
+ "scope_fa": "",
+ "terms_applied_fa": [],
+ "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+ "entries": [
+  {
+   "id": "0x10C0",
+   "profile_id": "kaepora-gaebora",
+   "speaker_status": "Kaepora Gaebora",
+   "speaker_evidence_fa": "ورودی بیشهٔ سرگردانی",
+   "applied_tone_fa": "صمیمی، کمی شوخ",
+   "text_fragment_count": 5,
+   "status": "draft"
+  },
+  {
+   "id": "0x10C1",
+   "profile_id": "kaepora-gaebora",
+   "speaker_status": "Kaepora Gaebora",
+   "speaker_evidence_fa": "راهنمایی مسیر",
+   "applied_tone_fa": "دانا و توضیح‌دهنده",
+   "text_fragment_count": 11,
+   "status": "draft"
+  },
+  {
+   "id": "0x10C2",
+   "profile_id": "kaepora-gaebora",
+   "speaker_status": "Kaepora Gaebora",
+   "speaker_evidence_fa": "پرسش تکرار",
+   "applied_tone_fa": "مودبانه و واضح",
+   "text_fragment_count": 4,
+   "status": "draft"
+  },
+  {
+   "id": "0x10C3",
+   "profile_id": "kaepora-gaebora",
+   "speaker_status": "Kaepora Gaebora",
+   "speaker_evidence_fa": "راهنمایی مسیر",
+   "applied_tone_fa": "دلگرم‌کننده",
+   "text_fragment_count": 7,
+   "status": "draft"
+  },
+  {
+   "id": "0x10C4",
+   "profile_id": "kaepora-gaebora",
+   "speaker_status": "Kaepora Gaebora",
+   "speaker_evidence_fa": "پس از نوای ساریا",
+   "applied_tone_fa": "دانا و صمیمی",
+   "text_fragment_count": 8,
+   "status": "draft"
+  },
+  {
+   "id": "0x10C5",
+   "profile_id": "kaepora-gaebora",
+   "speaker_status": "Kaepora Gaebora",
+   "speaker_evidence_fa": "آموزش نواختن",
+   "applied_tone_fa": "توضیح‌دهنده و بامزه",
+   "text_fragment_count": 10,
+   "status": "draft"
+  },
+  {
+   "id": "0x10C6",
+   "profile_id": "kaepora-gaebora",
+   "speaker_status": "Kaepora Gaebora",
+   "speaker_evidence_fa": "پرسش تکرار",
+   "applied_tone_fa": "مودبانه و واضح",
+   "text_fragment_count": 4,
+   "status": "draft"
+  },
+  {
+   "id": "0x10C7",
+   "profile_id": "kaepora-gaebora",
+   "speaker_status": "Kaepora Gaebora",
+   "speaker_evidence_fa": "آموزش منو",
+   "applied_tone_fa": "توضیح‌دهنده",
+   "text_fragment_count": 6,
+   "status": "draft"
+  },
+  {
+   "id": "0x10C8",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "پس از برخورد میدو",
+   "applied_tone_fa": "دلخور",
+   "text_fragment_count": 3,
+   "status": "draft"
+  },
+  {
+   "id": "0x10C9",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "آغاز بازی",
+   "applied_tone_fa": "نگران",
+   "text_fragment_count": 4,
+   "status": "draft"
+  },
+  {
+   "id": "0x10CA",
+   "profile_id": "business-scrubs",
+   "speaker_status": "Business Scrub",
+   "speaker_evidence_fa": "فروش پس از شکست",
+   "applied_tone_fa": "ترسیده و چاپلوس",
+   "text_fragment_count": 6,
+   "status": "draft"
+  },
+  {
+   "id": "0x10CB",
+   "profile_id": "business-scrubs",
+   "speaker_status": "Business Scrub",
+   "speaker_evidence_fa": "فروش پس از شکست",
+   "applied_tone_fa": "ترسیده و چاپلوس",
+   "text_fragment_count": 6,
+   "status": "draft"
+  },
+  {
+   "id": "0x10CC",
+   "profile_id": "business-scrubs",
+   "speaker_status": "Business Scrub",
+   "speaker_evidence_fa": "فروش پس از شکست",
+   "applied_tone_fa": "ترسیده و چاپلوس",
+   "text_fragment_count": 6,
+   "status": "draft"
+  },
+  {
+   "id": "0x10CD",
+   "profile_id": "business-scrubs",
+   "speaker_status": "Business Scrub",
+   "speaker_evidence_fa": "فروش پس از شکست",
+   "applied_tone_fa": "ترسیده و چاپلوس",
+   "text_fragment_count": 6,
+   "status": "draft"
+  },
+  {
+   "id": "0x10CE",
+   "profile_id": "business-scrubs",
+   "speaker_status": "Business Scrub",
+   "speaker_evidence_fa": "فروش پس از شکست",
+   "applied_tone_fa": "ترسیده و چاپلوس",
+   "text_fragment_count": 7,
+   "status": "draft"
+  },
+  {
+   "id": "0x10CF",
+   "profile_id": "business-scrubs",
+   "speaker_status": "Business Scrub",
+   "speaker_evidence_fa": "فروش پس از شکست",
+   "applied_tone_fa": "ترسیده و چاپلوس",
+   "text_fragment_count": 6,
+   "status": "draft"
+  },
+  {
+   "id": "0x10D0",
+   "profile_id": "mido",
+   "speaker_status": "Mido",
+   "speaker_evidence_fa": "آغاز بازی؛ بستن راه",
+   "applied_tone_fa": "حسود و ناباور",
+   "text_fragment_count": 3,
+   "status": "draft"
+  },
+  {
+   "id": "0x10D1",
+   "profile_id": "mido",
+   "speaker_status": "Mido",
+   "speaker_evidence_fa": "آغاز بازی؛ حسادت",
+   "applied_tone_fa": "طلبکار و حسود",
+   "text_fragment_count": 20,
+   "status": "draft"
+  },
+  {
+   "id": "0x10D2",
+   "profile_id": "mido",
+   "speaker_status": "Mido",
+   "speaker_evidence_fa": "لینک مجهز شده",
+   "applied_tone_fa": "شگفت‌زده و رنجیده",
+   "text_fragment_count": 9,
+   "status": "draft"
+  },
+  {
+   "id": "0x10D3",
+   "profile_id": "mido",
+   "speaker_status": "Mido",
+   "speaker_evidence_fa": "کنار رفتن از راه",
+   "applied_tone_fa": "طعنه‌آمیز",
+   "text_fragment_count": 2,
+   "status": "draft"
+  },
+  {
+   "id": "0x10D4",
+   "profile_id": "business-scrubs",
+   "speaker_status": "Business Scrub",
+   "speaker_evidence_fa": "فروش پس از شکست",
+   "applied_tone_fa": "ترسیده",
+   "text_fragment_count": 6,
+   "status": "draft"
+  },
+  {
+   "id": "0x10D5",
+   "profile_id": "business-scrubs",
+   "speaker_status": "Business Scrub",
+   "speaker_evidence_fa": "فروش پس از شکست",
+   "applied_tone_fa": "ترسیده",
+   "text_fragment_count": 6,
+   "status": "draft"
+  },
+  {
+   "id": "0x10D6",
+   "profile_id": "mido",
+   "speaker_status": "Mido",
+   "speaker_evidence_fa": "ادامهٔ 0x1070–0x1071",
+   "applied_tone_fa": "کم‌حرف و پشیمان",
+   "text_fragment_count": 3,
+   "status": "draft"
+  },
+  {
+   "id": "0x10D7",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "بیشه‌زاد روی سکو",
+   "applied_tone_fa": "شوخ",
+   "text_fragment_count": 3,
+   "status": "draft"
+  },
+  {
+   "id": "0x10D8",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "آموزش دوربین",
+   "applied_tone_fa": "شاد و راهنما",
+   "text_fragment_count": 6,
+   "status": "draft"
+  },
+  {
+   "id": "0x10D9",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "پس از مرگ درخت کهن دکو",
+   "applied_tone_fa": "سرزنشگر و غمگین",
+   "text_fragment_count": 2,
+   "status": "draft"
+  },
+  {
+   "id": "0x10DA",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "راهنمایی",
+   "applied_tone_fa": "شوخ",
+   "text_fragment_count": 4,
+   "status": "draft"
+  },
+  {
+   "id": "0x10DB",
+   "profile_id": "deku-scrub-brothers",
+   "speaker_status": "Deku Scrub (Forest Stage)",
+   "speaker_evidence_fa": "جایزهٔ نقاب",
+   "applied_tone_fa": "بامزه و نمایشی",
+   "text_fragment_count": 11,
+   "status": "draft"
+  },
+  {
+   "id": "0x10DC",
+   "profile_id": "business-scrubs",
+   "speaker_status": "Business Scrub",
+   "speaker_evidence_fa": "ارتقای ظرفیت",
+   "applied_tone_fa": "زرنگ",
+   "text_fragment_count": 8,
+   "status": "draft"
+  },
+  {
+   "id": "0x10DD",
+   "profile_id": "business-scrubs",
+   "speaker_status": "Business Scrub",
+   "speaker_evidence_fa": "ارتقای ظرفیت",
+   "applied_tone_fa": "زرنگ",
+   "text_fragment_count": 9,
+   "status": "draft"
+  },
+  {
+   "id": "0x10DE",
+   "profile_id": "business-scrubs",
+   "speaker_status": "Business Scrub",
+   "speaker_evidence_fa": "خرید ناممکن",
+   "applied_tone_fa": "مودب",
+   "text_fragment_count": 2,
+   "status": "draft"
+  },
+  {
+   "id": "0x10DF",
+   "profile_id": "fado",
+   "speaker_status": "Fado (adult Lost Woods)",
+   "speaker_evidence_fa": "نسخهٔ دیگر 0x10B7",
+   "applied_tone_fa": "مرموز و ترسناک",
+   "text_fragment_count": 6,
+   "status": "draft"
+  }
+ ]
+}
