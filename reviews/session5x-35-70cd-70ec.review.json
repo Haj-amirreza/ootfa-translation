@@ -1,0 +1,317 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/session5x-35-70cd-70ec.json",
+  "translation_sha256": "10035d51d8d5c0b62571bc209b7139dd79a2127e5d58df303283bbe569983d4c",
+  "scope_fa": "",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x70CD",
+      "profile_id": "navi",
+      "speaker_status": "ناوی",
+      "speaker_evidence_fa": "انتساب از بافت رویارویی نهایی، فرار برج و مضمون پیام استنباط شده؛ actor در بازی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ صمیمی و در خطر کوتاه و قاطع، عذرخواهی صادقانه.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x70CE",
+      "profile_id": "ganondorf",
+      "speaker_status": "گانون‌دورف",
+      "speaker_evidence_fa": "انتساب از بافت رویارویی نهایی، فرار برج و مضمون پیام استنباط شده؛ actor در بازی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "custom_revised مصوب؛ خشم و ناباوری شکست و نفرین سلطه‌جویانه، بدون تصویر افزوده.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x70CF",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدا",
+      "speaker_evidence_fa": "انتساب از بافت رویارویی نهایی، فرار برج و مضمون پیام استنباط شده؛ actor در بازی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ زلدای بزرگسال متین، در خطر کوتاه و روشن.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x70D0",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدا",
+      "speaker_evidence_fa": "انتساب از بافت رویارویی نهایی، فرار برج و مضمون پیام استنباط شده؛ actor در بازی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ زلدای بزرگسال متین، در خطر کوتاه و روشن.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x70D1",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدا",
+      "speaker_evidence_fa": "انتساب از بافت رویارویی نهایی، فرار برج و مضمون پیام استنباط شده؛ actor در بازی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ زلدای بزرگسال متین، در خطر کوتاه و روشن.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x70D2",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدا",
+      "speaker_evidence_fa": "انتساب از بافت رویارویی نهایی، فرار برج و مضمون پیام استنباط شده؛ actor در بازی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ زلدای بزرگسال متین، در خطر کوتاه و روشن.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x70D3",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدا",
+      "speaker_evidence_fa": "انتساب از بافت رویارویی نهایی، فرار برج و مضمون پیام استنباط شده؛ actor در بازی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ زلدای بزرگسال متین، در خطر کوتاه و روشن.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x70D4",
+      "profile_id": "navi",
+      "speaker_status": "ناوی",
+      "speaker_evidence_fa": "انتساب از بافت رویارویی نهایی، فرار برج و مضمون پیام استنباط شده؛ actor در بازی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ صمیمی و در خطر کوتاه و قاطع، عذرخواهی صادقانه.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x70D5",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدا",
+      "speaker_evidence_fa": "انتساب از بافت رویارویی نهایی، فرار برج و مضمون پیام استنباط شده؛ actor در بازی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ زلدای بزرگسال متین، در خطر کوتاه و روشن.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x70D6",
+      "profile_id": "navi",
+      "speaker_status": "ناوی",
+      "speaker_evidence_fa": "انتساب از بافت رویارویی نهایی، فرار برج و مضمون پیام استنباط شده؛ actor در بازی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ صمیمی و در خطر کوتاه و قاطع، عذرخواهی صادقانه.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x70D7",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدا",
+      "speaker_evidence_fa": "انتساب از بافت رویارویی نهایی، فرار برج و مضمون پیام استنباط شده؛ actor در بازی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ زلدای بزرگسال متین، در خطر کوتاه و روشن.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x70D8",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدا",
+      "speaker_evidence_fa": "انتساب از بافت رویارویی نهایی، فرار برج و مضمون پیام استنباط شده؛ actor در بازی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ زلدای بزرگسال متین، در خطر کوتاه و روشن.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x70D9",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدا",
+      "speaker_evidence_fa": "انتساب از بافت رویارویی نهایی، فرار برج و مضمون پیام استنباط شده؛ actor در بازی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ زلدای بزرگسال متین، در خطر کوتاه و روشن.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x70DA",
+      "profile_id": "ganondorf",
+      "speaker_status": "گانون‌دورف",
+      "speaker_evidence_fa": "انتساب از بافت رویارویی نهایی، فرار برج و مضمون پیام استنباط شده؛ actor در بازی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "custom_revised مصوب؛ خشم و ناباوری شکست و نفرین سلطه‌جویانه، بدون تصویر افزوده.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x70DB",
+      "profile_id": "ganondorf",
+      "speaker_status": "گانون‌دورف",
+      "speaker_evidence_fa": "انتساب از بافت رویارویی نهایی، فرار برج و مضمون پیام استنباط شده؛ actor در بازی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "custom_revised مصوب؛ خشم و ناباوری شکست و نفرین سلطه‌جویانه، بدون تصویر افزوده.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x70DC",
+      "profile_id": "ganondorf",
+      "speaker_status": "گانون‌دورف",
+      "speaker_evidence_fa": "انتساب از بافت رویارویی نهایی، فرار برج و مضمون پیام استنباط شده؛ actor در بازی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "custom_revised مصوب؛ خشم و ناباوری شکست و نفرین سلطه‌جویانه، بدون تصویر افزوده.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x70DD",
+      "profile_id": "ganondorf",
+      "speaker_status": "گانون‌دورف",
+      "speaker_evidence_fa": "انتساب از بافت رویارویی نهایی، فرار برج و مضمون پیام استنباط شده؛ actor در بازی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "custom_revised مصوب؛ خشم و ناباوری شکست و نفرین سلطه‌جویانه، بدون تصویر افزوده.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x70DE",
+      "profile_id": "ganondorf",
+      "speaker_status": "گانون‌دورف",
+      "speaker_evidence_fa": "انتساب از بافت رویارویی نهایی، فرار برج و مضمون پیام استنباط شده؛ actor در بازی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "custom_revised مصوب؛ خشم و ناباوری شکست و نفرین سلطه‌جویانه، بدون تصویر افزوده.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x70DF",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "فقط پرسش هویت در متن هست؛ متن به‌تنهایی نام گوینده را ثابت نمی‌کند.",
+      "applied_tone_fa": "پرسش کوتاه و محتاط؛ لحن اختصاصی به گویندهٔ نامطمئن تحمیل نشد.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x70E0",
+      "profile_id": "saria",
+      "speaker_status": "ساریا",
+      "speaker_evidence_fa": "نام مانع متناظر با فرزانه و خطاب پایانی مبنای انتساب است؛ نگاشت actor مستقلاً آزموده نشده.",
+      "applied_tone_fa": "D مصوب؛ صمیمی و امیدوار در مقام فرزانه.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x70E1",
+      "profile_id": "darunia",
+      "speaker_status": "دارونیا",
+      "speaker_evidence_fa": "نام مانع متناظر با فرزانه و خطاب پایانی مبنای انتساب است؛ نگاشت actor مستقلاً آزموده نشده.",
+      "applied_tone_fa": "D مصوب؛ قاطع و برادرانه.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x70E2",
+      "profile_id": "ruto",
+      "speaker_status": "روتو",
+      "speaker_evidence_fa": "نام مانع متناظر با فرزانه و خطاب پایانی مبنای انتساب است؛ نگاشت actor مستقلاً آزموده نشده.",
+      "applied_tone_fa": "A مصوب؛ فرمان کوتاه و مسئولانه.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x70E3",
+      "profile_id": "impa",
+      "speaker_status": "ایمپا",
+      "speaker_evidence_fa": "نام مانع متناظر با فرزانه و خطاب پایانی مبنای انتساب است؛ نگاشت actor مستقلاً آزموده نشده.",
+      "applied_tone_fa": "A مصوب؛ مقتدر و وظیفه‌شناس.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x70E4",
+      "profile_id": "nabooru",
+      "speaker_status": "نابورو",
+      "speaker_evidence_fa": "نام مانع متناظر با فرزانه و خطاب پایانی مبنای انتساب است؛ نگاشت actor مستقلاً آزموده نشده.",
+      "applied_tone_fa": "D مصوب؛ جسور و در بحران جدی.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x70E5",
+      "profile_id": "rauru",
+      "speaker_status": "رائورا",
+      "speaker_evidence_fa": "نام مانع متناظر با فرزانه و خطاب پایانی مبنای انتساب است؛ نگاشت actor مستقلاً آزموده نشده.",
+      "applied_tone_fa": "D مصوب؛ باوقار، روشن و قاطع.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x70E6",
+      "profile_id": "navi",
+      "speaker_status": "ناوی",
+      "speaker_evidence_fa": "رنگ گفتار و کشف تیغه/شمشیر در بافت پیام‌های ناوی؛ انتساب بافتی و فاقد تأیید actor.",
+      "applied_tone_fa": "D مصوب؛ صمیمی و در خطر کوتاه و قاطع، عذرخواهی صادقانه.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x70E7",
+      "profile_id": "navi",
+      "speaker_status": "ناوی",
+      "speaker_evidence_fa": "رنگ گفتار و کشف تیغه/شمشیر در بافت پیام‌های ناوی؛ انتساب بافتی و فاقد تأیید actor.",
+      "applied_tone_fa": "D مصوب؛ صمیمی و در خطر کوتاه و قاطع، عذرخواهی صادقانه.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x70E8",
+      "profile_id": "navi",
+      "speaker_status": "ناوی",
+      "speaker_evidence_fa": "رنگ گفتار و کشف تیغه/شمشیر در بافت پیام‌های ناوی؛ انتساب بافتی و فاقد تأیید actor.",
+      "applied_tone_fa": "D مصوب؛ صمیمی و در خطر کوتاه و قاطع، عذرخواهی صادقانه.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x70E9",
+      "profile_id": "rauru",
+      "speaker_status": "رائورا",
+      "speaker_evidence_fa": "دستور یافتن فرزانگان با نقش راهنمای رائورا سازگار است؛ انتساب از متن و نیازمند تأیید صحنه.",
+      "applied_tone_fa": "D مصوب؛ باوقار، روشن و قاطع.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x70EA",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "گفتار کوتاه شهروندان پس از عبور مرد ترسناک/بحران؛ هویت فردی از متن مشخص نیست.",
+      "applied_tone_fa": "الگوی عمومی غیرمصوب فردی؛ محاورهٔ طبیعی و هراسان/کم‌حوصله طبق متن.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x70EB",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "گفتار کوتاه شهروندان پس از عبور مرد ترسناک/بحران؛ هویت فردی از متن مشخص نیست.",
+      "applied_tone_fa": "الگوی عمومی غیرمصوب فردی؛ محاورهٔ طبیعی و هراسان/کم‌حوصله طبق متن.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x70EC",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "گفتار کوتاه شهروندان پس از عبور مرد ترسناک/بحران؛ هویت فردی از متن مشخص نیست.",
+      "applied_tone_fa": "الگوی عمومی غیرمصوب فردی؛ محاورهٔ طبیعی و هراسان/کم‌حوصله طبق متن.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    }
+  ],
+  "final_assistant_checks": {
+    "agent_review_sha256": "5d2378badf4c52966593fbd545dc32f5a6e2cbfdae2def9175a7cdafd88e4246",
+    "source_structure": "passed",
+    "fixed_digit_sequence": "passed",
+    "word_lint": "passed",
+    "inline_word_boundaries": "passed",
+    "nonprose_ids": [],
+    "human_approved": false,
+    "font_fit": "not-run; no private/font.json",
+    "in_game": "not-run"
+  },
+  "notes_fa": [
+    "هر ۳۲ پیام و تمام قطعه‌ها با منبع و اسکلت کنترل‌ها مقابله و بازنویسی شدند.",
+    "Great Evil King با مدخل مصوب Great King of Evil = اهریمن‌شاهِ بزرگ و gods با الهه‌ها یکدست شد؛ Sage، فروغ قدرت و شمشیر برین اصلاح شدند.",
+    "نام فرزانگان برای پیام‌های مانع از بافت استنباط شده؛ 70DF و شهروندان 70EA..70EC هویت قطعی ندارند.",
+    "صفحه‌ها، رنگ، NAME، SFX، SHIFT و FADE ثابت‌اند؛ فضای پیرامون NAME و رنگ بررسی شد.",
+    "فونت حاضر نیست؛ سنجش عرض، آزمون بازی و تأیید انسانی انجام نشده؛ تمام متن‌ها draft هستند."
+  ]
+}

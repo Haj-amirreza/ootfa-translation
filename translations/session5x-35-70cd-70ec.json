@@ -1,0 +1,315 @@
+{
+  "format": "ootfa-translation-segments-v1",
+  "entries": [
+    {
+      "id": "0x70CD",
+      "source_sha256": "365d4a631a73abc39b8afc921ee09daa52b8d46e0fa386998720ace2a0388a02",
+      "texts": [
+        "!",
+        "نمی‌تونم کمکت کنم!",
+        "موج‌های تاریکی نمی‌ذارن",
+        "نزدیک بشم!",
+        "متأسفم، ",
+        "!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x70CE",
+      "source_sha256": "12b17777e64ba57aad2bab4c23c879fae88028837611f79d47073f1586540cca",
+      "texts": [
+        "گانون‌دورف، اهریمن‌شاهِ بزرگ...",
+        "از این بچه شکست خورد؟!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x70CF",
+      "source_sha256": "66ce13a4fd4f96b531329222ece72862b4a12db9460c687430b639e0385d6ce4",
+      "texts": [
+        "....!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x70D0",
+      "source_sha256": "e6262a9f452544ee933cdc707e4d3a7e71009fcaa70db8a1a4ccac999915e8e6",
+      "texts": [
+        "گانون‌دورف... مرد بیچاره...",
+        "بدون ذهنی استوار و درستکار،",
+        "نتوانست نیروی الهه‌ها را",
+        "مهار کند... و..."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x70D1",
+      "source_sha256": "6bb6a7841c8bf83c91adab7ce125fbef8c13b2ead2ed3864f9ecb1278576c9d6",
+      "texts": [
+        "، به من گوش کن!",
+        "این برج به‌زودی فرو می‌ریزد!",
+        "گانون‌دورف با آخرین نفسش",
+        "می‌خواهد ما را زیر آوار این",
+        "برج له کند! باید زود",
+        "فرار کنیم!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x70D2",
+      "source_sha256": "455c4b525ce5a71dc24e96416cb3e872a1f9de2640ff64178b8119d1ba45ae85",
+      "texts": [
+        "لطفاً دنبالم بیا!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x70D3",
+      "source_sha256": "75a873c662d738c859a67318795c42ea4d6241dcccddb50d10db81aaabba8ff5",
+      "texts": [
+        "تمام شد... بالاخره تمام شد..."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x70D4",
+      "source_sha256": "f33d08299aeed20318de0332af93fbfdb451210f7e3e897662ddd83e1ca2a8d1",
+      "texts": [
+        "... ",
+        "متأسفم که توی نبرد قبلی",
+        "نتونستم کمکت کنم!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x70D5",
+      "source_sha256": "109126ece5303ade56c56adb8cc70eafc7f9c3613cc0f8616e3e24dc48673831",
+      "texts": [
+        "این چه صدایی است؟"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x70D6",
+      "source_sha256": "3502065e827868bee6968b9f8b90d795fdba436e22906b610e94c9be6f17970c",
+      "texts": [
+        "محاله بذارم دوباره جلوم رو",
+        "بگیره!",
+        "این بار با هم می‌جنگیم!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x70D7",
+      "source_sha256": "c5b838dd67d025a0d94f5db30db6f5618a462bdb5286cabff8c6cc5e86772870",
+      "texts": [
+        "! شمشیر برین",
+        "اینجاست!",
+        "زود باش!!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x70D8",
+      "source_sha256": "0a537b6d003070f4d25db0315b9ceb058d81546bd98910f2ab14a5293c59df40",
+      "texts": [
+        "دارم با قدرتم شاه اهریمن را",
+        "نگه می‌دارم! تو با شمشیرت",
+        "ضربهٔ آخر را بزن!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x70D9",
+      "source_sha256": "c04910ec26214e81a8a6381cfe5b006b08e20bb506f42312638a0a8f1a7573f4",
+      "texts": [
+        "شش فرزانه...",
+        "حالا!!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x70DA",
+      "source_sha256": "ebca805619773d5bbbcc137268bf689b3130d47d98820e0223ffbd254e1db194",
+      "texts": [
+        "شما..."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x70DB",
+      "source_sha256": "c4480c2909404b1905d7074b8b3a1617a2dc2c45156ca636de14db6f40c7c507",
+      "texts": [
+        "نفرین بر تو... زلدا!",
+        "نفرین بر شما... فرزانگان!!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x70DC",
+      "source_sha256": "e5216871f2b344965148a071a0844ef3c20c23da5acabb32e578d33a361bcc86",
+      "texts": [
+        "نفرین بر تو... ",
+        "!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x70DD",
+      "source_sha256": "50d1f4ff832133f3a44b825b3beeece4506f0532134abc818aff37cff85fb396",
+      "texts": [
+        "روزی...",
+        "وقتی این مهر شکسته شود....",
+        "آن وقت است که نسل شما را",
+        "نابود می‌کنم!!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x70DE",
+      "source_sha256": "132c45386ef853284e139f60f9eeeb9cb102bc242d7727b6ee483e7d6075dc43",
+      "texts": [
+        "تا وقتی فروغ قدرت",
+        "در دست من است...."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x70DF",
+      "source_sha256": "a0c7d13e6d21ce75a8af7ee17d887e5feca12a48f5ee33afa2eaa3e659932fff",
+      "texts": [
+        "تو...",
+        "تو کی هستی؟"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x70E0",
+      "source_sha256": "a7f2f71be21473422d431d18a2bc42532d8e070b0a8fe674add65d1039341a66",
+      "texts": [
+        "",
+        "مانع جنگل",
+        " از بین رفت!",
+        "زود باش، ",
+        "!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x70E1",
+      "source_sha256": "0a8b6848d2070f4e313b0c552aeb26c19b9d021191fe1b63db91f12956cf6d6b",
+      "texts": [
+        "",
+        "مانع آتش",
+        " از بین رفت!",
+        "زود باش، برادر!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x70E2",
+      "source_sha256": "9f71dab0eb5fe2df6899808e5c67a8fb238b2520def00d030bf5d797488ce758",
+      "texts": [
+        "",
+        "مانع آب",
+        " از بین رفت!",
+        "زود باش!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x70E3",
+      "source_sha256": "e05570ac0c530abda50a81b517ac3fe8c5d307e3bf1fbfbd21f8993e85569ea8",
+      "texts": [
+        "",
+        "مانع سایه",
+        " از بین رفت!",
+        "لطفاً شاهدخت را نجات بده!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x70E4",
+      "source_sha256": "1bb2920b115a22041661716ebd5fa671707e4e1dec3a613ad2c6e53d81da264c",
+      "texts": [
+        "",
+        "مانع روح",
+        " از بین رفت!",
+        "زود باش، بچه!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x70E5",
+      "source_sha256": "d9e45c8cfc7e0ae0d5652004e0ae24298b7edadf7a08e480c6cabaf4aaeb7336",
+      "texts": [
+        "",
+        "مانع نور",
+        " از بین رفت!",
+        "عجله کن!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x70E6",
+      "source_sha256": "529a1f646c068da76ac59a1a850dc75ae3d2b4f2dc564bc582e1096c0eb7d4a9",
+      "texts": [
+        "، اون همون... نیست؟!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x70E7",
+      "source_sha256": "d6ae6837ef69698a1c539e1fd7b0c83e5a671236200d1a2cfc658e9d2291c7cd",
+      "texts": [
+        "همون تیغهٔ افسانه‌ایه..."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x70E8",
+      "source_sha256": "0a5a1bf796282fb3dee419879a715d4695deb2763f7c2abbc59e977bf38a8ac2",
+      "texts": [
+        "شمشیر برین!!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x70E9",
+      "source_sha256": "5d86802caf2dbcdcfb8e85f5d2b5cd632bd18e318b40884ff5a947d655c49fd4",
+      "texts": [
+        "فرزانگان دیگر را پیدا کن",
+        "و هایرول را نجات بده!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x70EA",
+      "source_sha256": "784632df7811ecea1f7a3f98d78ca5e9177e79d133f2f77824d7cc22e96786b1",
+      "texts": [
+        "اون مرد ترسناک خیلی سریع",
+        "از اینجا رفت!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x70EB",
+      "source_sha256": "582178c315784c4fb5c8e0f50b9a6966b17a8a77f6408ff7904ec561e8f5cade",
+      "texts": [
+        "وای، چه ترسناک...",
+        "وای، چه ترسناک..."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x70EC",
+      "source_sha256": "8ec25ffb66da0c11f557af7e608d878e1fd639bbe54e830520336c36191baf0a",
+      "texts": [
+        "هی، چی می‌خوای؟",
+        "وقت ندارم باهات",
+        "حرف بزنم!"
+      ],
+      "status": "draft"
+    }
+  ]
+}
