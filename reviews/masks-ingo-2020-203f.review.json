@@ -1,0 +1,299 @@
+{
+ "format": "ootfa-retranslation-review-v1",
+ "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+ "translation_file": "translations/masks-ingo-2020-203f.json",
+ "translation_sha256": "610b410dee9f83f77d8e3cec85034bb15d826ba5432f1da44aefce25b3fc9f02",
+ "scope_fa": "",
+ "terms_applied_fa": [],
+ "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+ "entries": [
+  {
+   "id": "0x2020",
+   "profile_id": "death-mountain-gatekeeper",
+   "speaker_status": "Kakariko gate guard",
+   "speaker_evidence_fa": "فروش نقاب کیتون",
+   "applied_tone_fa": "شاد و خودمانی",
+   "text_fragment_count": 3,
+   "status": "draft"
+  },
+  {
+   "id": "0x2021",
+   "profile_id": "narration",
+   "speaker_status": "narration",
+   "speaker_evidence_fa": "پیام سیستم معاملهٔ نقاب",
+   "applied_tone_fa": "خنثی و کمی شوخ",
+   "text_fragment_count": 8,
+   "status": "draft"
+  },
+  {
+   "id": "0x2022",
+   "profile_id": "graveyard-boy",
+   "speaker_status": "Graveyard boy (Kakariko)",
+   "speaker_evidence_fa": "آرامستان کاکاریکو",
+   "applied_tone_fa": "کودکانه و بامزه",
+   "text_fragment_count": 10,
+   "status": "draft"
+  },
+  {
+   "id": "0x2023",
+   "profile_id": "graveyard-boy",
+   "speaker_status": "Graveyard boy (Kakariko)",
+   "speaker_evidence_fa": "نقاب شبح",
+   "applied_tone_fa": "ترسیده و بعد مشتاق",
+   "text_fragment_count": 10,
+   "status": "draft"
+  },
+  {
+   "id": "0x2024",
+   "profile_id": "graveyard-boy",
+   "speaker_status": "Graveyard boy (Kakariko)",
+   "speaker_evidence_fa": "رد فروش",
+   "applied_tone_fa": "دلخور",
+   "text_fragment_count": 2,
+   "status": "draft"
+  },
+  {
+   "id": "0x2025",
+   "profile_id": "ambiguous",
+   "speaker_status": "ambiguous (Dampé?)",
+   "speaker_evidence_fa": "نامشخص",
+   "applied_tone_fa": "تند",
+   "text_fragment_count": 3,
+   "status": "draft"
+  },
+  {
+   "id": "0x2026",
+   "profile_id": "graveyard-boy",
+   "speaker_status": "Graveyard boy (Kakariko)",
+   "speaker_evidence_fa": "خرید نقاب شبح",
+   "applied_tone_fa": "شاد",
+   "text_fragment_count": 3,
+   "status": "draft"
+  },
+  {
+   "id": "0x2027",
+   "profile_id": "narration",
+   "speaker_status": "narration",
+   "speaker_evidence_fa": "پیام سیستم معاملهٔ نقاب",
+   "applied_tone_fa": "خنثی و کمی شوخ",
+   "text_fragment_count": 9,
+   "status": "draft"
+  },
+  {
+   "id": "0x2028",
+   "profile_id": "graveyard-boy",
+   "speaker_status": "Graveyard boy (Kakariko)",
+   "speaker_evidence_fa": "با نقاب شبح",
+   "applied_tone_fa": "پرشور",
+   "text_fragment_count": 2,
+   "status": "draft"
+  },
+  {
+   "id": "0x2029",
+   "profile_id": "running-man",
+   "speaker_status": "Running Man",
+   "speaker_evidence_fa": "نقاب خرگوش",
+   "applied_tone_fa": "رؤیایی",
+   "text_fragment_count": 9,
+   "status": "draft"
+  },
+  {
+   "id": "0x202A",
+   "profile_id": "running-man",
+   "speaker_status": "Running Man",
+   "speaker_evidence_fa": "دیدن نقاب خرگوش",
+   "applied_tone_fa": "هیجان‌زده",
+   "text_fragment_count": 4,
+   "status": "draft"
+  },
+  {
+   "id": "0x202B",
+   "profile_id": "running-man",
+   "speaker_status": "Running Man",
+   "speaker_evidence_fa": "نقاب خرگوش",
+   "applied_tone_fa": "ملتمس",
+   "text_fragment_count": 4,
+   "status": "draft"
+  },
+  {
+   "id": "0x202C",
+   "profile_id": "running-man",
+   "speaker_status": "Running Man",
+   "speaker_evidence_fa": "رد فروش",
+   "applied_tone_fa": "دلخور",
+   "text_fragment_count": 2,
+   "status": "draft"
+  },
+  {
+   "id": "0x202D",
+   "profile_id": "running-man",
+   "speaker_status": "Running Man",
+   "speaker_evidence_fa": "خرید نقاب خرگوش",
+   "applied_tone_fa": "سرخوش و نمایشی",
+   "text_fragment_count": 3,
+   "status": "draft"
+  },
+  {
+   "id": "0x202E",
+   "profile_id": "narration",
+   "speaker_status": "narration",
+   "speaker_evidence_fa": "پیام سیستم معاملهٔ نقاب",
+   "applied_tone_fa": "خنثی و کمی شوخ",
+   "text_fragment_count": 9,
+   "status": "draft"
+  },
+  {
+   "id": "0x202F",
+   "profile_id": "ganondorf",
+   "speaker_status": "ambiguous (Ganondorf?)",
+   "speaker_evidence_fa": "نامشخص",
+   "applied_tone_fa": "تحقیرآمیز",
+   "text_fragment_count": 3,
+   "status": "draft"
+  },
+  {
+   "id": "0x2030",
+   "profile_id": "ingo",
+   "speaker_status": "Ingo (adult)",
+   "speaker_evidence_fa": "چراگاه تحت کنترل اینگو",
+   "applied_tone_fa": "متکبر و چاپلوس گانون‌دورف",
+   "text_fragment_count": 21,
+   "status": "draft"
+  },
+  {
+   "id": "0x2031",
+   "profile_id": "ingo",
+   "speaker_status": "Ingo (adult)",
+   "speaker_evidence_fa": "اجارهٔ اسب",
+   "applied_tone_fa": "کاسب‌کارانه",
+   "text_fragment_count": 6,
+   "status": "draft"
+  },
+  {
+   "id": "0x2032",
+   "profile_id": "ingo",
+   "speaker_status": "Ingo (adult)",
+   "speaker_evidence_fa": "رد سواری",
+   "applied_tone_fa": "بداخلاق",
+   "text_fragment_count": 2,
+   "status": "draft"
+  },
+  {
+   "id": "0x2033",
+   "profile_id": "ingo",
+   "speaker_status": "Ingo (adult)",
+   "speaker_evidence_fa": "پول ناکافی",
+   "applied_tone_fa": "تحقیرآمیز",
+   "text_fragment_count": 3,
+   "status": "draft"
+  },
+  {
+   "id": "0x2034",
+   "profile_id": "ingo",
+   "speaker_status": "Ingo (adult)",
+   "speaker_evidence_fa": "آموزش سواری",
+   "applied_tone_fa": "کاسب‌کارانه",
+   "text_fragment_count": 3,
+   "status": "draft"
+  },
+  {
+   "id": "0x2035",
+   "profile_id": "ingo",
+   "speaker_status": "Ingo (adult)",
+   "speaker_evidence_fa": "آموزش سواری",
+   "applied_tone_fa": "توضیح‌دهنده",
+   "text_fragment_count": 20,
+   "status": "draft"
+  },
+  {
+   "id": "0x2036",
+   "profile_id": "ingo",
+   "speaker_status": "Ingo (adult)",
+   "speaker_evidence_fa": "حین سواری",
+   "applied_tone_fa": "کاسب‌کارانه",
+   "text_fragment_count": 8,
+   "status": "draft"
+  },
+  {
+   "id": "0x2037",
+   "profile_id": "ingo",
+   "speaker_status": "Ingo (adult)",
+   "speaker_evidence_fa": "حین سواری",
+   "applied_tone_fa": "مشکوک",
+   "text_fragment_count": 7,
+   "status": "draft"
+  },
+  {
+   "id": "0x2038",
+   "profile_id": "ingo",
+   "speaker_status": "Ingo (adult)",
+   "speaker_evidence_fa": "مسابقهٔ اسب",
+   "applied_tone_fa": "زیرک و طعنه‌آمیز",
+   "text_fragment_count": 9,
+   "status": "draft"
+  },
+  {
+   "id": "0x2039",
+   "profile_id": "ingo",
+   "speaker_status": "Ingo (adult)",
+   "speaker_evidence_fa": "پول ناکافی",
+   "applied_tone_fa": "تحقیرآمیز",
+   "text_fragment_count": 4,
+   "status": "draft"
+  },
+  {
+   "id": "0x203A",
+   "profile_id": "ingo",
+   "speaker_status": "Ingo (adult)",
+   "speaker_evidence_fa": "باخت در مسابقه",
+   "applied_tone_fa": "عصبی و درمانده",
+   "text_fragment_count": 7,
+   "status": "draft"
+  },
+  {
+   "id": "0x203B",
+   "profile_id": "ingo",
+   "speaker_status": "Ingo (adult)",
+   "speaker_evidence_fa": "باخت اپونا",
+   "applied_tone_fa": "خشمگین و درمانده",
+   "text_fragment_count": 9,
+   "status": "draft"
+  },
+  {
+   "id": "0x203C",
+   "profile_id": "ingo",
+   "speaker_status": "Ingo (adult)",
+   "speaker_evidence_fa": "بستن دروازه",
+   "applied_tone_fa": "کینه‌توز",
+   "text_fragment_count": 5,
+   "status": "draft"
+  },
+  {
+   "id": "0x203D",
+   "profile_id": "ingo",
+   "speaker_status": "Ingo (adult)",
+   "speaker_evidence_fa": "برد اینگو",
+   "applied_tone_fa": "طعنه‌آمیز",
+   "text_fragment_count": 2,
+   "status": "draft"
+  },
+  {
+   "id": "0x203E",
+   "profile_id": "ingo",
+   "speaker_status": "Ingo (adult)",
+   "speaker_evidence_fa": "برد اینگو",
+   "applied_tone_fa": "طعنه‌آمیز",
+   "text_fragment_count": 4,
+   "status": "draft"
+  },
+  {
+   "id": "0x203F",
+   "profile_id": "ingo",
+   "speaker_status": "Ingo (child era)",
+   "speaker_evidence_fa": "چراگاه لون‌لون، کودکی",
+   "applied_tone_fa": "غرغرو و بداخلاق",
+   "text_fragment_count": 14,
+   "status": "draft"
+  }
+ ]
+}
