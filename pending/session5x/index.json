@@ -8,9 +8,9 @@
   "published_new_ids": 288,
   "published_coverage": 2114,
   "remaining_active_ids": 0,
-  "ready_for_root_review_ids": 736,
-  "unreviewed_seed_ids": 192,
-  "not_started_ids": 101,
+  "ready_for_root_review_ids": 0,
+  "unreviewed_seed_ids": 0,
+  "not_started_ids": 0,
   "pending_not_counted_as_translated": true,
   "batches": [
     {
@@ -1476,5 +1476,7 @@
       "human_approved": false
     }
   ],
-  "latest_instruction": "Resume with maximum3agents, complete remaining bank."
+  "latest_instruction": "Resume with maximum3agents, complete remaining bank.",
+  "all_pending_promoted_to_draft": true,
+  "pending_files_are_historical_inputs": true
 }
