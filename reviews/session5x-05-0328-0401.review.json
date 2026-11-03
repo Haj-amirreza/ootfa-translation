@@ -1,0 +1,319 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/session5x-05-0328-0401.json",
+  "translation_sha256": "1cf5574e59330234290c8b4986be6b5a0f8ff7edbe83e94af536cc2d145e6bac",
+  "scope_fa": "بازبینی و بازنویسی از پیش‌نویس قدیمی با مقابلهٔ تک‌تک پیام‌ها و کنترل‌ها با منبع؛ تعویض اصطلاح به‌تنهایی پذیرش نیست.",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x0328",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "متن تابلو، کتیبه یا راهنمای محیط؛ دیالوگ زنده نیست.",
+      "applied_tone_fa": "راهنمای روشن با محاورهٔ ملایم؛ تابلو رسمی و موجز.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0329",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "متن تابلو، کتیبه یا راهنمای محیط؛ دیالوگ زنده نیست.",
+      "applied_tone_fa": "راهنمای روشن با محاورهٔ ملایم؛ تابلو رسمی و موجز.",
+      "text_fragment_count": 14,
+      "status": "draft"
+    },
+    {
+      "id": "0x032A",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "متن تابلو، کتیبه یا راهنمای محیط؛ دیالوگ زنده نیست.",
+      "applied_tone_fa": "راهنمای روشن با محاورهٔ ملایم؛ تابلو رسمی و موجز.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x032B",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "متن تابلو، کتیبه یا راهنمای محیط؛ دیالوگ زنده نیست.",
+      "applied_tone_fa": "راهنمای روشن با محاورهٔ ملایم؛ تابلو رسمی و موجز.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x032C",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "متن تابلو، کتیبه یا راهنمای محیط؛ دیالوگ زنده نیست.",
+      "applied_tone_fa": "راهنمای روشن با محاورهٔ ملایم؛ تابلو رسمی و موجز.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x032D",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "متن تابلو، کتیبه یا راهنمای محیط؛ دیالوگ زنده نیست.",
+      "applied_tone_fa": "راهنمای روشن با محاورهٔ ملایم؛ تابلو رسمی و موجز.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x032E",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "متن تابلو، کتیبه یا راهنمای محیط؛ دیالوگ زنده نیست.",
+      "applied_tone_fa": "راهنمای روشن با محاورهٔ ملایم؛ تابلو رسمی و موجز.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x032F",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "متن تابلو، کتیبه یا راهنمای محیط؛ دیالوگ زنده نیست.",
+      "applied_tone_fa": "راهنمای روشن با محاورهٔ ملایم؛ تابلو رسمی و موجز.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0330",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "متن تابلو، کتیبه یا راهنمای محیط؛ دیالوگ زنده نیست.",
+      "applied_tone_fa": "راهنمای روشن با محاورهٔ ملایم؛ تابلو رسمی و موجز.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x0331",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "متن تابلو، کتیبه یا راهنمای محیط؛ دیالوگ زنده نیست.",
+      "applied_tone_fa": "راهنمای روشن با محاورهٔ ملایم؛ تابلو رسمی و موجز.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0332",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "متن تابلو، کتیبه یا راهنمای محیط؛ دیالوگ زنده نیست.",
+      "applied_tone_fa": "راهنمای روشن با محاورهٔ ملایم؛ تابلو رسمی و موجز.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x0333",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "متن تابلو، کتیبه یا راهنمای محیط؛ دیالوگ زنده نیست.",
+      "applied_tone_fa": "راهنمای روشن با محاورهٔ ملایم؛ تابلو رسمی و موجز.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x0334",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "متن تابلو، کتیبه یا راهنمای محیط؛ دیالوگ زنده نیست.",
+      "applied_tone_fa": "راهنمای روشن با محاورهٔ ملایم؛ تابلو رسمی و موجز.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0335",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "متن تابلو، کتیبه یا راهنمای محیط؛ دیالوگ زنده نیست.",
+      "applied_tone_fa": "راهنمای روشن با محاورهٔ ملایم؛ تابلو رسمی و موجز.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x0336",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "متن تابلو، کتیبه یا راهنمای محیط؛ دیالوگ زنده نیست.",
+      "applied_tone_fa": "راهنمای روشن با محاورهٔ ملایم؛ تابلو رسمی و موجز.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x0337",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "متن تابلو، کتیبه یا راهنمای محیط؛ دیالوگ زنده نیست.",
+      "applied_tone_fa": "راهنمای روشن با محاورهٔ ملایم؛ تابلو رسمی و موجز.",
+      "text_fragment_count": 15,
+      "status": "draft"
+    },
+    {
+      "id": "0x0338",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "متن تابلو، کتیبه یا راهنمای محیط؛ دیالوگ زنده نیست.",
+      "applied_tone_fa": "راهنمای روشن با محاورهٔ ملایم؛ تابلو رسمی و موجز.",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x0339",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "متن تابلو، کتیبه یا راهنمای محیط؛ دیالوگ زنده نیست.",
+      "applied_tone_fa": "راهنمای روشن با محاورهٔ ملایم؛ تابلو رسمی و موجز.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x033A",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "متن تابلو، کتیبه یا راهنمای محیط؛ دیالوگ زنده نیست.",
+      "applied_tone_fa": "راهنمای روشن با محاورهٔ ملایم؛ تابلو رسمی و موجز.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x033B",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "متن تابلو، کتیبه یا راهنمای محیط؛ دیالوگ زنده نیست.",
+      "applied_tone_fa": "راهنمای روشن با محاورهٔ ملایم؛ تابلو رسمی و موجز.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x033C",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "متن تابلو، کتیبه یا راهنمای محیط؛ دیالوگ زنده نیست.",
+      "applied_tone_fa": "راهنمای روشن با محاورهٔ ملایم؛ تابلو رسمی و موجز.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x033D",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "متن تابلو، کتیبه یا راهنمای محیط؛ دیالوگ زنده نیست.",
+      "applied_tone_fa": "راهنمای روشن با محاورهٔ ملایم؛ تابلو رسمی و موجز.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x033E",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "متن تابلو، کتیبه یا راهنمای محیط؛ دیالوگ زنده نیست.",
+      "applied_tone_fa": "راهنمای روشن با محاورهٔ ملایم؛ تابلو رسمی و موجز.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x033F",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "متن تابلو، کتیبه یا راهنمای محیط؛ دیالوگ زنده نیست.",
+      "applied_tone_fa": "راهنمای روشن با محاورهٔ ملایم؛ تابلو رسمی و موجز.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x0340",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "متن تابلو، کتیبه یا راهنمای محیط؛ دیالوگ زنده نیست.",
+      "applied_tone_fa": "راهنمای روشن با محاورهٔ ملایم؛ تابلو رسمی و موجز.",
+      "text_fragment_count": 26,
+      "status": "draft"
+    },
+    {
+      "id": "0x0341",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "متن تابلو، کتیبه یا راهنمای محیط؛ دیالوگ زنده نیست.",
+      "applied_tone_fa": "راهنمای روشن با محاورهٔ ملایم؛ تابلو رسمی و موجز.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x0342",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "متن تابلو، کتیبه یا راهنمای محیط؛ دیالوگ زنده نیست.",
+      "applied_tone_fa": "راهنمای روشن با محاورهٔ ملایم؛ تابلو رسمی و موجز.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x0343",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "متن تابلو، کتیبه یا راهنمای محیط؛ دیالوگ زنده نیست.",
+      "applied_tone_fa": "راهنمای روشن با محاورهٔ ملایم؛ تابلو رسمی و موجز.",
+      "text_fragment_count": 30,
+      "status": "draft"
+    },
+    {
+      "id": "0x0344",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "متن تابلو، کتیبه یا راهنمای محیط؛ دیالوگ زنده نیست.",
+      "applied_tone_fa": "راهنمای روشن با محاورهٔ ملایم؛ تابلو رسمی و موجز.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x0345",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "متن تابلو، کتیبه یا راهنمای محیط؛ دیالوگ زنده نیست.",
+      "applied_tone_fa": "راهنمای روشن با محاورهٔ ملایم؛ تابلو رسمی و موجز.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x0400",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "متن تابلو، کتیبه یا راهنمای محیط؛ دیالوگ زنده نیست.",
+      "applied_tone_fa": "راهنمای روشن با محاورهٔ ملایم؛ تابلو رسمی و موجز.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0401",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "متن تابلو، کتیبه یا راهنمای محیط؛ دیالوگ زنده نیست.",
+      "applied_tone_fa": "راهنمای روشن با محاورهٔ ملایم؛ تابلو رسمی و موجز.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    }
+  ],
+  "validation": {
+    "catalog_and_independent_validator": "passed",
+    "fixed_digit_sequences_preserved": true,
+    "nonprose_ids_unchanged": [
+      "0x032C"
+    ],
+    "assistant_source_review": true,
+    "human_approved": false,
+    "font_fit": "not-run; private/font.json absent",
+    "in_game": "not-run",
+    "reused_old_draft_as_review_input": true,
+    "review_notes_fa": [
+      "۳۲ پیام با همهٔ قطعات منبع مقابله شد؛ 032C جای‌نگهدار شناسه‌ای عیناً حفظ شد.",
+      "0330 Bazaar=بازارچه صرفاً موقت است و موضوع باز واژه‌نامه باقی می‌ماند.",
+      "زمان تور ۱۸:۰۰ تا۲۱:۰۰ با صفرهای منبع و تعداد هدف/فرصت/آستانه‌های ۱۰،۱۵،۸ حفظ شد.",
+      "033C میدو و033F ساریا به‌تنهایی در رنگ نام ماندند؛ ساختار فارسی برای محدودیت ترتیب قطعات بازچینی شد.",
+      "0400 و0401 روایت یا نوشتهٔ سنگ‌اند؛ گویندهٔ شخصیت احراز نشده. سنجش فونت/اجرا/تأیید انسانی انجام نشده."
+    ]
+  },
+  "policy_file_hashes": {}
+}
