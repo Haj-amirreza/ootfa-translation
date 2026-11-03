@@ -1,0 +1,318 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/session5x-32-706d-708c.json",
+  "translation_sha256": "a7cc7fd3cad8d5a287369b8fe56116da6ae0f9edc6b35180885d8a65bfbe4720",
+  "scope_fa": "بازبینی و بازنویسی از پیش‌نویس قدیمی با مقابلهٔ تک‌تک پیام‌ها و کنترل‌ها با منبع؛ تعویض اصطلاح به‌تنهایی پذیرش نیست.",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x706D",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدا، استنباطی",
+      "speaker_evidence_fa": "7073 دیدار کودکی و پیشگویی؛ سایر پیام‌ها اعتراف/نبرد/وداع بزرگسالی از بافت روایت، actor تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شد؛ نگاشت actor تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ کودکی صمیمی و مصمم، بزرگسالی متین و در خطر کوتاه و مستقیم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x706E",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدا، استنباطی",
+      "speaker_evidence_fa": "7073 دیدار کودکی و پیشگویی؛ سایر پیام‌ها اعتراف/نبرد/وداع بزرگسالی از بافت روایت، actor تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شد؛ نگاشت actor تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ کودکی صمیمی و مصمم، بزرگسالی متین و در خطر کوتاه و مستقیم.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x706F",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدا، استنباطی",
+      "speaker_evidence_fa": "7073 دیدار کودکی و پیشگویی؛ سایر پیام‌ها اعتراف/نبرد/وداع بزرگسالی از بافت روایت، actor تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شد؛ نگاشت actor تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ کودکی صمیمی و مصمم، بزرگسالی متین و در خطر کوتاه و مستقیم.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x7070",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدا، استنباطی",
+      "speaker_evidence_fa": "7073 دیدار کودکی و پیشگویی؛ سایر پیام‌ها اعتراف/نبرد/وداع بزرگسالی از بافت روایت، actor تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شد؛ نگاشت actor تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ کودکی صمیمی و مصمم، بزرگسالی متین و در خطر کوتاه و مستقیم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7071",
+      "profile_id": "hylian-soldiers",
+      "speaker_status": "نگهبان دروازه، استنباطی",
+      "speaker_evidence_fa": "درخواست رشوه برای گشودن دروازه؛ actor تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شد؛ نگاشت actor تأیید نشده.",
+      "applied_tone_fa": "پروندهٔ عمومی، معاملهٔ روشن و کمی محاوره‌ای.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7072",
+      "profile_id": "hylian-soldiers",
+      "speaker_status": "نگهبان دروازه، استنباطی",
+      "speaker_evidence_fa": "درخواست رشوه برای گشودن دروازه؛ actor تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شد؛ نگاشت actor تأیید نشده.",
+      "applied_tone_fa": "پروندهٔ عمومی، معاملهٔ روشن و کمی محاوره‌ای.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7073",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدا، استنباطی",
+      "speaker_evidence_fa": "7073 دیدار کودکی و پیشگویی؛ سایر پیام‌ها اعتراف/نبرد/وداع بزرگسالی از بافت روایت، actor تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شد؛ نگاشت actor تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ کودکی صمیمی و مصمم، بزرگسالی متین و در خطر کوتاه و مستقیم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7074",
+      "profile_id": "sheik",
+      "speaker_status": "شیخ، استنباطی",
+      "speaker_evidence_fa": "معرفی خود و راهنمایی دربارهٔ معبدها، شمشیر و سفر در زمان؛ actor مستقلاً تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شد؛ نگاشت actor تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ باوقار، روشن و رازآلود متناسب با روایت.",
+      "text_fragment_count": 12,
+      "status": "draft"
+    },
+    {
+      "id": "0x7075",
+      "profile_id": "sheik",
+      "speaker_status": "شیخ، استنباطی",
+      "speaker_evidence_fa": "معرفی خود و راهنمایی دربارهٔ معبدها، شمشیر و سفر در زمان؛ actor مستقلاً تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شد؛ نگاشت actor تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ باوقار، روشن و رازآلود متناسب با روایت.",
+      "text_fragment_count": 10,
+      "status": "draft"
+    },
+    {
+      "id": "0x7076",
+      "profile_id": "bombchu-shop-owner",
+      "speaker_status": "فروشندهٔ بمب خزنده، استنباطی",
+      "speaker_evidence_fa": "بمب جدید با موجودی محدود، سازگار با فروشندهٔ بمب خزنده؛ actor تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شد؛ نگاشت actor تأیید نشده.",
+      "applied_tone_fa": "پروندهٔ عمومی؛ اطلاع‌رسانی روشن دربارهٔ موجودی.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x7077",
+      "profile_id": "sheik",
+      "speaker_status": "شیخ، استنباطی",
+      "speaker_evidence_fa": "معرفی خود و راهنمایی دربارهٔ معبدها، شمشیر و سفر در زمان؛ actor مستقلاً تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شد؛ نگاشت actor تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ باوقار، روشن و رازآلود متناسب با روایت.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x7078",
+      "profile_id": "sheik",
+      "speaker_status": "شیخ، استنباطی",
+      "speaker_evidence_fa": "معرفی خود و راهنمایی دربارهٔ معبدها، شمشیر و سفر در زمان؛ actor مستقلاً تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شد؛ نگاشت actor تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ باوقار، روشن و رازآلود متناسب با روایت.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x7079",
+      "profile_id": "sheik",
+      "speaker_status": "شیخ، استنباطی",
+      "speaker_evidence_fa": "معرفی خود و راهنمایی دربارهٔ معبدها، شمشیر و سفر در زمان؛ actor مستقلاً تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شد؛ نگاشت actor تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ باوقار، روشن و رازآلود متناسب با روایت.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x707A",
+      "profile_id": "sheik",
+      "speaker_status": "شیخ، استنباطی",
+      "speaker_evidence_fa": "معرفی خود و راهنمایی دربارهٔ معبدها، شمشیر و سفر در زمان؛ actor مستقلاً تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شد؛ نگاشت actor تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ باوقار، روشن و رازآلود متناسب با روایت.",
+      "text_fragment_count": 20,
+      "status": "draft"
+    },
+    {
+      "id": "0x707B",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدا، استنباطی",
+      "speaker_evidence_fa": "7073 دیدار کودکی و پیشگویی؛ سایر پیام‌ها اعتراف/نبرد/وداع بزرگسالی از بافت روایت، actor تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شد؛ نگاشت actor تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ کودکی صمیمی و مصمم، بزرگسالی متین و در خطر کوتاه و مستقیم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x707C",
+      "profile_id": "sheik",
+      "speaker_status": "شیخ، استنباطی",
+      "speaker_evidence_fa": "معرفی خود و راهنمایی دربارهٔ معبدها، شمشیر و سفر در زمان؛ actor مستقلاً تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شد؛ نگاشت actor تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ باوقار، روشن و رازآلود متناسب با روایت.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x707D",
+      "profile_id": "sheik",
+      "speaker_status": "شیخ، استنباطی",
+      "speaker_evidence_fa": "معرفی خود و راهنمایی دربارهٔ معبدها، شمشیر و سفر در زمان؛ actor مستقلاً تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شد؛ نگاشت actor تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ باوقار، روشن و رازآلود متناسب با روایت.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x707E",
+      "profile_id": "sheik",
+      "speaker_status": "شیخ، استنباطی",
+      "speaker_evidence_fa": "معرفی خود و راهنمایی دربارهٔ معبدها، شمشیر و سفر در زمان؛ actor مستقلاً تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شد؛ نگاشت actor تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ باوقار، روشن و رازآلود متناسب با روایت.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x707F",
+      "profile_id": "sheik",
+      "speaker_status": "شیخ، استنباطی",
+      "speaker_evidence_fa": "معرفی خود و راهنمایی دربارهٔ معبدها، شمشیر و سفر در زمان؛ actor مستقلاً تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شد؛ نگاشت actor تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ باوقار، روشن و رازآلود متناسب با روایت.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x7080",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدا، استنباطی",
+      "speaker_evidence_fa": "7073 دیدار کودکی و پیشگویی؛ سایر پیام‌ها اعتراف/نبرد/وداع بزرگسالی از بافت روایت، actor تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شد؛ نگاشت actor تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ کودکی صمیمی و مصمم، بزرگسالی متین و در خطر کوتاه و مستقیم.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x7081",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدا، استنباطی",
+      "speaker_evidence_fa": "7073 دیدار کودکی و پیشگویی؛ سایر پیام‌ها اعتراف/نبرد/وداع بزرگسالی از بافت روایت، actor تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شد؛ نگاشت actor تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ کودکی صمیمی و مصمم، بزرگسالی متین و در خطر کوتاه و مستقیم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7082",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدا، استنباطی",
+      "speaker_evidence_fa": "7073 دیدار کودکی و پیشگویی؛ سایر پیام‌ها اعتراف/نبرد/وداع بزرگسالی از بافت روایت، actor تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شد؛ نگاشت actor تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ کودکی صمیمی و مصمم، بزرگسالی متین و در خطر کوتاه و مستقیم.",
+      "text_fragment_count": 11,
+      "status": "draft"
+    },
+    {
+      "id": "0x7083",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدا، استنباطی",
+      "speaker_evidence_fa": "7073 دیدار کودکی و پیشگویی؛ سایر پیام‌ها اعتراف/نبرد/وداع بزرگسالی از بافت روایت، actor تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شد؛ نگاشت actor تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ کودکی صمیمی و مصمم، بزرگسالی متین و در خطر کوتاه و مستقیم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7084",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدا، استنباطی",
+      "speaker_evidence_fa": "7073 دیدار کودکی و پیشگویی؛ سایر پیام‌ها اعتراف/نبرد/وداع بزرگسالی از بافت روایت، actor تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شد؛ نگاشت actor تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ کودکی صمیمی و مصمم، بزرگسالی متین و در خطر کوتاه و مستقیم.",
+      "text_fragment_count": 18,
+      "status": "draft"
+    },
+    {
+      "id": "0x7085",
+      "profile_id": "ganondorf",
+      "speaker_status": "گانون‌دورف، استنباطی",
+      "speaker_evidence_fa": "نقشهٔ شکار زلدا و تصاحب دو فروغ دیگر؛ بافت معرفی دشمن. تمام توکن‌های منبع مستقلاً مقابله شد؛ نگاشت actor تأیید نشده.",
+      "applied_tone_fa": "custom_revised مصوب؛ سلطه‌جو و مطمئن، با طعنهٔ منبع و محاورهٔ کنترل‌شده.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7086",
+      "profile_id": "ganondorf",
+      "speaker_status": "گانون‌دورف، استنباطی",
+      "speaker_evidence_fa": "نقشهٔ شکار زلدا و تصاحب دو فروغ دیگر؛ بافت معرفی دشمن. تمام توکن‌های منبع مستقلاً مقابله شد؛ نگاشت actor تأیید نشده.",
+      "applied_tone_fa": "custom_revised مصوب؛ سلطه‌جو و مطمئن، با طعنهٔ منبع و محاورهٔ کنترل‌شده.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7087",
+      "profile_id": "ganondorf",
+      "speaker_status": "گانون‌دورف، استنباطی",
+      "speaker_evidence_fa": "نقشهٔ شکار زلدا و تصاحب دو فروغ دیگر؛ بافت معرفی دشمن. تمام توکن‌های منبع مستقلاً مقابله شد؛ نگاشت actor تأیید نشده.",
+      "applied_tone_fa": "custom_revised مصوب؛ سلطه‌جو و مطمئن، با طعنهٔ منبع و محاورهٔ کنترل‌شده.",
+      "text_fragment_count": 9,
+      "status": "draft"
+    },
+    {
+      "id": "0x7088",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous؛ هویت فردی نامعلوم",
+      "speaker_evidence_fa": "شرح فرود قهرمان زمان؛ از متن تنها گوینده قطعی نیست. تمام توکن‌های منبع مستقلاً مقابله شد؛ نگاشت actor تأیید نشده.",
+      "applied_tone_fa": "روشن و رسمی ملایم طبق دستور عمومی.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7089",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ هویت فردی نامعلوم",
+      "speaker_evidence_fa": "گفتار شهر دربارهٔ سگ‌ها/چشمهٔ نزدیک کاخ؛ هویت فرد روشن نیست. تمام توکن‌های منبع مستقلاً مقابله شد؛ نگاشت actor تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم طبق پروندهٔ عمومی، بدون انتساب فردی.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x708A",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ هویت فردی نامعلوم",
+      "speaker_evidence_fa": "گفتار شهر دربارهٔ سگ‌ها/چشمهٔ نزدیک کاخ؛ هویت فرد روشن نیست. تمام توکن‌های منبع مستقلاً مقابله شد؛ نگاشت actor تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم طبق پروندهٔ عمومی، بدون انتساب فردی.",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x708B",
+      "profile_id": "sheik",
+      "speaker_status": "شیخ، استنباطی",
+      "speaker_evidence_fa": "معرفی خود و راهنمایی دربارهٔ معبدها، شمشیر و سفر در زمان؛ actor مستقلاً تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شد؛ نگاشت actor تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ باوقار، روشن و رازآلود متناسب با روایت.",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x708C",
+      "profile_id": "sheik",
+      "speaker_status": "شیخ، استنباطی",
+      "speaker_evidence_fa": "معرفی خود و راهنمایی دربارهٔ معبدها، شمشیر و سفر در زمان؛ actor مستقلاً تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شد؛ نگاشت actor تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ باوقار، روشن و رازآلود متناسب با روایت.",
+      "text_fragment_count": 8,
+      "status": "draft"
+    }
+  ],
+  "final_assistant_checks": {
+    "agent_review_sha256": "b079b6f682ec4bf53a9c4ba79c92fa20937620cf0b8127374a976a06f046b647",
+    "source_structure": "passed",
+    "fixed_digit_sequence": "passed; thousands separators normalized",
+    "word_lint": "passed",
+    "inline_word_boundaries": "passed",
+    "nonprose_ids": [],
+    "human_approved": false,
+    "font_fit": "not-run; no private/font.json",
+    "in_game": "not-run"
+  },
+  "notes_fa": [
+    "مبنای ثابت helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88؛ همهٔ منبع/قطعات/کنترل‌ها دیده و مقابله شد.",
+    "7078 شمشیر/ برین و707A دهکدهٔ/ کاکاریکو در دو قطعهٔ جدا با شکست خط حفظ شد؛ چسبندگی لفظی به کد رنگ حذف شد.",
+    "7077 و707C قوم/فرد شیخ از نام شیخ شخصیت با توجه به بافت جدا شد.",
+    "7084 تیر نورانی و708C دیباچهٔ نور و نوا طبق واژه‌نامه اصلاح شدند؛ فروغ‌های قدرت/بصیرت/شجاعت با سه فروغ یکی نشده‌اند.",
+    "قیمت ۱۰ و ترتیب بله/نه ثابت؛ هیچ نام/پروفایل استنباطی تأیید actor محسوب نمی‌شود. عرض، ROM و تأیید انسانی انجام نشده.",
+    "اعتبارسنجی مستقل ootfa.translation.validate_translation_segments با کاتالوگ و شمار قطعات گذشت؛ این پیش‌نویس به علت کاهش دامنهٔ نشست منتشر نشده است."
+  ]
+}
