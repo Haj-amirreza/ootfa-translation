@@ -1,0 +1,313 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/session5x-23-506a-508c.json",
+  "translation_sha256": "fd0ee116d4e48ffc0a3dd1f7c7a0c62d8ae37b3f43e9082071d3ff6d1931be66",
+  "scope_fa": "بازبینی و بازنویسی از پیش‌نویس قدیمی با مقابلهٔ تک‌تک پیام‌ها و کنترل‌ها با منبع؛ تعویض اصطلاح به‌تنهایی پذیرش نیست.",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x506A",
+      "profile_id": "carpenters",
+      "speaker_status": "نجار؛ استنباطی",
+      "speaker_evidence_fa": "از مضمون، خطاب و توالی همین دیالوگ‌ها استنباط شده؛ actor و هویت فردی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گلایه از کار، خودمانی و روشن",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x506C",
+      "profile_id": "kakariko-residents",
+      "speaker_status": "ambiguous؛ یکی از اهالی کاکاریکو",
+      "speaker_evidence_fa": "از مضمون، خطاب و توالی همین دیالوگ‌ها استنباط شده؛ actor و هویت فردی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گفت‌وگوی ساده و کمی محاوره‌ای؛ مطابق محتوا و بدون هویت‌سازی",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x506D",
+      "profile_id": "narration",
+      "speaker_status": "روایت سیستم",
+      "speaker_evidence_fa": "از مضمون، خطاب و توالی همین دیالوگ‌ها استنباط شده؛ actor و هویت فردی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "شرح خرید روشن؛ شناسهٔ فاقد نثر عیناً",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x506E",
+      "profile_id": "narration",
+      "speaker_status": "روایت سیستم",
+      "speaker_evidence_fa": "از مضمون، خطاب و توالی همین دیالوگ‌ها استنباط شده؛ actor و هویت فردی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "شرح خرید روشن؛ شناسهٔ فاقد نثر عیناً",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x506F",
+      "profile_id": "narration",
+      "speaker_status": "روایت سیستم",
+      "speaker_evidence_fa": "از مضمون، خطاب و توالی همین دیالوگ‌ها استنباط شده؛ actor و هویت فردی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "شرح خرید روشن؛ شناسهٔ فاقد نثر عیناً",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x5070",
+      "profile_id": "cucco-lady",
+      "speaker_status": "بانوی کوکوها؛ استنباطی",
+      "speaker_evidence_fa": "از مضمون، خطاب و توالی همین دیالوگ‌ها استنباط شده؛ actor و هویت فردی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "نگران و درخواست کمک؛ تعداد شش/پنج ثابت",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x5071",
+      "profile_id": "navi",
+      "speaker_status": "ناوی؛ استنباطی",
+      "speaker_evidence_fa": "از مضمون، خطاب و توالی همین دیالوگ‌ها استنباط شده؛ actor و هویت فردی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "هشدار خطر فوری، کوتاه و قاطع",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x5072",
+      "profile_id": "cucco-lady",
+      "speaker_status": "بانوی کوکوها؛ استنباطی",
+      "speaker_evidence_fa": "از مضمون، خطاب و توالی همین دیالوگ‌ها استنباط شده؛ actor و هویت فردی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "نگران و درخواست کمک؛ تعداد شش/پنج ثابت",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x5073",
+      "profile_id": "graveyard-boy",
+      "speaker_status": "پسر آرامستان؛ استنباطی",
+      "speaker_evidence_fa": "از مضمون، خطاب و توالی همین دیالوگ‌ها استنباط شده؛ actor و هویت فردی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "اعتراض کودکانه و مستقیم",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x5074",
+      "profile_id": "carpenters",
+      "speaker_status": "نجار؛ استنباطی",
+      "speaker_evidence_fa": "از مضمون، خطاب و توالی همین دیالوگ‌ها استنباط شده؛ actor و هویت فردی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گلایه از کار، خودمانی و روشن",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x5075",
+      "profile_id": "carpenters",
+      "speaker_status": "نجار؛ استنباطی",
+      "speaker_evidence_fa": "از مضمون، خطاب و توالی همین دیالوگ‌ها استنباط شده؛ actor و هویت فردی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گلایه از کار، خودمانی و روشن",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x5076",
+      "profile_id": "carpenters",
+      "speaker_status": "نجار؛ استنباطی",
+      "speaker_evidence_fa": "از مضمون، خطاب و توالی همین دیالوگ‌ها استنباط شده؛ actor و هویت فردی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گلایه از کار، خودمانی و روشن",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x5079",
+      "profile_id": "kakariko-residents",
+      "speaker_status": "ambiguous؛ یکی از اهالی کاکاریکو",
+      "speaker_evidence_fa": "از مضمون، خطاب و توالی همین دیالوگ‌ها استنباط شده؛ actor و هویت فردی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گفت‌وگوی ساده و کمی محاوره‌ای؛ مطابق محتوا و بدون هویت‌سازی",
+      "text_fragment_count": 8,
+      "status": "draft"
+    },
+    {
+      "id": "0x507A",
+      "profile_id": "kakariko-residents",
+      "speaker_status": "ambiguous؛ یکی از اهالی کاکاریکو",
+      "speaker_evidence_fa": "از مضمون، خطاب و توالی همین دیالوگ‌ها استنباط شده؛ actor و هویت فردی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گفت‌وگوی ساده و کمی محاوره‌ای؛ مطابق محتوا و بدون هویت‌سازی",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x507B",
+      "profile_id": "kakariko-residents",
+      "speaker_status": "ambiguous؛ یکی از اهالی کاکاریکو",
+      "speaker_evidence_fa": "از مضمون، خطاب و توالی همین دیالوگ‌ها استنباط شده؛ actor و هویت فردی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گفت‌وگوی ساده و کمی محاوره‌ای؛ مطابق محتوا و بدون هویت‌سازی",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x507C",
+      "profile_id": "kakariko-residents",
+      "speaker_status": "ambiguous؛ یکی از اهالی کاکاریکو",
+      "speaker_evidence_fa": "از مضمون، خطاب و توالی همین دیالوگ‌ها استنباط شده؛ actor و هویت فردی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گفت‌وگوی ساده و کمی محاوره‌ای؛ مطابق محتوا و بدون هویت‌سازی",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x507D",
+      "profile_id": "kakariko-residents",
+      "speaker_status": "ambiguous؛ یکی از اهالی کاکاریکو",
+      "speaker_evidence_fa": "از مضمون، خطاب و توالی همین دیالوگ‌ها استنباط شده؛ actor و هویت فردی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گفت‌وگوی ساده و کمی محاوره‌ای؛ مطابق محتوا و بدون هویت‌سازی",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x507E",
+      "profile_id": "kakariko-residents",
+      "speaker_status": "ambiguous؛ یکی از اهالی کاکاریکو",
+      "speaker_evidence_fa": "از مضمون، خطاب و توالی همین دیالوگ‌ها استنباط شده؛ actor و هویت فردی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گفت‌وگوی ساده و کمی محاوره‌ای؛ مطابق محتوا و بدون هویت‌سازی",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x507F",
+      "profile_id": "kakariko-residents",
+      "speaker_status": "ambiguous؛ یکی از اهالی کاکاریکو",
+      "speaker_evidence_fa": "از مضمون، خطاب و توالی همین دیالوگ‌ها استنباط شده؛ actor و هویت فردی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گفت‌وگوی ساده و کمی محاوره‌ای؛ مطابق محتوا و بدون هویت‌سازی",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x5080",
+      "profile_id": "kakariko-residents",
+      "speaker_status": "ambiguous؛ یکی از اهالی کاکاریکو",
+      "speaker_evidence_fa": "از مضمون، خطاب و توالی همین دیالوگ‌ها استنباط شده؛ actor و هویت فردی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گفت‌وگوی ساده و کمی محاوره‌ای؛ مطابق محتوا و بدون هویت‌سازی",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x5081",
+      "profile_id": "kakariko-residents",
+      "speaker_status": "ambiguous؛ یکی از اهالی کاکاریکو",
+      "speaker_evidence_fa": "از مضمون، خطاب و توالی همین دیالوگ‌ها استنباط شده؛ actor و هویت فردی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گفت‌وگوی ساده و کمی محاوره‌ای؛ مطابق محتوا و بدون هویت‌سازی",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x5082",
+      "profile_id": "kakariko-residents",
+      "speaker_status": "ambiguous؛ یکی از اهالی کاکاریکو",
+      "speaker_evidence_fa": "از مضمون، خطاب و توالی همین دیالوگ‌ها استنباط شده؛ actor و هویت فردی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گفت‌وگوی ساده و کمی محاوره‌ای؛ مطابق محتوا و بدون هویت‌سازی",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x5083",
+      "profile_id": "man-on-roof",
+      "speaker_status": "مرد بالای دهکده؛ استنباطی",
+      "speaker_evidence_fa": "از مضمون، خطاب و توالی همین دیالوگ‌ها استنباط شده؛ actor و هویت فردی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی و کمی خودنما",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x5084",
+      "profile_id": "man-on-roof",
+      "speaker_status": "مرد بالای دهکده؛ استنباطی",
+      "speaker_evidence_fa": "از مضمون، خطاب و توالی همین دیالوگ‌ها استنباط شده؛ actor و هویت فردی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی و کمی خودنما",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x5085",
+      "profile_id": "kakariko-residents",
+      "speaker_status": "ambiguous؛ یکی از اهالی کاکاریکو",
+      "speaker_evidence_fa": "از مضمون، خطاب و توالی همین دیالوگ‌ها استنباط شده؛ actor و هویت فردی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گفت‌وگوی ساده و کمی محاوره‌ای؛ مطابق محتوا و بدون هویت‌سازی",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x5086",
+      "profile_id": "kakariko-residents",
+      "speaker_status": "ambiguous؛ یکی از اهالی کاکاریکو",
+      "speaker_evidence_fa": "از مضمون، خطاب و توالی همین دیالوگ‌ها استنباط شده؛ actor و هویت فردی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گفت‌وگوی ساده و کمی محاوره‌ای؛ مطابق محتوا و بدون هویت‌سازی",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x5087",
+      "profile_id": "kakariko-residents",
+      "speaker_status": "ambiguous؛ یکی از اهالی کاکاریکو",
+      "speaker_evidence_fa": "از مضمون، خطاب و توالی همین دیالوگ‌ها استنباط شده؛ actor و هویت فردی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گفت‌وگوی ساده و کمی محاوره‌ای؛ مطابق محتوا و بدون هویت‌سازی",
+      "text_fragment_count": 12,
+      "status": "draft"
+    },
+    {
+      "id": "0x5088",
+      "profile_id": "kakariko-residents",
+      "speaker_status": "ambiguous؛ یکی از اهالی کاکاریکو",
+      "speaker_evidence_fa": "از مضمون، خطاب و توالی همین دیالوگ‌ها استنباط شده؛ actor و هویت فردی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گفت‌وگوی ساده و کمی محاوره‌ای؛ مطابق محتوا و بدون هویت‌سازی",
+      "text_fragment_count": 11,
+      "status": "draft"
+    },
+    {
+      "id": "0x5089",
+      "profile_id": "dancing-couple",
+      "speaker_status": "یکی از زوج رقصنده؛ استنباطی",
+      "speaker_evidence_fa": "از مضمون، خطاب و توالی همین دیالوگ‌ها استنباط شده؛ actor و هویت فردی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی و عاشقانه با اعتراض به مزاحمت",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x508A",
+      "profile_id": "dancing-couple",
+      "speaker_status": "یکی از زوج رقصنده؛ استنباطی",
+      "speaker_evidence_fa": "از مضمون، خطاب و توالی همین دیالوگ‌ها استنباط شده؛ actor و هویت فردی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی و عاشقانه با اعتراض به مزاحمت",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x508B",
+      "profile_id": "kakariko-residents",
+      "speaker_status": "ambiguous؛ یکی از اهالی کاکاریکو",
+      "speaker_evidence_fa": "از مضمون، خطاب و توالی همین دیالوگ‌ها استنباط شده؛ actor و هویت فردی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گفت‌وگوی ساده و کمی محاوره‌ای؛ مطابق محتوا و بدون هویت‌سازی",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x508C",
+      "profile_id": "kakariko-residents",
+      "speaker_status": "ambiguous؛ یکی از اهالی کاکاریکو",
+      "speaker_evidence_fa": "از مضمون، خطاب و توالی همین دیالوگ‌ها استنباط شده؛ actor و هویت فردی مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گفت‌وگوی ساده و کمی محاوره‌ای؛ مطابق محتوا و بدون هویت‌سازی",
+      "text_fragment_count": 4,
+      "status": "draft"
+    }
+  ],
+  "final_assistant_checks": {
+    "agent_review_sha256": "63a2d0fef1578c090bef154e834c6582e399112d2cc87bd8d2f3f4ba1f12a274",
+    "source_structure": "passed",
+    "fixed_digit_sequence": "passed",
+    "word_lint": "passed",
+    "inline_word_boundaries": "passed",
+    "nonprose_ids": [
+      "0x506F"
+    ],
+    "human_approved": false,
+    "font_fit": "not-run; no private/font.json",
+    "in_game": "not-run"
+  },
+  "notes_fa": []
+}
