@@ -1,0 +1,319 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/session5x-06-0402-0421.json",
+  "translation_sha256": "a03c7179d2963409e4c6753658da161d78344d937398b8a76101301a5e0746ec",
+  "scope_fa": "بازبینی و بازنویسی از پیش‌نویس قدیمی با مقابلهٔ تک‌تک پیام‌ها و کنترل‌ها با منبع؛ تعویض اصطلاح به‌تنهایی پذیرش نیست.",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x0402",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شایعهٔ سنگ نجواگر با الگوی تکرارشوندهٔ «می‌گویند»؛ گفت‌وگوی شخصیت نقل‌شده نیست.",
+      "applied_tone_fa": "روایت روشن، شایعه‌وار و ملایم؛ بدون نسبت‌دادن قطعیت به ادعاهای شایعه.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x0403",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شایعهٔ سنگ نجواگر با الگوی تکرارشوندهٔ «می‌گویند»؛ گفت‌وگوی شخصیت نقل‌شده نیست.",
+      "applied_tone_fa": "روایت روشن، شایعه‌وار و ملایم؛ بدون نسبت‌دادن قطعیت به ادعاهای شایعه.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0404",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شایعهٔ سنگ نجواگر با الگوی تکرارشوندهٔ «می‌گویند»؛ گفت‌وگوی شخصیت نقل‌شده نیست.",
+      "applied_tone_fa": "روایت روشن، شایعه‌وار و ملایم؛ بدون نسبت‌دادن قطعیت به ادعاهای شایعه.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x0405",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شایعهٔ سنگ نجواگر با الگوی تکرارشوندهٔ «می‌گویند»؛ گفت‌وگوی شخصیت نقل‌شده نیست.",
+      "applied_tone_fa": "روایت روشن، شایعه‌وار و ملایم؛ بدون نسبت‌دادن قطعیت به ادعاهای شایعه.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0406",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شایعهٔ سنگ نجواگر با الگوی تکرارشوندهٔ «می‌گویند»؛ گفت‌وگوی شخصیت نقل‌شده نیست.",
+      "applied_tone_fa": "روایت روشن، شایعه‌وار و ملایم؛ بدون نسبت‌دادن قطعیت به ادعاهای شایعه.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0407",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شایعهٔ سنگ نجواگر با الگوی تکرارشوندهٔ «می‌گویند»؛ گفت‌وگوی شخصیت نقل‌شده نیست.",
+      "applied_tone_fa": "روایت روشن، شایعه‌وار و ملایم؛ بدون نسبت‌دادن قطعیت به ادعاهای شایعه.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x0408",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شایعهٔ سنگ نجواگر با الگوی تکرارشوندهٔ «می‌گویند»؛ گفت‌وگوی شخصیت نقل‌شده نیست.",
+      "applied_tone_fa": "روایت روشن، شایعه‌وار و ملایم؛ بدون نسبت‌دادن قطعیت به ادعاهای شایعه.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x0409",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شایعهٔ سنگ نجواگر با الگوی تکرارشوندهٔ «می‌گویند»؛ گفت‌وگوی شخصیت نقل‌شده نیست.",
+      "applied_tone_fa": "روایت روشن، شایعه‌وار و ملایم؛ بدون نسبت‌دادن قطعیت به ادعاهای شایعه.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x040A",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شایعهٔ سنگ نجواگر با الگوی تکرارشوندهٔ «می‌گویند»؛ گفت‌وگوی شخصیت نقل‌شده نیست.",
+      "applied_tone_fa": "روایت روشن، شایعه‌وار و ملایم؛ بدون نسبت‌دادن قطعیت به ادعاهای شایعه.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x040B",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شایعهٔ سنگ نجواگر با الگوی تکرارشوندهٔ «می‌گویند»؛ گفت‌وگوی شخصیت نقل‌شده نیست.",
+      "applied_tone_fa": "روایت روشن، شایعه‌وار و ملایم؛ بدون نسبت‌دادن قطعیت به ادعاهای شایعه.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x040C",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شایعهٔ سنگ نجواگر با الگوی تکرارشوندهٔ «می‌گویند»؛ گفت‌وگوی شخصیت نقل‌شده نیست.",
+      "applied_tone_fa": "روایت روشن، شایعه‌وار و ملایم؛ بدون نسبت‌دادن قطعیت به ادعاهای شایعه.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x040D",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شایعهٔ سنگ نجواگر با الگوی تکرارشوندهٔ «می‌گویند»؛ گفت‌وگوی شخصیت نقل‌شده نیست.",
+      "applied_tone_fa": "روایت روشن، شایعه‌وار و ملایم؛ بدون نسبت‌دادن قطعیت به ادعاهای شایعه.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x040E",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شایعهٔ سنگ نجواگر با الگوی تکرارشوندهٔ «می‌گویند»؛ گفت‌وگوی شخصیت نقل‌شده نیست.",
+      "applied_tone_fa": "روایت روشن، شایعه‌وار و ملایم؛ بدون نسبت‌دادن قطعیت به ادعاهای شایعه.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x040F",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شایعهٔ سنگ نجواگر با الگوی تکرارشوندهٔ «می‌گویند»؛ گفت‌وگوی شخصیت نقل‌شده نیست.",
+      "applied_tone_fa": "روایت روشن، شایعه‌وار و ملایم؛ بدون نسبت‌دادن قطعیت به ادعاهای شایعه.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x0410",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شایعهٔ سنگ نجواگر با الگوی تکرارشوندهٔ «می‌گویند»؛ گفت‌وگوی شخصیت نقل‌شده نیست.",
+      "applied_tone_fa": "روایت روشن، شایعه‌وار و ملایم؛ بدون نسبت‌دادن قطعیت به ادعاهای شایعه.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0411",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شایعهٔ سنگ نجواگر با الگوی تکرارشوندهٔ «می‌گویند»؛ گفت‌وگوی شخصیت نقل‌شده نیست.",
+      "applied_tone_fa": "روایت روشن، شایعه‌وار و ملایم؛ بدون نسبت‌دادن قطعیت به ادعاهای شایعه.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0412",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شایعهٔ سنگ نجواگر با الگوی تکرارشوندهٔ «می‌گویند»؛ گفت‌وگوی شخصیت نقل‌شده نیست.",
+      "applied_tone_fa": "روایت روشن، شایعه‌وار و ملایم؛ بدون نسبت‌دادن قطعیت به ادعاهای شایعه.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x0413",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شایعهٔ سنگ نجواگر با الگوی تکرارشوندهٔ «می‌گویند»؛ گفت‌وگوی شخصیت نقل‌شده نیست.",
+      "applied_tone_fa": "روایت روشن، شایعه‌وار و ملایم؛ بدون نسبت‌دادن قطعیت به ادعاهای شایعه.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0414",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شایعهٔ سنگ نجواگر با الگوی تکرارشوندهٔ «می‌گویند»؛ گفت‌وگوی شخصیت نقل‌شده نیست.",
+      "applied_tone_fa": "روایت روشن، شایعه‌وار و ملایم؛ بدون نسبت‌دادن قطعیت به ادعاهای شایعه.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x0415",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شایعهٔ سنگ نجواگر با الگوی تکرارشوندهٔ «می‌گویند»؛ گفت‌وگوی شخصیت نقل‌شده نیست.",
+      "applied_tone_fa": "روایت روشن، شایعه‌وار و ملایم؛ بدون نسبت‌دادن قطعیت به ادعاهای شایعه.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0416",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شایعهٔ سنگ نجواگر با الگوی تکرارشوندهٔ «می‌گویند»؛ گفت‌وگوی شخصیت نقل‌شده نیست.",
+      "applied_tone_fa": "روایت روشن، شایعه‌وار و ملایم؛ بدون نسبت‌دادن قطعیت به ادعاهای شایعه.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0417",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شایعهٔ سنگ نجواگر با الگوی تکرارشوندهٔ «می‌گویند»؛ گفت‌وگوی شخصیت نقل‌شده نیست.",
+      "applied_tone_fa": "روایت روشن، شایعه‌وار و ملایم؛ بدون نسبت‌دادن قطعیت به ادعاهای شایعه.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x0418",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شایعهٔ سنگ نجواگر با الگوی تکرارشوندهٔ «می‌گویند»؛ گفت‌وگوی شخصیت نقل‌شده نیست.",
+      "applied_tone_fa": "روایت روشن، شایعه‌وار و ملایم؛ بدون نسبت‌دادن قطعیت به ادعاهای شایعه.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0419",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شایعهٔ سنگ نجواگر با الگوی تکرارشوندهٔ «می‌گویند»؛ گفت‌وگوی شخصیت نقل‌شده نیست.",
+      "applied_tone_fa": "روایت روشن، شایعه‌وار و ملایم؛ بدون نسبت‌دادن قطعیت به ادعاهای شایعه.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x041A",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شایعهٔ سنگ نجواگر با الگوی تکرارشوندهٔ «می‌گویند»؛ گفت‌وگوی شخصیت نقل‌شده نیست.",
+      "applied_tone_fa": "روایت روشن، شایعه‌وار و ملایم؛ بدون نسبت‌دادن قطعیت به ادعاهای شایعه.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x041B",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شایعهٔ سنگ نجواگر با الگوی تکرارشوندهٔ «می‌گویند»؛ گفت‌وگوی شخصیت نقل‌شده نیست.",
+      "applied_tone_fa": "روایت روشن، شایعه‌وار و ملایم؛ بدون نسبت‌دادن قطعیت به ادعاهای شایعه.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x041C",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شایعهٔ سنگ نجواگر با الگوی تکرارشوندهٔ «می‌گویند»؛ گفت‌وگوی شخصیت نقل‌شده نیست.",
+      "applied_tone_fa": "روایت روشن، شایعه‌وار و ملایم؛ بدون نسبت‌دادن قطعیت به ادعاهای شایعه.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x041D",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شایعهٔ سنگ نجواگر با الگوی تکرارشوندهٔ «می‌گویند»؛ گفت‌وگوی شخصیت نقل‌شده نیست.",
+      "applied_tone_fa": "روایت روشن، شایعه‌وار و ملایم؛ بدون نسبت‌دادن قطعیت به ادعاهای شایعه.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x041E",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شایعهٔ سنگ نجواگر با الگوی تکرارشوندهٔ «می‌گویند»؛ گفت‌وگوی شخصیت نقل‌شده نیست.",
+      "applied_tone_fa": "روایت روشن، شایعه‌وار و ملایم؛ بدون نسبت‌دادن قطعیت به ادعاهای شایعه.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x041F",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شایعهٔ سنگ نجواگر با الگوی تکرارشوندهٔ «می‌گویند»؛ گفت‌وگوی شخصیت نقل‌شده نیست.",
+      "applied_tone_fa": "روایت روشن، شایعه‌وار و ملایم؛ بدون نسبت‌دادن قطعیت به ادعاهای شایعه.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x0420",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شایعهٔ سنگ نجواگر با الگوی تکرارشوندهٔ «می‌گویند»؛ گفت‌وگوی شخصیت نقل‌شده نیست.",
+      "applied_tone_fa": "روایت روشن، شایعه‌وار و ملایم؛ بدون نسبت‌دادن قطعیت به ادعاهای شایعه.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0421",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "جای‌نگهدار شناسه‌ای منبع؛ بدون نثر و عیناً حفظ شد.",
+      "applied_tone_fa": "فاقد نثر؛ بدون بازنویسی.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    }
+  ],
+  "validation": {
+    "catalog_and_independent_validator": "passed",
+    "fixed_digit_sequences_preserved": true,
+    "nonprose_ids_unchanged": [
+      "0x0421"
+    ],
+    "assistant_source_review": true,
+    "human_approved": false,
+    "font_fit": "not-run; private/font.json absent",
+    "in_game": "not-run",
+    "reused_old_draft_as_review_input": true,
+    "review_notes_fa": [
+      "تمام ۳۲ پیام و قطعات منبع مقابله شد؛ 0421 کد شناسه‌ای بدون نثر عیناً ماند.",
+      "040E Market=بازار در بازار پایتخت هایرول موقت است؛ مصوبهٔ تازه نیست.",
+      "شاهزاده/شیکا/حکیم/کوکیری/اسکالتولا و مکان‌های قدیمی به شاهدخت/قوم شیخ/فرزانه/بیشه‌زادان/تارتن و نام‌های مصوب اصلاح شد.",
+      "041D non-fairy folk به پری‌تباران برگردانده شد؛ با لقب اختصاصی مالون یا نام بیشه‌زادان اشتباه نشد.",
+      "مدی‌گورون آوانویسی موقت پرونده است. شمار ۱۰۰ و همهٔ کنترل‌ها ثابت‌اند؛ فونت/اجرا/تأیید انسانی انجام نشده."
+    ]
+  },
+  "policy_file_hashes": {}
+}
