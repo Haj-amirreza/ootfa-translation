@@ -1,0 +1,316 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/session5x-17-405a-4079.json",
+  "translation_sha256": "514f2ccf093e9bd5b733ebe44333f5dfc7e7dc01d21954d93ef119ad38514594",
+  "scope_fa": "بازبینی و بازنویسی از پیش‌نویس قدیمی با مقابلهٔ تک‌تک پیام‌ها و کنترل‌ها با منبع؛ تعویض اصطلاح به‌تنهایی پذیرش نیست.",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x405A",
+      "profile_id": "zora-diving-instructor",
+      "speaker_status": "مسئول شیرجهٔ زورا (استنباطی)",
+      "speaker_evidence_fa": "دعوت به بازی آبشار و جمع‌کردن روپی؛ انتساب از بافت، نه actor تأییدشده.",
+      "applied_tone_fa": "شاد، کوتاه و تشویق‌کننده با محاورهٔ ملایم.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x405B",
+      "profile_id": "zora-diving-instructor",
+      "speaker_status": "مسئول شیرجهٔ زورا (استنباطی)",
+      "speaker_evidence_fa": "دعوت به بازی آبشار و جمع‌کردن روپی؛ انتساب از بافت، نه actor تأییدشده.",
+      "applied_tone_fa": "شاد، کوتاه و تشویق‌کننده با محاورهٔ ملایم.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x405C",
+      "profile_id": "zora-diving-instructor",
+      "speaker_status": "مسئول شیرجهٔ زورا (استنباطی)",
+      "speaker_evidence_fa": "دعوت به بازی آبشار و جمع‌کردن روپی؛ انتساب از بافت، نه actor تأییدشده.",
+      "applied_tone_fa": "شاد، کوتاه و تشویق‌کننده با محاورهٔ ملایم.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x405D",
+      "profile_id": "zora-diving-instructor",
+      "speaker_status": "مسئول شیرجهٔ زورا (استنباطی)",
+      "speaker_evidence_fa": "دعوت به بازی آبشار و جمع‌کردن روپی؛ انتساب از بافت، نه actor تأییدشده.",
+      "applied_tone_fa": "شاد، کوتاه و تشویق‌کننده با محاورهٔ ملایم.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x405E",
+      "profile_id": "bean-seller",
+      "speaker_status": "فروشندهٔ لوبیا (استنباط از متن)",
+      "speaker_evidence_fa": "تکرار جویدن، عرضهٔ لوبیا و افزایش قیمت در متن؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، کاسبانه و کمی بامزه؛ جزئیات قیمت و فروش دقیق.",
+      "text_fragment_count": 10,
+      "status": "draft"
+    },
+    {
+      "id": "0x405F",
+      "profile_id": "bean-seller",
+      "speaker_status": "فروشندهٔ لوبیا (استنباط از متن)",
+      "speaker_evidence_fa": "تکرار جویدن، عرضهٔ لوبیا و افزایش قیمت در متن؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، کاسبانه و کمی بامزه؛ جزئیات قیمت و فروش دقیق.",
+      "text_fragment_count": 10,
+      "status": "draft"
+    },
+    {
+      "id": "0x4060",
+      "profile_id": "bean-seller",
+      "speaker_status": "فروشندهٔ لوبیا (استنباط از متن)",
+      "speaker_evidence_fa": "تکرار جویدن، عرضهٔ لوبیا و افزایش قیمت در متن؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، کاسبانه و کمی بامزه؛ جزئیات قیمت و فروش دقیق.",
+      "text_fragment_count": 11,
+      "status": "draft"
+    },
+    {
+      "id": "0x4061",
+      "profile_id": "bean-seller",
+      "speaker_status": "فروشندهٔ لوبیا (استنباط از متن)",
+      "speaker_evidence_fa": "تکرار جویدن، عرضهٔ لوبیا و افزایش قیمت در متن؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، کاسبانه و کمی بامزه؛ جزئیات قیمت و فروش دقیق.",
+      "text_fragment_count": 9,
+      "status": "draft"
+    },
+    {
+      "id": "0x4062",
+      "profile_id": "bean-seller",
+      "speaker_status": "فروشندهٔ لوبیا (استنباط از متن)",
+      "speaker_evidence_fa": "تکرار جویدن، عرضهٔ لوبیا و افزایش قیمت در متن؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، کاسبانه و کمی بامزه؛ جزئیات قیمت و فروش دقیق.",
+      "text_fragment_count": 11,
+      "status": "draft"
+    },
+    {
+      "id": "0x4063",
+      "profile_id": "bean-seller",
+      "speaker_status": "فروشندهٔ لوبیا (استنباط از متن)",
+      "speaker_evidence_fa": "تکرار جویدن، عرضهٔ لوبیا و افزایش قیمت در متن؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، کاسبانه و کمی بامزه؛ جزئیات قیمت و فروش دقیق.",
+      "text_fragment_count": 10,
+      "status": "draft"
+    },
+    {
+      "id": "0x4064",
+      "profile_id": "bean-seller",
+      "speaker_status": "فروشندهٔ لوبیا (استنباط از متن)",
+      "speaker_evidence_fa": "تکرار جویدن، عرضهٔ لوبیا و افزایش قیمت در متن؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، کاسبانه و کمی بامزه؛ جزئیات قیمت و فروش دقیق.",
+      "text_fragment_count": 10,
+      "status": "draft"
+    },
+    {
+      "id": "0x4065",
+      "profile_id": "bean-seller",
+      "speaker_status": "فروشندهٔ لوبیا (استنباط از متن)",
+      "speaker_evidence_fa": "تکرار جویدن، عرضهٔ لوبیا و افزایش قیمت در متن؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، کاسبانه و کمی بامزه؛ جزئیات قیمت و فروش دقیق.",
+      "text_fragment_count": 10,
+      "status": "draft"
+    },
+    {
+      "id": "0x4066",
+      "profile_id": "bean-seller",
+      "speaker_status": "فروشندهٔ لوبیا (استنباط از متن)",
+      "speaker_evidence_fa": "تکرار جویدن، عرضهٔ لوبیا و افزایش قیمت در متن؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، کاسبانه و کمی بامزه؛ جزئیات قیمت و فروش دقیق.",
+      "text_fragment_count": 11,
+      "status": "draft"
+    },
+    {
+      "id": "0x4067",
+      "profile_id": "bean-seller",
+      "speaker_status": "فروشندهٔ لوبیا (استنباط از متن)",
+      "speaker_evidence_fa": "تکرار جویدن، عرضهٔ لوبیا و افزایش قیمت در متن؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، کاسبانه و کمی بامزه؛ جزئیات قیمت و فروش دقیق.",
+      "text_fragment_count": 10,
+      "status": "draft"
+    },
+    {
+      "id": "0x4068",
+      "profile_id": "bean-seller",
+      "speaker_status": "فروشندهٔ لوبیا (استنباط از متن)",
+      "speaker_evidence_fa": "تکرار جویدن، عرضهٔ لوبیا و افزایش قیمت در متن؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، کاسبانه و کمی بامزه؛ جزئیات قیمت و فروش دقیق.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x4069",
+      "profile_id": "bean-seller",
+      "speaker_status": "فروشندهٔ لوبیا (استنباط از متن)",
+      "speaker_evidence_fa": "تکرار جویدن، عرضهٔ لوبیا و افزایش قیمت در متن؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، کاسبانه و کمی بامزه؛ جزئیات قیمت و فروش دقیق.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x406A",
+      "profile_id": "bean-seller",
+      "speaker_status": "فروشندهٔ لوبیا (استنباط از متن)",
+      "speaker_evidence_fa": "تکرار جویدن، عرضهٔ لوبیا و افزایش قیمت در متن؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، کاسبانه و کمی بامزه؛ جزئیات قیمت و فروش دقیق.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x406B",
+      "profile_id": "bean-seller",
+      "speaker_status": "فروشندهٔ لوبیا (استنباط از متن)",
+      "speaker_evidence_fa": "تکرار جویدن، عرضهٔ لوبیا و افزایش قیمت در متن؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، کاسبانه و کمی بامزه؛ جزئیات قیمت و فروش دقیق.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x406C",
+      "profile_id": "bean-seller",
+      "speaker_status": "فروشندهٔ لوبیا (استنباط از متن)",
+      "speaker_evidence_fa": "تکرار جویدن، عرضهٔ لوبیا و افزایش قیمت در متن؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودمانی، کاسبانه و کمی بامزه؛ جزئیات قیمت و فروش دقیق.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x406D",
+      "profile_id": "lake-scientist",
+      "speaker_status": "پژوهشگر دریاچه (استنباطی)",
+      "speaker_evidence_fa": "سنجش عمق شیرجه و اشاره به کف استخر آزمایشگاه؛ انتساب بافتی.",
+      "applied_tone_fa": "دقیق و خودمانی، با تشویق متناسب با عمق.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x406E",
+      "profile_id": "lake-scientist",
+      "speaker_status": "پژوهشگر دریاچه (استنباطی)",
+      "speaker_evidence_fa": "سنجش عمق شیرجه و اشاره به کف استخر آزمایشگاه؛ انتساب بافتی.",
+      "applied_tone_fa": "دقیق و خودمانی، با تشویق متناسب با عمق.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x406F",
+      "profile_id": "lake-scientist",
+      "speaker_status": "پژوهشگر دریاچه (استنباطی)",
+      "speaker_evidence_fa": "سنجش عمق شیرجه و اشاره به کف استخر آزمایشگاه؛ انتساب بافتی.",
+      "applied_tone_fa": "دقیق و خودمانی، با تشویق متناسب با عمق.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x4070",
+      "profile_id": "lake-scientist",
+      "speaker_status": "پژوهشگر دریاچه (استنباطی)",
+      "speaker_evidence_fa": "سنجش عمق شیرجه و اشاره به کف استخر آزمایشگاه؛ انتساب بافتی.",
+      "applied_tone_fa": "دقیق و خودمانی، با تشویق متناسب با عمق.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x4071",
+      "profile_id": "lake-scientist",
+      "speaker_status": "پژوهشگر دریاچه (استنباطی)",
+      "speaker_evidence_fa": "سنجش عمق شیرجه و اشاره به کف استخر آزمایشگاه؛ انتساب بافتی.",
+      "applied_tone_fa": "دقیق و خودمانی، با تشویق متناسب با عمق.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x4072",
+      "profile_id": "lake-scientist",
+      "speaker_status": "پژوهشگر دریاچه (استنباطی)",
+      "speaker_evidence_fa": "سنجش عمق شیرجه و اشاره به کف استخر آزمایشگاه؛ انتساب بافتی.",
+      "applied_tone_fa": "دقیق و خودمانی، با تشویق متناسب با عمق.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x4073",
+      "profile_id": "lake-scientist",
+      "speaker_status": "پژوهشگر دریاچه (استنباطی)",
+      "speaker_evidence_fa": "سنجش عمق شیرجه و اشاره به کف استخر آزمایشگاه؛ انتساب بافتی.",
+      "applied_tone_fa": "دقیق و خودمانی، با تشویق متناسب با عمق.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x4074",
+      "profile_id": "lake-scientist",
+      "speaker_status": "پژوهشگر دریاچه (استنباطی)",
+      "speaker_evidence_fa": "رسیدن به کف و پاداش شیرجهٔ آزمایشگاه؛ انتساب بافتی.",
+      "applied_tone_fa": "متعجب و تشویق‌کننده.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x4075",
+      "profile_id": "lake-scientist",
+      "speaker_status": "پژوهشگر دریاچه (استنباطی)",
+      "speaker_evidence_fa": "ادامهٔ سنجش عمق و اشارهٔ صریح به Lake Hylia.",
+      "applied_tone_fa": "خودمانی و مشوق.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x4076",
+      "profile_id": "pierre",
+      "speaker_status": "پی‌یر (معرفی صریح/ادامهٔ بافت)",
+      "speaker_evidence_fa": "نام Pierre در 4076 صریح است؛ پیام‌های پسین واکنش مترسک به موسیقی‌اند.",
+      "applied_tone_fa": "سرزنده، موسیقی‌دوست و خودمانی؛ بدون افزودن قوس داستانی.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x4077",
+      "profile_id": "pierre",
+      "speaker_status": "پی‌یر (معرفی صریح/ادامهٔ بافت)",
+      "speaker_evidence_fa": "نام Pierre در 4076 صریح است؛ پیام‌های پسین واکنش مترسک به موسیقی‌اند.",
+      "applied_tone_fa": "سرزنده، موسیقی‌دوست و خودمانی؛ بدون افزودن قوس داستانی.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x4078",
+      "profile_id": "pierre",
+      "speaker_status": "پی‌یر (معرفی صریح/ادامهٔ بافت)",
+      "speaker_evidence_fa": "نام Pierre در 4076 صریح است؛ پیام‌های پسین واکنش مترسک به موسیقی‌اند.",
+      "applied_tone_fa": "سرزنده، موسیقی‌دوست و خودمانی؛ بدون افزودن قوس داستانی.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x4079",
+      "profile_id": "pierre",
+      "speaker_status": "پی‌یر (معرفی صریح/ادامهٔ بافت)",
+      "speaker_evidence_fa": "نام Pierre در 4076 صریح است؛ پیام‌های پسین واکنش مترسک به موسیقی‌اند.",
+      "applied_tone_fa": "سرزنده، موسیقی‌دوست و خودمانی؛ بدون افزودن قوس داستانی.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    }
+  ],
+  "final_assistant_checks": {
+    "agent_review_sha256": "f702ffe33c9897bcfab6d4fade51a703776cae94569ca4bcbc1dc8656a9ed808",
+    "source_structure": "passed",
+    "fixed_digit_sequence": "passed",
+    "word_lint": "passed",
+    "inline_word_boundaries": "passed",
+    "nonprose_ids": [],
+    "human_approved": false,
+    "font_fit": "not-run; no private/font.json",
+    "in_game": "not-run"
+  },
+  "notes_fa": [
+    "مرجع ثابت cb61ded3cafe9784c5122bc0a3f21c37a42ecf88؛ پروفایل‌های bean-seller، lake-scientist، pierre و zora-diving-instructor خوانده شدند؛ همگی الگوی عمومی و فاقد تصویب مستقل‌اند.",
+    "همهٔ ۳۲ پیام با متن کامل و مرز کنترل/رنگ/گزینه مقابله و بازنویسی شدند؛ قیمت‌های ۱۰ تا ۱۰۰ و عمق‌های ۱ تا ۷ ثابت ماندند.",
+    "Magic Beans نام توصیفی لوبیای جادویی است؛ پی‌یر آوانویسی موقت است. انتساب مربی/پژوهشگر بافتی است.",
+    "فونت حاضر نیست؛ سنجش عرض، اجرای بازی و تأیید انسانی انجام نشده است."
+  ]
+}
