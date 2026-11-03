@@ -1,0 +1,320 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/session5x-24-508d-601c.json",
+  "translation_sha256": "4f54270401c6d15c98ab8e41ba57b8725a790dd101c5c6a9e89bafa3cc2e5bd6",
+  "scope_fa": "بازبینی و بازنویسی از پیش‌نویس قدیمی با مقابلهٔ تک‌تک پیام‌ها و کنترل‌ها با منبع؛ تعویض اصطلاح به‌تنهایی پذیرش نیست.",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x508D",
+      "profile_id": "mamamu-yan",
+      "speaker_status": "بانوی سگ‌دوست",
+      "speaker_evidence_fa": "نام ریچارد و دلبستگی به توله‌سگ؛ انتساب بافتی.",
+      "applied_tone_fa": "دلبسته و کمی نمایشی، محاوره‌ای ملایم.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x508E",
+      "profile_id": "guru-guru",
+      "speaker_status": "مرد آسیاب",
+      "speaker_evidence_fa": "توفان و اعتراض به نواختن دوبارهٔ اوکارینا؛ انتساب بافتی.",
+      "applied_tone_fa": "عصبانی و غرغرو، با حفظ خشم و تکرار منبع.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x508F",
+      "profile_id": "narration",
+      "speaker_status": "راوی سیستم",
+      "speaker_evidence_fa": "پیام گرفتن شبح بزرگ؛ خطاب آموزشی سیستم.",
+      "applied_tone_fa": "روایت روشن و کمی محاوره‌ای.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x6000",
+      "profile_id": "gerudo-guards",
+      "speaker_status": "نگهبان گرودو",
+      "speaker_evidence_fa": "بافت نگهبانی، دژ و مقررات گرودو؛ انتساب از متن، بدون تأیید مستقل بازیگر.",
+      "applied_tone_fa": "محکم و روشن با محاورهٔ ملایم؛ متناسب با فرمان یا راهنمایی.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x6001",
+      "profile_id": "gerudo-guards",
+      "speaker_status": "نگهبان گرودو",
+      "speaker_evidence_fa": "بافت نگهبانی، دژ و مقررات گرودو؛ انتساب از متن، بدون تأیید مستقل بازیگر.",
+      "applied_tone_fa": "محکم و روشن با محاورهٔ ملایم؛ متناسب با فرمان یا راهنمایی.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x6002",
+      "profile_id": "gerudo-guards",
+      "speaker_status": "نگهبان گرودو",
+      "speaker_evidence_fa": "بافت نگهبانی، دژ و مقررات گرودو؛ انتساب از متن، بدون تأیید مستقل بازیگر.",
+      "applied_tone_fa": "محکم و روشن با محاورهٔ ملایم؛ متناسب با فرمان یا راهنمایی.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x6003",
+      "profile_id": "gerudo-guards",
+      "speaker_status": "نگهبان گرودو",
+      "speaker_evidence_fa": "بافت نگهبانی، دژ و مقررات گرودو؛ انتساب از متن، بدون تأیید مستقل بازیگر.",
+      "applied_tone_fa": "محکم و روشن با محاورهٔ ملایم؛ متناسب با فرمان یا راهنمایی.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x6004",
+      "profile_id": "gerudo-guards",
+      "speaker_status": "نگهبان گرودو",
+      "speaker_evidence_fa": "بافت نگهبانی، دژ و مقررات گرودو؛ انتساب از متن، بدون تأیید مستقل بازیگر.",
+      "applied_tone_fa": "محکم و روشن با محاورهٔ ملایم؛ متناسب با فرمان یا راهنمایی.",
+      "text_fragment_count": 25,
+      "status": "draft"
+    },
+    {
+      "id": "0x6005",
+      "profile_id": "gerudo-guards",
+      "speaker_status": "نگهبان گرودو",
+      "speaker_evidence_fa": "بافت نگهبانی، دژ و مقررات گرودو؛ انتساب از متن، بدون تأیید مستقل بازیگر.",
+      "applied_tone_fa": "محکم و روشن با محاورهٔ ملایم؛ متناسب با فرمان یا راهنمایی.",
+      "text_fragment_count": 9,
+      "status": "draft"
+    },
+    {
+      "id": "0x6006",
+      "profile_id": "gerudo-guards",
+      "speaker_status": "نگهبان گرودو",
+      "speaker_evidence_fa": "بافت نگهبانی، دژ و مقررات گرودو؛ انتساب از متن، بدون تأیید مستقل بازیگر.",
+      "applied_tone_fa": "محکم و روشن با محاورهٔ ملایم؛ متناسب با فرمان یا راهنمایی.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x6007",
+      "profile_id": "carpenters",
+      "speaker_status": "نجار زندانی",
+      "speaker_evidence_fa": "خودمعرفی شغلی و اشاره به همکاران زندانی در منبع.",
+      "applied_tone_fa": "امیدوار و سپاسگزار، سپس هشدار فوری و مکث‌های هراس.",
+      "text_fragment_count": 19,
+      "status": "draft"
+    },
+    {
+      "id": "0x6008",
+      "profile_id": "narration",
+      "speaker_status": "کتیبهٔ ورودی",
+      "speaker_evidence_fa": "عنوان ورودی بدون گویندهٔ انسانی در متن.",
+      "applied_tone_fa": "برچسب کوتاه و روشن.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x6009",
+      "profile_id": "narration",
+      "speaker_status": "کتیبهٔ ورودی",
+      "speaker_evidence_fa": "عنوان ورودی بدون گویندهٔ انسانی در متن.",
+      "applied_tone_fa": "برچسب کوتاه و روشن.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x600A",
+      "profile_id": "narration",
+      "speaker_status": "کتیبهٔ ورودی",
+      "speaker_evidence_fa": "عنوان ورودی بدون گویندهٔ انسانی در متن.",
+      "applied_tone_fa": "برچسب کوتاه و روشن.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x600B",
+      "profile_id": "ambiguous",
+      "speaker_status": "راهنمای شبح‌وار؛ انتساب بافتی",
+      "speaker_evidence_fa": "راهنمای برهوت از رفت و برگشت می‌گوید؛ پروندهٔ مستقل ندارد.",
+      "applied_tone_fa": "راهنمایی بازیگوش و آهنگین در حد معنای منبع.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x600C",
+      "profile_id": "sheik",
+      "speaker_status": "شیخ",
+      "speaker_evidence_fa": "استعارهٔ رود زمان و آموزش مرثیهٔ روح؛ انتساب بافتی.",
+      "applied_tone_fa": "طبق انتخاب مصوب D؛ شاعرانه، رازآلود و روشن، بدون افزودن شکوه به restore.",
+      "text_fragment_count": 17,
+      "status": "draft"
+    },
+    {
+      "id": "0x600D",
+      "profile_id": "gerudo-archery",
+      "speaker_status": "مسئول تیراندازی سوارهٔ گرودو",
+      "speaker_evidence_fa": "خودمعرفی مربی و هزینهٔ تیراندازی سواره در متن.",
+      "applied_tone_fa": "رقابت‌جو و روشن؛ هزینه و گزینه‌ها دقیق.",
+      "text_fragment_count": 10,
+      "status": "draft"
+    },
+    {
+      "id": "0x600E",
+      "profile_id": "gerudo-archery",
+      "speaker_status": "مسئول تیراندازی سوارهٔ گرودو",
+      "speaker_evidence_fa": "بافت پیوستهٔ رقابت و اسب‌سواری؛ انتساب بافتی.",
+      "applied_tone_fa": "رقابت‌جو، صریح و کمی محاوره‌ای.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x600F",
+      "profile_id": "gerudo-archery",
+      "speaker_status": "مسئول تیراندازی سوارهٔ گرودو",
+      "speaker_evidence_fa": "بافت پیوستهٔ رقابت و اسب‌سواری؛ انتساب بافتی.",
+      "applied_tone_fa": "رقابت‌جو، صریح و کمی محاوره‌ای.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x6010",
+      "profile_id": "gerudo-archery",
+      "speaker_status": "مسئول تیراندازی سوارهٔ گرودو",
+      "speaker_evidence_fa": "بافت پیوستهٔ رقابت و اسب‌سواری؛ انتساب بافتی.",
+      "applied_tone_fa": "رقابت‌جو، صریح و کمی محاوره‌ای.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x6011",
+      "profile_id": "gerudo-archery",
+      "speaker_status": "مسئول تیراندازی سوارهٔ گرودو",
+      "speaker_evidence_fa": "بافت پیوستهٔ رقابت و اسب‌سواری؛ انتساب بافتی.",
+      "applied_tone_fa": "رقابت‌جو، صریح و کمی محاوره‌ای.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x6012",
+      "profile_id": "gerudo-archery",
+      "speaker_status": "مسئول تیراندازی سوارهٔ گرودو",
+      "speaker_evidence_fa": "بافت پیوستهٔ رقابت و اسب‌سواری؛ انتساب بافتی.",
+      "applied_tone_fa": "رقابت‌جو، صریح و کمی محاوره‌ای.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x6013",
+      "profile_id": "gerudo-guards",
+      "speaker_status": "نگهبان گرودو",
+      "speaker_evidence_fa": "بافت نگهبانی، دژ و مقررات گرودو؛ انتساب از متن، بدون تأیید مستقل بازیگر.",
+      "applied_tone_fa": "محکم و روشن با محاورهٔ ملایم؛ متناسب با فرمان یا راهنمایی.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x6014",
+      "profile_id": "gerudo-guards",
+      "speaker_status": "نگهبان گرودو",
+      "speaker_evidence_fa": "بافت نگهبانی، دژ و مقررات گرودو؛ انتساب از متن، بدون تأیید مستقل بازیگر.",
+      "applied_tone_fa": "محکم و روشن با محاورهٔ ملایم؛ متناسب با فرمان یا راهنمایی.",
+      "text_fragment_count": 8,
+      "status": "draft"
+    },
+    {
+      "id": "0x6015",
+      "profile_id": "gerudo-guards",
+      "speaker_status": "نگهبان گرودو",
+      "speaker_evidence_fa": "بافت نگهبانی، دژ و مقررات گرودو؛ انتساب از متن، بدون تأیید مستقل بازیگر.",
+      "applied_tone_fa": "محکم و روشن با محاورهٔ ملایم؛ متناسب با فرمان یا راهنمایی.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x6016",
+      "profile_id": "gerudo-guards",
+      "speaker_status": "نگهبان گرودو",
+      "speaker_evidence_fa": "بافت نگهبانی، دژ و مقررات گرودو؛ انتساب از متن، بدون تأیید مستقل بازیگر.",
+      "applied_tone_fa": "محکم و روشن با محاورهٔ ملایم؛ متناسب با فرمان یا راهنمایی.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x6017",
+      "profile_id": "gerudo-guards",
+      "speaker_status": "نگهبان گرودو",
+      "speaker_evidence_fa": "بافت نگهبانی، دژ و مقررات گرودو؛ انتساب از متن، بدون تأیید مستقل بازیگر.",
+      "applied_tone_fa": "محکم و روشن با محاورهٔ ملایم؛ متناسب با فرمان یا راهنمایی.",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x6018",
+      "profile_id": "gerudo-guards",
+      "speaker_status": "نگهبان گرودو",
+      "speaker_evidence_fa": "بافت نگهبانی، دژ و مقررات گرودو؛ انتساب از متن، بدون تأیید مستقل بازیگر.",
+      "applied_tone_fa": "محکم و روشن با محاورهٔ ملایم؛ متناسب با فرمان یا راهنمایی.",
+      "text_fragment_count": 18,
+      "status": "draft"
+    },
+    {
+      "id": "0x6019",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "گوینده از خود این پیام/کاتالوگ قطعی نیست؛ حدس صحنه تأیید نشده.",
+      "applied_tone_fa": "کنجکاو و کمی شوخ با محاورهٔ ملایم.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x601A",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "پاسخ پیوسته به 6019؛ هویت قطعی از متن مشخص نیست.",
+      "applied_tone_fa": "خودمانی و تشویق‌کننده.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x601B",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "تشکر و دادن پاداش بدون هویت صریح؛ نیازمند تأیید بازیگر.",
+      "applied_tone_fa": "سپاسگزار و خودمانی.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x601C",
+      "profile_id": "narration",
+      "speaker_status": "جای‌نگهدار شناسه",
+      "speaker_evidence_fa": "منبع فقط 601C است؛ عیناً حفظ شد.",
+      "applied_tone_fa": "فاقد نثر؛ بدون ترجمه.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    }
+  ],
+  "final_assistant_checks": {
+    "agent_review_sha256": "50c4948f1a7bb7947db2e439b5bdf2c3e4de4d7cb37ac82134aa4e68ef117198",
+    "source_structure": "passed",
+    "fixed_digit_sequence": "passed",
+    "word_lint": "passed",
+    "inline_word_boundaries": "passed",
+    "nonprose_ids": [
+      "0x601C"
+    ],
+    "human_approved": false,
+    "font_fit": "not-run; no private/font.json",
+    "in_game": "not-run"
+  },
+  "notes_fa": [
+    "هر ۳۲ پیام و تمام قطعه‌ها با منبع/کنترل‌ها مقابله شد؛ 601C فاقد نثر و عیناً حفظ است.",
+    "King of the Gerudo Thieves در 6004 با تعبیر توصیفی موقت آمده؛ عنوان مصوب تازه ساخته نشد.",
+    "Ghost Shop، River of Sand و Phantom Guide نام‌گذاری توصیفی و غیرمصوب‌اند؛ هویت 6019–601B نیازمند تأیید صحنه است.",
+    "پروفایل‌های عمومی نگهبان/مربی/نجار/بانوی سگ‌دوست/مرد آسیاب تأیید موردی ندارند؛ شیخ انتخاب D مصوب است.",
+    "فونت خصوصی غایب؛ سنجش عرض، اجرای بازی و تأیید انسانی انجام نشد.",
+    "QA مستقل: همهٔ پیام‌ها با منبع/کنترل‌ها بازخوانی شد؛ fine work در 6004، فاصله‌های دور و بر در 6007 و روانی فرمان 600B اصلاح شد. پروفایل‌های عمومی تأیید فردی ندارند؛ نگاشت actor مستقلاً آزموده نشده."
+  ]
+}
