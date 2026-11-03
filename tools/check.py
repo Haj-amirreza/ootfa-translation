@@ -23,7 +23,10 @@ BANNED = {
     "طوفان": "توفان", "آواز": "نوا", "رائورو": "رائورا", "کائپورا": "کپورا گبورا",
     "پری بزرگ": "پری بانو", "سنگ سخنگو": "سنگ نجواگر", "قلعه گانون": "دژ گانون",
 }
-TERM_RE = re.compile("|".join(map(re.escape, sorted(BANNED, key=len, reverse=True))))
+# A forbidden term must start as a word: «سپری بزرگ» contains the characters
+# «پری بزرگ» but refers to a large shield, not a Great Fairy. Leave the right
+# edge open so inflections such as «روپیه‌ای» are still reported.
+TERM_RE = re.compile(r"(?<![\w\u200c])(?:" + "|".join(map(re.escape, sorted(BANNED, key=len, reverse=True))) + ")")
 
 
 def load_batches():
