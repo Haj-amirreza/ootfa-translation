@@ -1,0 +1,324 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/session3x-08-0144-0163.json",
+  "translation_sha256": "dfb81102d1439b125f66621f77b7a39692a4563c7ab7c7a6abcff66cce6351d7",
+  "scope_fa": "بازبینی و بازنویسی از پیش‌نویس قدیمی با مقابلهٔ تک‌تک پیام‌ها و کنترل‌ها با منبع؛ تعویض اصطلاح به‌تنهایی پذیرش نیست.",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x0144",
+      "profile_id": "navi",
+      "speaker_status": "inferred_quest_hint",
+      "speaker_evidence_fa": "راهنمای وضعیت داستان و اشاره به همراهی؛ actor بررسی نشده.",
+      "applied_tone_fa": "ناوی D: خودمانی و مراقب، در درخواست نجات جدی؛ حدس‌ها قطعی نشده‌اند.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0145",
+      "profile_id": "navi",
+      "speaker_status": "inferred_quest_hint",
+      "speaker_evidence_fa": "راهنمای وضعیت داستان و اشاره به همراهی؛ actor بررسی نشده.",
+      "applied_tone_fa": "ناوی D: خودمانی و مراقب، در درخواست نجات جدی؛ حدس‌ها قطعی نشده‌اند.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x0146",
+      "profile_id": "navi",
+      "speaker_status": "inferred_quest_hint",
+      "speaker_evidence_fa": "راهنمای وضعیت داستان و اشاره به همراهی؛ actor بررسی نشده.",
+      "applied_tone_fa": "ناوی D: خودمانی و مراقب، در درخواست نجات جدی؛ حدس‌ها قطعی نشده‌اند.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x0147",
+      "profile_id": "navi",
+      "speaker_status": "inferred_quest_hint",
+      "speaker_evidence_fa": "راهنمای وضعیت داستان و اشاره به همراهی؛ actor بررسی نشده.",
+      "applied_tone_fa": "ناوی D: خودمانی و مراقب، در درخواست نجات جدی؛ حدس‌ها قطعی نشده‌اند.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x0148",
+      "profile_id": "navi",
+      "speaker_status": "inferred_quest_hint",
+      "speaker_evidence_fa": "راهنمای وضعیت داستان و اشاره به همراهی؛ actor بررسی نشده.",
+      "applied_tone_fa": "ناوی D: خودمانی و مراقب، در درخواست نجات جدی؛ حدس‌ها قطعی نشده‌اند.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x0149",
+      "profile_id": "navi",
+      "speaker_status": "inferred_quest_hint",
+      "speaker_evidence_fa": "راهنمای وضعیت داستان و اشاره به همراهی؛ actor بررسی نشده.",
+      "applied_tone_fa": "ناوی D: خودمانی و مراقب، در درخواست نجات جدی؛ حدس‌ها قطعی نشده‌اند.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x014A",
+      "profile_id": "navi",
+      "speaker_status": "inferred_quest_hint",
+      "speaker_evidence_fa": "راهنمای وضعیت داستان و اشاره به همراهی؛ actor بررسی نشده.",
+      "applied_tone_fa": "ناوی D: خودمانی و مراقب، در درخواست نجات جدی؛ حدس‌ها قطعی نشده‌اند.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x014B",
+      "profile_id": "navi",
+      "speaker_status": "inferred_quest_hint",
+      "speaker_evidence_fa": "راهنمای وضعیت داستان و اشاره به همراهی؛ actor بررسی نشده.",
+      "applied_tone_fa": "ناوی D: خودمانی و مراقب، در درخواست نجات جدی؛ حدس‌ها قطعی نشده‌اند.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x014C",
+      "profile_id": "navi",
+      "speaker_status": "inferred_quest_hint",
+      "speaker_evidence_fa": "راهنمای وضعیت داستان و اشاره به همراهی؛ actor بررسی نشده.",
+      "applied_tone_fa": "ناوی D: خودمانی و مراقب، در درخواست نجات جدی؛ حدس‌ها قطعی نشده‌اند.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x014D",
+      "profile_id": "navi",
+      "speaker_status": "inferred_quest_hint",
+      "speaker_evidence_fa": "راهنمای وضعیت داستان و اشاره به همراهی؛ actor بررسی نشده.",
+      "applied_tone_fa": "ناوی D: خودمانی و مراقب، در درخواست نجات جدی؛ حدس‌ها قطعی نشده‌اند.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x014E",
+      "profile_id": "navi",
+      "speaker_status": "inferred_quest_hint",
+      "speaker_evidence_fa": "راهنمای وضعیت داستان و اشاره به همراهی؛ actor بررسی نشده.",
+      "applied_tone_fa": "ناوی D: خودمانی و مراقب، در درخواست نجات جدی؛ حدس‌ها قطعی نشده‌اند.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x014F",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "تنها شناسه است و عیناً حفظ شد.",
+      "applied_tone_fa": "فاقد نثر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x0150",
+      "profile_id": "navi",
+      "speaker_status": "inferred_quest_hint",
+      "speaker_evidence_fa": "راهنمای وضعیت داستان و اشاره به همراهی؛ actor بررسی نشده.",
+      "applied_tone_fa": "ناوی D: خودمانی و مراقب، در درخواست نجات جدی؛ حدس‌ها قطعی نشده‌اند.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x0151",
+      "profile_id": "navi",
+      "speaker_status": "inferred_quest_hint",
+      "speaker_evidence_fa": "راهنمای وضعیت داستان و اشاره به همراهی؛ actor بررسی نشده.",
+      "applied_tone_fa": "ناوی D: خودمانی و مراقب، در درخواست نجات جدی؛ حدس‌ها قطعی نشده‌اند.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x0152",
+      "profile_id": "navi",
+      "speaker_status": "inferred_quest_hint",
+      "speaker_evidence_fa": "راهنمای وضعیت داستان و اشاره به همراهی؛ actor بررسی نشده.",
+      "applied_tone_fa": "ناوی D: خودمانی و مراقب، در درخواست نجات جدی؛ حدس‌ها قطعی نشده‌اند.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0153",
+      "profile_id": "navi",
+      "speaker_status": "inferred_quest_hint",
+      "speaker_evidence_fa": "راهنمای وضعیت داستان و اشاره به همراهی؛ actor بررسی نشده.",
+      "applied_tone_fa": "ناوی D: خودمانی و مراقب، در درخواست نجات جدی؛ حدس‌ها قطعی نشده‌اند.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x0154",
+      "profile_id": "navi",
+      "speaker_status": "inferred_quest_hint",
+      "speaker_evidence_fa": "راهنمای وضعیت داستان و اشاره به همراهی؛ actor بررسی نشده.",
+      "applied_tone_fa": "ناوی D: خودمانی و مراقب، در درخواست نجات جدی؛ حدس‌ها قطعی نشده‌اند.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x0155",
+      "profile_id": "navi",
+      "speaker_status": "inferred_quest_hint",
+      "speaker_evidence_fa": "راهنمای وضعیت داستان و اشاره به همراهی؛ actor بررسی نشده.",
+      "applied_tone_fa": "ناوی D: خودمانی و مراقب، در درخواست نجات جدی؛ حدس‌ها قطعی نشده‌اند.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x0156",
+      "profile_id": "navi",
+      "speaker_status": "inferred_quest_hint",
+      "speaker_evidence_fa": "راهنمای وضعیت داستان و اشاره به همراهی؛ actor بررسی نشده.",
+      "applied_tone_fa": "ناوی D: خودمانی و مراقب، در درخواست نجات جدی؛ حدس‌ها قطعی نشده‌اند.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x0157",
+      "profile_id": "navi",
+      "speaker_status": "inferred_quest_hint",
+      "speaker_evidence_fa": "راهنمای وضعیت داستان و اشاره به همراهی؛ actor بررسی نشده.",
+      "applied_tone_fa": "ناوی D: خودمانی و مراقب، در درخواست نجات جدی؛ حدس‌ها قطعی نشده‌اند.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x0158",
+      "profile_id": "navi",
+      "speaker_status": "inferred_quest_hint",
+      "speaker_evidence_fa": "راهنمای وضعیت داستان و اشاره به همراهی؛ actor بررسی نشده.",
+      "applied_tone_fa": "ناوی D: خودمانی و مراقب، در درخواست نجات جدی؛ حدس‌ها قطعی نشده‌اند.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x0159",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "تنها شناسه است و عیناً حفظ شد.",
+      "applied_tone_fa": "فاقد نثر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x015A",
+      "profile_id": "navi",
+      "speaker_status": "inferred_quest_hint",
+      "speaker_evidence_fa": "راهنمای وضعیت داستان و اشاره به همراهی؛ actor بررسی نشده.",
+      "applied_tone_fa": "ناوی D: خودمانی و مراقب، در درخواست نجات جدی؛ حدس‌ها قطعی نشده‌اند.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x015B",
+      "profile_id": "navi",
+      "speaker_status": "inferred_quest_hint",
+      "speaker_evidence_fa": "راهنمای وضعیت داستان و اشاره به همراهی؛ actor بررسی نشده.",
+      "applied_tone_fa": "ناوی D: خودمانی و مراقب، در درخواست نجات جدی؛ حدس‌ها قطعی نشده‌اند.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x015C",
+      "profile_id": "navi",
+      "speaker_status": "inferred_quest_hint",
+      "speaker_evidence_fa": "راهنمای وضعیت داستان و اشاره به همراهی؛ actor بررسی نشده.",
+      "applied_tone_fa": "ناوی D: خودمانی و مراقب، در درخواست نجات جدی؛ حدس‌ها قطعی نشده‌اند.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x015D",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "تنها شناسه است و عیناً حفظ شد.",
+      "applied_tone_fa": "فاقد نثر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x015E",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "تنها شناسه است و عیناً حفظ شد.",
+      "applied_tone_fa": "فاقد نثر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x015F",
+      "profile_id": "navi",
+      "speaker_status": "inferred_quest_hint",
+      "speaker_evidence_fa": "راهنمای وضعیت داستان و اشاره به همراهی؛ actor بررسی نشده.",
+      "applied_tone_fa": "ناوی D: خودمانی و مراقب، در درخواست نجات جدی؛ حدس‌ها قطعی نشده‌اند.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x0160",
+      "profile_id": "saria",
+      "speaker_status": "inferred_ocarina_call",
+      "speaker_evidence_fa": "متن تماس ساریا؛ دارونیا، دوست/نوا و خاطرهٔ درخت از بافت رابطهٔ ساریا استنباط می‌شود.",
+      "applied_tone_fa": "ساریا D: صمیمی و طبیعی، نه لحن فرزانهٔ سالخورده.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x0161",
+      "profile_id": "saria",
+      "speaker_status": "inferred_ocarina_call",
+      "speaker_evidence_fa": "متن تماس ساریا؛ دارونیا، دوست/نوا و خاطرهٔ درخت از بافت رابطهٔ ساریا استنباط می‌شود.",
+      "applied_tone_fa": "ساریا D: صمیمی و طبیعی، نه لحن فرزانهٔ سالخورده.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x0162",
+      "profile_id": "saria",
+      "speaker_status": "inferred_ocarina_call",
+      "speaker_evidence_fa": "متن تماس ساریا؛ دارونیا، دوست/نوا و خاطرهٔ درخت از بافت رابطهٔ ساریا استنباط می‌شود.",
+      "applied_tone_fa": "ساریا D: صمیمی و طبیعی، نه لحن فرزانهٔ سالخورده.",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x0163",
+      "profile_id": "saria",
+      "speaker_status": "inferred_ocarina_call",
+      "speaker_evidence_fa": "متن تماس ساریا؛ دارونیا، دوست/نوا و خاطرهٔ درخت از بافت رابطهٔ ساریا استنباط می‌شود.",
+      "applied_tone_fa": "ساریا D: صمیمی و طبیعی، نه لحن فرزانهٔ سالخورده.",
+      "text_fragment_count": 11,
+      "status": "draft"
+    }
+  ],
+  "validation": {
+    "catalog_and_independent_validator": "passed",
+    "fixed_digit_sequences_preserved": true,
+    "nonprose_ids_unchanged": [
+      "0x014F",
+      "0x0159",
+      "0x015D",
+      "0x015E"
+    ],
+    "assistant_source_review": true,
+    "human_approved": false,
+    "font_fit": "not-run; private/font.json absent",
+    "in_game": "not-run",
+    "reused_old_draft_as_review_input": true,
+    "review_notes_fa": [
+      "هر۳۲شناسه با منبع خوانده شد؛ غیرنثرها بدونافزوده ماندند.",
+      "شیخ/فرزانگان/شاهدخت ونام معبدها/شهرها/گوهرروحانی مطابق مصوبه‌اند؛ رودخانهٔ زورا توصیفی است.",
+      "در0147 فعل از «راه را باز کنیم» به «وارد شویم» مطابق اصل برگشت؛ راهنمای حل جدید افزوده نشد.",
+      "اسم دارونیا فقط آقای دارونیا است؛ عنوان رهبریِ باز واژه‌نامه قطعی ساخته نشد."
+    ]
+  },
+  "policy_file_hashes": {
+    "navi": "0de32a3ef29a8acbeb5e644ce9f469dba5505257bb7cb21f00477f911c1e532f",
+    "saria": "c09d3bdbaf5fb0471d22df19d7dfddf80d94321caaa31cf32cea96391b86b0a7"
+  }
+}
