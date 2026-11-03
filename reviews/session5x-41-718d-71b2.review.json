@@ -1,0 +1,364 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/session5x-41-718d-71b2.json",
+  "translation_sha256": "fac904b1979d96fcbfbc13f42d994bc09669c01bd53d56a72155eabb3e4212e7",
+  "scope_fa": "",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x718D",
+      "profile_id": "king-zora",
+      "speaker_status": "پادشاه زورا (بافتی)",
+      "speaker_evidence_fa": "خاطرهٔ دوست کودکی، گورون کوه‌پیکر، و واکنش‌های نقاب قرینهٔ پادشاه زورا؛ actor مستقلاً آزموده نشده.",
+      "applied_tone_fa": "D مصوب؛ آرام و باوقار، خاطره‌گو و در اعتراض جدی.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x718E",
+      "profile_id": "king-zora",
+      "speaker_status": "پادشاه زورا (بافتی)",
+      "speaker_evidence_fa": "خاطرهٔ دوست کودکی، گورون کوه‌پیکر، و واکنش‌های نقاب قرینهٔ پادشاه زورا؛ actor مستقلاً آزموده نشده.",
+      "applied_tone_fa": "D مصوب؛ آرام و باوقار، خاطره‌گو و در اعتراض جدی.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x718F",
+      "profile_id": "king-zora",
+      "speaker_status": "پادشاه زورا (بافتی)",
+      "speaker_evidence_fa": "خاطرهٔ دوست کودکی، گورون کوه‌پیکر، و واکنش‌های نقاب قرینهٔ پادشاه زورا؛ actor مستقلاً آزموده نشده.",
+      "applied_tone_fa": "D مصوب؛ آرام و باوقار، خاطره‌گو و در اعتراض جدی.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x7190",
+      "profile_id": "ruto",
+      "speaker_status": "روتو",
+      "speaker_evidence_fa": "پیشنهاد ازدواج و زورا شدن قرینهٔ روتو؛ باقی واکنش‌ها از همین گروه متن، actor آزموده نشده.",
+      "applied_tone_fa": "A مصوب؛ شاهانه و صریح، هیجان ازدواج فقط مطابق منبع.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x7191",
+      "profile_id": "ruto",
+      "speaker_status": "روتو",
+      "speaker_evidence_fa": "پیشنهاد ازدواج و زورا شدن قرینهٔ روتو؛ باقی واکنش‌ها از همین گروه متن، actor آزموده نشده.",
+      "applied_tone_fa": "A مصوب؛ شاهانه و صریح، هیجان ازدواج فقط مطابق منبع.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x7192",
+      "profile_id": "ruto",
+      "speaker_status": "روتو",
+      "speaker_evidence_fa": "پیشنهاد ازدواج و زورا شدن قرینهٔ روتو؛ باقی واکنش‌ها از همین گروه متن، actor آزموده نشده.",
+      "applied_tone_fa": "A مصوب؛ شاهانه و صریح، هیجان ازدواج فقط مطابق منبع.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x7193",
+      "profile_id": "ruto",
+      "speaker_status": "روتو",
+      "speaker_evidence_fa": "پیشنهاد ازدواج و زورا شدن قرینهٔ روتو؛ باقی واکنش‌ها از همین گروه متن، actor آزموده نشده.",
+      "applied_tone_fa": "A مصوب؛ شاهانه و صریح، هیجان ازدواج فقط مطابق منبع.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x7194",
+      "profile_id": "goron-villagers",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "خوردن سنگ سبز قرینهٔ گورون‌هاست؛ هویت فردی در متن مشخص نیست و actor آزموده نشده.",
+      "applied_tone_fa": "الگوی عمومی غیرمصوب فردی؛ خودمانی و صریح، شوخی غذایی مطابق منبع.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7195",
+      "profile_id": "goron-villagers",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "خوردن سنگ سبز قرینهٔ گورون‌هاست؛ هویت فردی در متن مشخص نیست و actor آزموده نشده.",
+      "applied_tone_fa": "الگوی عمومی غیرمصوب فردی؛ خودمانی و صریح، شوخی غذایی مطابق منبع.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x7196",
+      "profile_id": "goron-villagers",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "خوردن سنگ سبز قرینهٔ گورون‌هاست؛ هویت فردی در متن مشخص نیست و actor آزموده نشده.",
+      "applied_tone_fa": "الگوی عمومی غیرمصوب فردی؛ خودمانی و صریح، شوخی غذایی مطابق منبع.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x7197",
+      "profile_id": "goron-villagers",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "خوردن سنگ سبز قرینهٔ گورون‌هاست؛ هویت فردی در متن مشخص نیست و actor آزموده نشده.",
+      "applied_tone_fa": "الگوی عمومی غیرمصوب فردی؛ خودمانی و صریح، شوخی غذایی مطابق منبع.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x7198",
+      "profile_id": "darunia",
+      "speaker_status": "دارونیا (احتمالی)",
+      "speaker_evidence_fa": "تندی با بچه و نفرت از گرودو در گروه واکنش‌های دارونیا محتمل است؛ متن کوتاه به‌تنهایی هویت را ثابت نمی‌کند.",
+      "applied_tone_fa": "D مصوب؛ کم‌حوصله و قاطع، شدت خشم فقط به اندازهٔ منبع.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x7199",
+      "profile_id": "darunia",
+      "speaker_status": "دارونیا (احتمالی)",
+      "speaker_evidence_fa": "تندی با بچه و نفرت از گرودو در گروه واکنش‌های دارونیا محتمل است؛ متن کوتاه به‌تنهایی هویت را ثابت نمی‌کند.",
+      "applied_tone_fa": "D مصوب؛ کم‌حوصله و قاطع، شدت خشم فقط به اندازهٔ منبع.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x719A",
+      "profile_id": "darunia",
+      "speaker_status": "دارونیا (احتمالی)",
+      "speaker_evidence_fa": "تندی با بچه و نفرت از گرودو در گروه واکنش‌های دارونیا محتمل است؛ متن کوتاه به‌تنهایی هویت را ثابت نمی‌کند.",
+      "applied_tone_fa": "D مصوب؛ کم‌حوصله و قاطع، شدت خشم فقط به اندازهٔ منبع.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x719B",
+      "profile_id": "darunia",
+      "speaker_status": "دارونیا (احتمالی)",
+      "speaker_evidence_fa": "تندی با بچه و نفرت از گرودو در گروه واکنش‌های دارونیا محتمل است؛ متن کوتاه به‌تنهایی هویت را ثابت نمی‌کند.",
+      "applied_tone_fa": "D مصوب؛ کم‌حوصله و قاطع، شدت خشم فقط به اندازهٔ منبع.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x719C",
+      "profile_id": "gerudo-guards",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "اشاره به حضور بچه در اینجا و فریب‌نخوردن جمع، قرینهٔ نگهبان گرودو؛ هویت فردی/actor آزموده نشده.",
+      "applied_tone_fa": "الگوی عمومی غیرمصوب فردی؛ کوتاه، آمرانه و شکاک، خنده در جای خود.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x719D",
+      "profile_id": "gerudo-guards",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "اشاره به حضور بچه در اینجا و فریب‌نخوردن جمع، قرینهٔ نگهبان گرودو؛ هویت فردی/actor آزموده نشده.",
+      "applied_tone_fa": "الگوی عمومی غیرمصوب فردی؛ کوتاه، آمرانه و شکاک، خنده در جای خود.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x719E",
+      "profile_id": "gerudo-guards",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "اشاره به حضور بچه در اینجا و فریب‌نخوردن جمع، قرینهٔ نگهبان گرودو؛ هویت فردی/actor آزموده نشده.",
+      "applied_tone_fa": "الگوی عمومی غیرمصوب فردی؛ کوتاه، آمرانه و شکاک، خنده در جای خود.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x719F",
+      "profile_id": "gerudo-guards",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "اشاره به حضور بچه در اینجا و فریب‌نخوردن جمع، قرینهٔ نگهبان گرودو؛ هویت فردی/actor آزموده نشده.",
+      "applied_tone_fa": "الگوی عمومی غیرمصوب فردی؛ کوتاه، آمرانه و شکاک، خنده در جای خود.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x71A0",
+      "profile_id": "nabooru",
+      "speaker_status": "نابورو (احتمالی)",
+      "speaker_evidence_fa": "خطاب بچه و تحسین جرئت و شباهت نقاب به گوینده، در گروه واکنش‌های نابورو محتمل است؛ actor تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ جسور و کمی شوخ، بدون افزودن داستان.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x71A1",
+      "profile_id": "nabooru",
+      "speaker_status": "نابورو (احتمالی)",
+      "speaker_evidence_fa": "خطاب بچه و تحسین جرئت و شباهت نقاب به گوینده، در گروه واکنش‌های نابورو محتمل است؛ actor تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ جسور و کمی شوخ، بدون افزودن داستان.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x71A2",
+      "profile_id": "nabooru",
+      "speaker_status": "نابورو (احتمالی)",
+      "speaker_evidence_fa": "خطاب بچه و تحسین جرئت و شباهت نقاب به گوینده، در گروه واکنش‌های نابورو محتمل است؛ actor تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ جسور و کمی شوخ، بدون افزودن داستان.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x71A3",
+      "profile_id": "nabooru",
+      "speaker_status": "نابورو (احتمالی)",
+      "speaker_evidence_fa": "خطاب بچه و تحسین جرئت و شباهت نقاب به گوینده، در گروه واکنش‌های نابورو محتمل است؛ actor تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ جسور و کمی شوخ، بدون افزودن داستان.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x71A4",
+      "profile_id": "running-man",
+      "speaker_status": "مرد دونده (بافتی)",
+      "speaker_evidence_fa": "انتظار گوش دراز و اشاره به شب قرینهٔ مرد دونده/زنجیرهٔ نقاب خرگوش؛ actor آزموده نشده.",
+      "applied_tone_fa": "الگوی عمومی غیرمصوب فردی؛ خودمانی و واکنشی، کنجکاوی دربارهٔ نقاب.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x71A5",
+      "profile_id": "running-man",
+      "speaker_status": "مرد دونده (بافتی)",
+      "speaker_evidence_fa": "انتظار گوش دراز و اشاره به شب قرینهٔ مرد دونده/زنجیرهٔ نقاب خرگوش؛ actor آزموده نشده.",
+      "applied_tone_fa": "الگوی عمومی غیرمصوب فردی؛ خودمانی و واکنشی، کنجکاوی دربارهٔ نقاب.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x71A6",
+      "profile_id": "running-man",
+      "speaker_status": "مرد دونده (بافتی)",
+      "speaker_evidence_fa": "انتظار گوش دراز و اشاره به شب قرینهٔ مرد دونده/زنجیرهٔ نقاب خرگوش؛ actor آزموده نشده.",
+      "applied_tone_fa": "الگوی عمومی غیرمصوب فردی؛ خودمانی و واکنشی، کنجکاوی دربارهٔ نقاب.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x71A7",
+      "profile_id": "running-man",
+      "speaker_status": "مرد دونده (بافتی)",
+      "speaker_evidence_fa": "انتظار گوش دراز و اشاره به شب قرینهٔ مرد دونده/زنجیرهٔ نقاب خرگوش؛ actor آزموده نشده.",
+      "applied_tone_fa": "الگوی عمومی غیرمصوب فردی؛ خودمانی و واکنشی، کنجکاوی دربارهٔ نقاب.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x71A8",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدا",
+      "speaker_evidence_fa": "خطر فروریختن برج، خروج و کمک‌خواهی در فرار نهایی قرینهٔ زلدا؛ انتساب بافتی و بدون آزمون actor.",
+      "applied_tone_fa": "D مصوب؛ زلدای بزرگسال در خطر کوتاه، روشن و قدردان.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x71A9",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدا",
+      "speaker_evidence_fa": "خطر فروریختن برج، خروج و کمک‌خواهی در فرار نهایی قرینهٔ زلدا؛ انتساب بافتی و بدون آزمون actor.",
+      "applied_tone_fa": "D مصوب؛ زلدای بزرگسال در خطر کوتاه، روشن و قدردان.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x71AA",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدا",
+      "speaker_evidence_fa": "خطر فروریختن برج، خروج و کمک‌خواهی در فرار نهایی قرینهٔ زلدا؛ انتساب بافتی و بدون آزمون actor.",
+      "applied_tone_fa": "D مصوب؛ زلدای بزرگسال در خطر کوتاه، روشن و قدردان.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x71AB",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدا",
+      "speaker_evidence_fa": "خطر فروریختن برج، خروج و کمک‌خواهی در فرار نهایی قرینهٔ زلدا؛ انتساب بافتی و بدون آزمون actor.",
+      "applied_tone_fa": "D مصوب؛ زلدای بزرگسال در خطر کوتاه، روشن و قدردان.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x71AC",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدا",
+      "speaker_evidence_fa": "خطر فروریختن برج، خروج و کمک‌خواهی در فرار نهایی قرینهٔ زلدا؛ انتساب بافتی و بدون آزمون actor.",
+      "applied_tone_fa": "D مصوب؛ زلدای بزرگسال در خطر کوتاه، روشن و قدردان.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x71AD",
+      "profile_id": "shooting-gallery-owner",
+      "speaker_status": "صاحب تیراندازی (بافتی)",
+      "speaker_evidence_fa": "پیام‌های نتیجهٔ بازی و تلاش مجدد رایگان قرینهٔ مسئول تیراندازی؛ actor آزموده نشده.",
+      "applied_tone_fa": "الگوی عمومی غیرمصوب فردی؛ مجری تشویق‌کننده، فرصت مجدد دقیقاً یک بار رایگان.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x71AE",
+      "profile_id": "shooting-gallery-owner",
+      "speaker_status": "صاحب تیراندازی (بافتی)",
+      "speaker_evidence_fa": "پیام‌های نتیجهٔ بازی و تلاش مجدد رایگان قرینهٔ مسئول تیراندازی؛ actor آزموده نشده.",
+      "applied_tone_fa": "الگوی عمومی غیرمصوب فردی؛ مجری تشویق‌کننده، فرصت مجدد دقیقاً یک بار رایگان.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x71AF",
+      "profile_id": "shooting-gallery-owner",
+      "speaker_status": "صاحب تیراندازی (بافتی)",
+      "speaker_evidence_fa": "پیام‌های نتیجهٔ بازی و تلاش مجدد رایگان قرینهٔ مسئول تیراندازی؛ actor آزموده نشده.",
+      "applied_tone_fa": "الگوی عمومی غیرمصوب فردی؛ مجری تشویق‌کننده، فرصت مجدد دقیقاً یک بار رایگان.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x71B0",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "اطلاع شکست مأموریت تحویل به علت فاسدشدن شیء؛ فرمان EVENT و متن عمومی، گفتار شخصیت مشخص ندارد.",
+      "applied_tone_fa": "اعلان سیستم روشن و خنثی، بدون افزودن نام شیء یا مهلت.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x71B2",
+      "profile_id": "bazaar-owner",
+      "speaker_status": "فروشندهٔ تجهیزات (بافتی)",
+      "speaker_evidence_fa": "ارجاع نگهبانِ دروازهٔ کوهستان مرگ و وعدهٔ معاملهٔ خوب با فروشندهٔ تجهیزات سازگار است؛ actor آزموده نشده.",
+      "applied_tone_fa": "الگوی عمومی غیرمصوب فردی؛ کاسب صمیمی، وعدهٔ معاملهٔ خوب بدون رقم تخفیف ساختگی.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    }
+  ],
+  "final_assistant_checks": {
+    "agent_review_sha256": "043527087e4c8843576c4c3d2eab0a70d9ea823df0b647a5b9377425e1b5b108",
+    "source_structure": "passed",
+    "fixed_digit_sequence": "passed",
+    "word_lint": "passed",
+    "inline_word_boundaries": "passed",
+    "nonprose_ids": [],
+    "human_approved": false,
+    "font_fit": "not-run; no private/font.json",
+    "in_game": "not-run"
+  },
+  "notes_fa": [
+    "تمام ۳۷ پیام و قطعه‌ها با متن و کنترل‌ها مقابله و بازنویسی شد.",
+    "Biggoron به گورون کوه‌پیکر و Death Mountain به کوهستان مرگ مطابق مدخل مصوب برگردانده شد.",
+    "7197 شوخی خوراک سنگ سبز را حفظ می‌کند؛ 719E تهدید idiom را به دنبال دردسر بودن برگرداند، کتک یا عمل تازه افزوده نشد.",
+    "71AE دقیقاً یک بار دیگر رایگان است؛ 71B0 نام شیء و زمان زنده ساخته نشد؛ 71B2 good deal لزوماً تخفیف عددی نیست.",
+    "Bazaar هنوز موضوع باز است؛ تنها profile انگلیسی از مرجع به کار رفت و عنوان فارسی فروشنده توصیفی است.",
+    "گویندهٔ واکنش‌های نقاب از بافت استنباط شده، به‌ویژه دارونیا/نگهبان/نابورو نیازمند تأیید actor در بازی‌اند.",
+    "فونت غایب؛ عرض، اجرای بازی و تأیید انسانی آزموده نشده؛ همه draft هستند."
+  ]
+}

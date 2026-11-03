@@ -6,8 +6,8 @@
   "reduced_goal_ids": 864,
   "original_remaining": 1317,
   "published_new_ids": 288,
-  "published_coverage": 1661,
-  "remaining_active_ids": 453,
+  "published_coverage": 1698,
+  "remaining_active_ids": 416,
   "ready_for_root_review_ids": 736,
   "unreviewed_seed_ids": 192,
   "not_started_ids": 101,
@@ -1444,7 +1444,10 @@
         "0x71B0",
         "0x71B2"
       ],
-      "status": "not_started"
+      "status": "accepted_into_active_draft",
+      "active_file": "translations/session5x-41-718d-71b2.json",
+      "active_sha256": "fac904b1979d96fcbfbc13f42d994bc09669c01bd53d56a72155eabb3e4212e7",
+      "human_approved": false
     }
   ],
   "latest_instruction": "Resume with maximum3agents, complete remaining bank."
