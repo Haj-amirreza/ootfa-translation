@@ -1,0 +1,339 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/session5x-01-0194-0201.json",
+  "translation_sha256": "7d82e7817528ddd54d3ed000610e87d8f828bc036aa92c3fdfd6b8ae1a76265f",
+  "scope_fa": "بازبینی و بازنویسی از پیش‌نویس قدیمی با مقابلهٔ تک‌تک پیام‌ها و کنترل‌ها با منبع؛ تعویض اصطلاح به‌تنهایی پذیرش نیست.",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x0194",
+      "profile_id": "navi",
+      "speaker_status": "inferred_companion_hint",
+      "speaker_evidence_fa": "اشارهٔ محیطی/NAME و خانوادهٔ راهنما؛ actor مستقلاً بررسی نشده.",
+      "applied_tone_fa": "ناوی D: روشن و خودمانی؛ هشدار ریزش سقف/گرداب فوری و جدی.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x0195",
+      "profile_id": "navi",
+      "speaker_status": "inferred_companion_hint",
+      "speaker_evidence_fa": "اشارهٔ محیطی/NAME و خانوادهٔ راهنما؛ actor مستقلاً بررسی نشده.",
+      "applied_tone_fa": "ناوی D: روشن و خودمانی؛ هشدار ریزش سقف/گرداب فوری و جدی.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0196",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع صرفاً کد دارد؛ عیناً حفظ شد.",
+      "applied_tone_fa": "فاقد نثر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x0197",
+      "profile_id": "navi",
+      "speaker_status": "inferred_companion_hint",
+      "speaker_evidence_fa": "اشارهٔ محیطی/NAME و خانوادهٔ راهنما؛ actor مستقلاً بررسی نشده.",
+      "applied_tone_fa": "ناوی D: روشن و خودمانی؛ هشدار ریزش سقف/گرداب فوری و جدی.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0198",
+      "profile_id": "navi",
+      "speaker_status": "inferred_companion_hint",
+      "speaker_evidence_fa": "اشارهٔ محیطی/NAME و خانوادهٔ راهنما؛ actor مستقلاً بررسی نشده.",
+      "applied_tone_fa": "ناوی D: روشن و خودمانی؛ هشدار ریزش سقف/گرداب فوری و جدی.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x0199",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع صرفاً کد دارد؛ عیناً حفظ شد.",
+      "applied_tone_fa": "فاقد نثر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x019A",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع صرفاً کد دارد؛ عیناً حفظ شد.",
+      "applied_tone_fa": "فاقد نثر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x019B",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع صرفاً کد دارد؛ عیناً حفظ شد.",
+      "applied_tone_fa": "فاقد نثر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x019C",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع صرفاً کد دارد؛ عیناً حفظ شد.",
+      "applied_tone_fa": "فاقد نثر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x019D",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع صرفاً کد دارد؛ عیناً حفظ شد.",
+      "applied_tone_fa": "فاقد نثر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x019E",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع صرفاً کد دارد؛ عیناً حفظ شد.",
+      "applied_tone_fa": "فاقد نثر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x019F",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع صرفاً کد دارد؛ عیناً حفظ شد.",
+      "applied_tone_fa": "فاقد نثر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x01A0",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع صرفاً کد دارد؛ عیناً حفظ شد.",
+      "applied_tone_fa": "فاقد نثر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x01A1",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع صرفاً کد دارد؛ عیناً حفظ شد.",
+      "applied_tone_fa": "فاقد نثر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x01A2",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع صرفاً کد دارد؛ عیناً حفظ شد.",
+      "applied_tone_fa": "فاقد نثر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x01A3",
+      "profile_id": "navi",
+      "speaker_status": "inferred_companion_hint",
+      "speaker_evidence_fa": "اشارهٔ محیطی/NAME و خانوادهٔ راهنما؛ actor مستقلاً بررسی نشده.",
+      "applied_tone_fa": "ناوی D: روشن و خودمانی؛ هشدار ریزش سقف/گرداب فوری و جدی.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x01A4",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع صرفاً کد دارد؛ عیناً حفظ شد.",
+      "applied_tone_fa": "فاقد نثر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x01A5",
+      "profile_id": "navi",
+      "speaker_status": "inferred_companion_hint",
+      "speaker_evidence_fa": "اشارهٔ محیطی/NAME و خانوادهٔ راهنما؛ actor مستقلاً بررسی نشده.",
+      "applied_tone_fa": "ناوی D: روشن و خودمانی؛ هشدار ریزش سقف/گرداب فوری و جدی.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x01A6",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع صرفاً کد دارد؛ عیناً حفظ شد.",
+      "applied_tone_fa": "فاقد نثر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x01A7",
+      "profile_id": "navi",
+      "speaker_status": "inferred_companion_hint",
+      "speaker_evidence_fa": "اشارهٔ محیطی/NAME و خانوادهٔ راهنما؛ actor مستقلاً بررسی نشده.",
+      "applied_tone_fa": "ناوی D: روشن و خودمانی؛ هشدار ریزش سقف/گرداب فوری و جدی.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x01A8",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع صرفاً کد دارد؛ عیناً حفظ شد.",
+      "applied_tone_fa": "فاقد نثر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x01A9",
+      "profile_id": "navi",
+      "speaker_status": "inferred_companion_hint",
+      "speaker_evidence_fa": "اشارهٔ محیطی/NAME و خانوادهٔ راهنما؛ actor مستقلاً بررسی نشده.",
+      "applied_tone_fa": "ناوی D: روشن و خودمانی؛ هشدار ریزش سقف/گرداب فوری و جدی.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x01AA",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع صرفاً کد دارد؛ عیناً حفظ شد.",
+      "applied_tone_fa": "فاقد نثر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x01AB",
+      "profile_id": "navi",
+      "speaker_status": "inferred_companion_hint",
+      "speaker_evidence_fa": "اشارهٔ محیطی/NAME و خانوادهٔ راهنما؛ actor مستقلاً بررسی نشده.",
+      "applied_tone_fa": "ناوی D: روشن و خودمانی؛ هشدار ریزش سقف/گرداب فوری و جدی.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x01AC",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع صرفاً کد دارد؛ عیناً حفظ شد.",
+      "applied_tone_fa": "فاقد نثر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x01AD",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع صرفاً کد دارد؛ عیناً حفظ شد.",
+      "applied_tone_fa": "فاقد نثر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x01AE",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع صرفاً کد دارد؛ عیناً حفظ شد.",
+      "applied_tone_fa": "فاقد نثر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x01AF",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع صرفاً کد دارد؛ عیناً حفظ شد.",
+      "applied_tone_fa": "فاقد نثر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x01B0",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع صرفاً کد دارد؛ عیناً حفظ شد.",
+      "applied_tone_fa": "فاقد نثر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x01B1",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع صرفاً کد دارد؛ عیناً حفظ شد.",
+      "applied_tone_fa": "فاقد نثر.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x0200",
+      "profile_id": "ambiguous-speaker",
+      "speaker_status": "unconfirmed",
+      "speaker_evidence_fa": "رکورد درِ سخنگو/در بسته بدون هویت قطعی؛ دیالوگ از متن واقعی آمده است.",
+      "applied_tone_fa": "کوتاه و روشن، جزئیات داستانی اضافه نشد.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x0201",
+      "profile_id": "ambiguous-speaker",
+      "speaker_status": "unconfirmed",
+      "speaker_evidence_fa": "رکورد درِ سخنگو/در بسته بدون هویت قطعی؛ دیالوگ از متن واقعی آمده است.",
+      "applied_tone_fa": "کوتاه و روشن، جزئیات داستانی اضافه نشد.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    }
+  ],
+  "validation": {
+    "catalog_and_independent_validator": "passed",
+    "fixed_digit_sequences_preserved": true,
+    "nonprose_ids_unchanged": [
+      "0x0196",
+      "0x0199",
+      "0x019A",
+      "0x019B",
+      "0x019C",
+      "0x019D",
+      "0x019E",
+      "0x019F",
+      "0x01A0",
+      "0x01A1",
+      "0x01A2",
+      "0x01A4",
+      "0x01A6",
+      "0x01A8",
+      "0x01AA",
+      "0x01AC",
+      "0x01AD",
+      "0x01AE",
+      "0x01AF",
+      "0x01B0",
+      "0x01B1"
+    ],
+    "assistant_source_review": true,
+    "human_approved": false,
+    "font_fit": "not-run; private/font.json absent",
+    "in_game": "not-run",
+    "reused_old_draft_as_review_input": true,
+    "review_notes_fa": [
+      "تمام۳۲شناسه با منبع مقابله شد؛ codeهای فاقدنثر عیناًماندند.",
+      "مشعل ورودی معبد با مورد جدید اشتباه نشد، خطر سقف وگرداب بدون شوخی است.",
+      "0200/0201 انتساب گوینده قطعی ندارد؛ آن را شخصیت مصوب معرفی نکردیم."
+    ]
+  },
+  "policy_file_hashes": {
+    "navi": "0de32a3ef29a8acbeb5e644ce9f469dba5505257bb7cb21f00477f911c1e532f"
+  }
+}
