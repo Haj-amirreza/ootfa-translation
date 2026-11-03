@@ -1,0 +1,299 @@
+{
+ "format": "ootfa-retranslation-review-v1",
+ "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+ "translation_file": "translations/kokiri-1060-107f.json",
+ "translation_sha256": "115e57453775e9bf11f1a038ce789b9d2a41e75a45ba17ae1df49ba67a0304c8",
+ "scope_fa": "",
+ "terms_applied_fa": [],
+ "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+ "entries": [
+  {
+   "id": "0x1060",
+   "profile_id": "mido",
+   "speaker_status": "Mido",
+   "speaker_evidence_fa": "هفت سال بعد؛ جلوی راه حریم سپند بیشه",
+   "applied_tone_fa": "محتاط و لجباز",
+   "text_fragment_count": 3,
+   "status": "draft"
+  },
+  {
+   "id": "0x1061",
+   "profile_id": "mido",
+   "speaker_status": "Mido",
+   "speaker_evidence_fa": "ادامهٔ 0x1060",
+   "applied_tone_fa": "لجباز و وفادار به ساریا",
+   "text_fragment_count": 2,
+   "status": "draft"
+  },
+  {
+   "id": "0x1062",
+   "profile_id": "deku-tree-sprout",
+   "speaker_status": "Deku Tree Sprout",
+   "speaker_evidence_fa": "پس از معبد جنگل",
+   "applied_tone_fa": "سرزنده و روشن",
+   "text_fragment_count": 10,
+   "status": "draft"
+  },
+  {
+   "id": "0x1063",
+   "profile_id": "deku-tree-sprout",
+   "speaker_status": "Deku Tree Sprout",
+   "speaker_evidence_fa": "پس از معبد جنگل",
+   "applied_tone_fa": "روشن و دوستانه",
+   "text_fragment_count": 9,
+   "status": "draft"
+  },
+  {
+   "id": "0x1064",
+   "profile_id": "deku-tree-sprout",
+   "speaker_status": "Deku Tree Sprout",
+   "speaker_evidence_fa": "آشکارشدن خاستگاه لینک",
+   "applied_tone_fa": "آرام و جدی",
+   "text_fragment_count": 9,
+   "status": "draft"
+  },
+  {
+   "id": "0x1065",
+   "profile_id": "deku-tree-sprout",
+   "speaker_status": "Deku Tree Sprout",
+   "speaker_evidence_fa": "بازگویی گذشتهٔ لینک",
+   "applied_tone_fa": "آرام، روشن و جدی",
+   "text_fragment_count": 27,
+   "status": "draft"
+  },
+  {
+   "id": "0x1066",
+   "profile_id": "deku-tree-sprout",
+   "speaker_status": "Deku Tree Sprout",
+   "speaker_evidence_fa": "پایان گفت‌وگو",
+   "applied_tone_fa": "امیدوار و دلگرم‌کننده",
+   "text_fragment_count": 15,
+   "status": "draft"
+  },
+  {
+   "id": "0x1067",
+   "profile_id": "mido",
+   "speaker_status": "Mido",
+   "speaker_evidence_fa": "لینک بزرگسال نوای ساریا را می‌نوازد",
+   "applied_tone_fa": "شگفت‌زده و آسیب‌پذیر",
+   "text_fragment_count": 7,
+   "status": "draft"
+  },
+  {
+   "id": "0x1068",
+   "profile_id": "mido",
+   "speaker_status": "Mido",
+   "speaker_evidence_fa": "هفت سال بعد",
+   "applied_tone_fa": "کم‌حرف و صادقانه",
+   "text_fragment_count": 3,
+   "status": "draft"
+  },
+  {
+   "id": "0x1069",
+   "profile_id": "ganondorf",
+   "speaker_status": "Phantom Ganon (ambiguous)",
+   "speaker_evidence_fa": "نبرد معبد جنگل",
+   "applied_tone_fa": "تهدیدآمیز و رسمی",
+   "text_fragment_count": 4,
+   "status": "draft"
+  },
+  {
+   "id": "0x106A",
+   "profile_id": "saria",
+   "speaker_status": "Saria",
+   "speaker_evidence_fa": "محفل فرزانگان",
+   "applied_tone_fa": "آرام و صمیمی، در مقام فرزانه",
+   "text_fragment_count": 7,
+   "status": "draft"
+  },
+  {
+   "id": "0x106B",
+   "profile_id": "saria",
+   "speaker_status": "Saria",
+   "speaker_evidence_fa": "محفل فرزانگان",
+   "applied_tone_fa": "لطیف و صادق",
+   "text_fragment_count": 2,
+   "status": "draft"
+  },
+  {
+   "id": "0x106C",
+   "profile_id": "sheik",
+   "speaker_status": "Sheik",
+   "speaker_evidence_fa": "آموزش خرام جنگل",
+   "applied_tone_fa": "شاعرانه، رازآلود و موجز",
+   "text_fragment_count": 10,
+   "status": "draft"
+  },
+  {
+   "id": "0x106D",
+   "profile_id": "saria",
+   "speaker_status": "Saria",
+   "speaker_evidence_fa": "محفل فرزانگان",
+   "applied_tone_fa": "لطیف و امیدوار",
+   "text_fragment_count": 2,
+   "status": "draft"
+  },
+  {
+   "id": "0x106E",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "هفت سال بعد",
+   "applied_tone_fa": "دلتنگ و امیدوار",
+   "text_fragment_count": 2,
+   "status": "draft"
+  },
+  {
+   "id": "0x106F",
+   "profile_id": "mido",
+   "speaker_status": "Mido",
+   "speaker_evidence_fa": "هفت سال بعد",
+   "applied_tone_fa": "کم‌حرف و محتاط",
+   "text_fragment_count": 2,
+   "status": "draft"
+  },
+  {
+   "id": "0x1070",
+   "profile_id": "mido",
+   "speaker_status": "Mido",
+   "speaker_evidence_fa": "آشکارشدن دلتنگی و پشیمانی",
+   "applied_tone_fa": "کم‌حرف و صادقانه",
+   "text_fragment_count": 11,
+   "status": "draft"
+  },
+  {
+   "id": "0x1071",
+   "profile_id": "mido",
+   "speaker_status": "Mido",
+   "speaker_evidence_fa": "ادامهٔ 0x1070",
+   "applied_tone_fa": "کم‌حرف و صادقانه",
+   "text_fragment_count": 3,
+   "status": "draft"
+  },
+  {
+   "id": "0x1072",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "هفت سال بعد",
+   "applied_tone_fa": "پرشور و کودکانه",
+   "text_fragment_count": 5,
+   "status": "draft"
+  },
+  {
+   "id": "0x1073",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "هفت سال بعد",
+   "applied_tone_fa": "کنجکاو",
+   "text_fragment_count": 2,
+   "status": "draft"
+  },
+  {
+   "id": "0x1074",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "هفت سال بعد",
+   "applied_tone_fa": "تحسین‌آمیز و کودکانه",
+   "text_fragment_count": 4,
+   "status": "draft"
+  },
+  {
+   "id": "0x1075",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "هفت سال بعد",
+   "applied_tone_fa": "دلتنگ",
+   "text_fragment_count": 2,
+   "status": "draft"
+  },
+  {
+   "id": "0x1076",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "هفت سال بعد",
+   "applied_tone_fa": "گرم و کنجکاو",
+   "text_fragment_count": 2,
+   "status": "draft"
+  },
+  {
+   "id": "0x1077",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "پس از معبد جنگل",
+   "applied_tone_fa": "شاد",
+   "text_fragment_count": 5,
+   "status": "draft"
+  },
+  {
+   "id": "0x1078",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "پس از معبد جنگل",
+   "applied_tone_fa": "مصمم و کودکانه",
+   "text_fragment_count": 2,
+   "status": "draft"
+  },
+  {
+   "id": "0x1079",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "پس از معبد جنگل",
+   "applied_tone_fa": "آرام",
+   "text_fragment_count": 2,
+   "status": "draft"
+  },
+  {
+   "id": "0x107A",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "پس از معبد جنگل",
+   "applied_tone_fa": "امیدوار",
+   "text_fragment_count": 4,
+   "status": "draft"
+  },
+  {
+   "id": "0x107B",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "پس از معبد جنگل",
+   "applied_tone_fa": "دلتنگ",
+   "text_fragment_count": 1,
+   "status": "draft"
+  },
+  {
+   "id": "0x107C",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "پس از معبد جنگل",
+   "applied_tone_fa": "امیدوار",
+   "text_fragment_count": 3,
+   "status": "draft"
+  },
+  {
+   "id": "0x107D",
+   "profile_id": "navi",
+   "speaker_status": "ambiguous (probably Navi, ending)",
+   "speaker_evidence_fa": "صحنهٔ پایانی؛ گوینده نیاز به تأیید",
+   "applied_tone_fa": "احساسی و کوتاه",
+   "text_fragment_count": 2,
+   "status": "draft"
+  },
+  {
+   "id": "0x107E",
+   "profile_id": "great-deku-tree",
+   "speaker_status": "Great Deku Tree",
+   "speaker_evidence_fa": "روایت گانون‌دورف",
+   "applied_tone_fa": "کهن و حماسی",
+   "text_fragment_count": 10,
+   "status": "draft"
+  },
+  {
+   "id": "0x107F",
+   "profile_id": "great-deku-tree",
+   "speaker_status": "Great Deku Tree",
+   "speaker_evidence_fa": "آغاز افسانهٔ آفرینش",
+   "applied_tone_fa": "کهن و حماسی",
+   "text_fragment_count": 2,
+   "status": "draft"
+  }
+ ]
+}
