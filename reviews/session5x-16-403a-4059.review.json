@@ -1,0 +1,316 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/session5x-16-403a-4059.json",
+  "translation_sha256": "009b3a1e650c2943e3a54565df184a6a11a8feeebc37a865c665d8e8ee9d47b8",
+  "scope_fa": "بازبینی و بازنویسی از پیش‌نویس قدیمی با مقابلهٔ تک‌تک پیام‌ها و کنترل‌ها با منبع؛ تعویض اصطلاح به‌تنهایی پذیرش نیست.",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x403A",
+      "profile_id": "zora-villagers",
+      "speaker_status": "فروشندهٔ زورا؛ استنباطی",
+      "speaker_evidence_fa": "از خطاب و محتوای همین پیام و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده است.",
+      "applied_tone_fa": "فروش روشن و کمی محاوره‌ای؛ پروفایل عمومی، نه مصوبهٔ مستقل",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x403B",
+      "profile_id": "zora-villagers",
+      "speaker_status": "فروشندهٔ زورا؛ استنباطی",
+      "speaker_evidence_fa": "از خطاب و محتوای همین پیام و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده است.",
+      "applied_tone_fa": "فروش روشن و کمی محاوره‌ای؛ پروفایل عمومی، نه مصوبهٔ مستقل",
+      "text_fragment_count": 11,
+      "status": "draft"
+    },
+    {
+      "id": "0x403C",
+      "profile_id": "narration",
+      "speaker_status": "روایت سیستم",
+      "speaker_evidence_fa": "از خطاب و محتوای همین پیام و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده است.",
+      "applied_tone_fa": "خنثی؛ شناسه‌های فاقد نثر عیناً",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x403D",
+      "profile_id": "narration",
+      "speaker_status": "روایت سیستم",
+      "speaker_evidence_fa": "از خطاب و محتوای همین پیام و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده است.",
+      "applied_tone_fa": "خنثی؛ شناسه‌های فاقد نثر عیناً",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x403E",
+      "profile_id": "ruto",
+      "speaker_status": "روتو",
+      "speaker_evidence_fa": "از خطاب و محتوای همین پیام و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده است.",
+      "applied_tone_fa": "صراحت، غرور شاهانه و مسئولیت‌پذیری متناسب با کودکی/بزرگسالی",
+      "text_fragment_count": 41,
+      "status": "draft"
+    },
+    {
+      "id": "0x403F",
+      "profile_id": "navi",
+      "speaker_status": "ناوی؛ استنباطی",
+      "speaker_evidence_fa": "از خطاب و محتوای همین پیام و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده است.",
+      "applied_tone_fa": "هشدار فوری و قاطع",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x4040",
+      "profile_id": "narration",
+      "speaker_status": "روایت سیستم",
+      "speaker_evidence_fa": "از خطاب و محتوای همین پیام و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده است.",
+      "applied_tone_fa": "خنثی؛ شناسه‌های فاقد نثر عیناً",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x4041",
+      "profile_id": "ruto",
+      "speaker_status": "روتو",
+      "speaker_evidence_fa": "از خطاب و محتوای همین پیام و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده است.",
+      "applied_tone_fa": "صراحت، غرور شاهانه و مسئولیت‌پذیری متناسب با کودکی/بزرگسالی",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x4042",
+      "profile_id": "ruto",
+      "speaker_status": "روتو",
+      "speaker_evidence_fa": "از خطاب و محتوای همین پیام و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده است.",
+      "applied_tone_fa": "صراحت، غرور شاهانه و مسئولیت‌پذیری متناسب با کودکی/بزرگسالی",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x4043",
+      "profile_id": "sheik",
+      "speaker_status": "شیخ؛ استنباطی",
+      "speaker_evidence_fa": "از خطاب و محتوای همین پیام و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده است.",
+      "applied_tone_fa": "آرام و سنجیده؛ همدل و کم‌حرف مطابق انتخاب D",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x4044",
+      "profile_id": "narration",
+      "speaker_status": "روایت سیستم",
+      "speaker_evidence_fa": "از خطاب و محتوای همین پیام و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده است.",
+      "applied_tone_fa": "خنثی؛ شناسه‌های فاقد نثر عیناً",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x4045",
+      "profile_id": "king-zora",
+      "speaker_status": "پادشاه زورا؛ استنباطی",
+      "speaker_evidence_fa": "از خطاب و محتوای همین پیام و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده است.",
+      "applied_tone_fa": "آرام و پدرانه مطابق انتخاب D",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x4046",
+      "profile_id": "ruto",
+      "speaker_status": "روتو",
+      "speaker_evidence_fa": "از خطاب و محتوای همین پیام و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده است.",
+      "applied_tone_fa": "صراحت، غرور شاهانه و مسئولیت‌پذیری متناسب با کودکی/بزرگسالی",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x4047",
+      "profile_id": "ruto",
+      "speaker_status": "روتو",
+      "speaker_evidence_fa": "از خطاب و محتوای همین پیام و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده است.",
+      "applied_tone_fa": "صراحت، غرور شاهانه و مسئولیت‌پذیری متناسب با کودکی/بزرگسالی",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x4048",
+      "profile_id": "ruto",
+      "speaker_status": "روتو",
+      "speaker_evidence_fa": "از خطاب و محتوای همین پیام و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده است.",
+      "applied_tone_fa": "صراحت، غرور شاهانه و مسئولیت‌پذیری متناسب با کودکی/بزرگسالی",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x4049",
+      "profile_id": "ruto",
+      "speaker_status": "روتو",
+      "speaker_evidence_fa": "از خطاب و محتوای همین پیام و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده است.",
+      "applied_tone_fa": "صراحت، غرور شاهانه و مسئولیت‌پذیری متناسب با کودکی/بزرگسالی",
+      "text_fragment_count": 10,
+      "status": "draft"
+    },
+    {
+      "id": "0x404A",
+      "profile_id": "ruto",
+      "speaker_status": "روتو",
+      "speaker_evidence_fa": "از خطاب و محتوای همین پیام و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده است.",
+      "applied_tone_fa": "صراحت، غرور شاهانه و مسئولیت‌پذیری متناسب با کودکی/بزرگسالی",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x404B",
+      "profile_id": "ruto",
+      "speaker_status": "روتو",
+      "speaker_evidence_fa": "از خطاب و محتوای همین پیام و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده است.",
+      "applied_tone_fa": "صراحت، غرور شاهانه و مسئولیت‌پذیری متناسب با کودکی/بزرگسالی",
+      "text_fragment_count": 21,
+      "status": "draft"
+    },
+    {
+      "id": "0x404C",
+      "profile_id": "ruto",
+      "speaker_status": "روتو",
+      "speaker_evidence_fa": "از خطاب و محتوای همین پیام و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده است.",
+      "applied_tone_fa": "صراحت، غرور شاهانه و مسئولیت‌پذیری متناسب با کودکی/بزرگسالی",
+      "text_fragment_count": 16,
+      "status": "draft"
+    },
+    {
+      "id": "0x404D",
+      "profile_id": "ruto",
+      "speaker_status": "روتو",
+      "speaker_evidence_fa": "از خطاب و محتوای همین پیام و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده است.",
+      "applied_tone_fa": "صراحت، غرور شاهانه و مسئولیت‌پذیری متناسب با کودکی/بزرگسالی",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x404E",
+      "profile_id": "ruto",
+      "speaker_status": "روتو",
+      "speaker_evidence_fa": "از خطاب و محتوای همین پیام و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده است.",
+      "applied_tone_fa": "صراحت، غرور شاهانه و مسئولیت‌پذیری متناسب با کودکی/بزرگسالی",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x404F",
+      "profile_id": "ruto",
+      "speaker_status": "روتو",
+      "speaker_evidence_fa": "از خطاب و محتوای همین پیام و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده است.",
+      "applied_tone_fa": "صراحت، غرور شاهانه و مسئولیت‌پذیری متناسب با کودکی/بزرگسالی",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x4050",
+      "profile_id": "narration",
+      "speaker_status": "روایت سیستم",
+      "speaker_evidence_fa": "از خطاب و محتوای همین پیام و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده است.",
+      "applied_tone_fa": "خنثی؛ شناسه‌های فاقد نثر عیناً",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x4051",
+      "profile_id": "ruto",
+      "speaker_status": "روتو",
+      "speaker_evidence_fa": "از خطاب و محتوای همین پیام و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده است.",
+      "applied_tone_fa": "صراحت، غرور شاهانه و مسئولیت‌پذیری متناسب با کودکی/بزرگسالی",
+      "text_fragment_count": 11,
+      "status": "draft"
+    },
+    {
+      "id": "0x4052",
+      "profile_id": "ruto",
+      "speaker_status": "روتو",
+      "speaker_evidence_fa": "از خطاب و محتوای همین پیام و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده است.",
+      "applied_tone_fa": "صراحت، غرور شاهانه و مسئولیت‌پذیری متناسب با کودکی/بزرگسالی",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x4053",
+      "profile_id": "zora-diving-instructor",
+      "speaker_status": "مسئول شیرجهٔ زورا؛ استنباطی",
+      "speaker_evidence_fa": "از خطاب و محتوای همین پیام و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده است.",
+      "applied_tone_fa": "تشویق‌کننده و روشن؛ پروفایل عمومی غیرمصوب مستقل",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x4054",
+      "profile_id": "zora-diving-instructor",
+      "speaker_status": "مسئول شیرجهٔ زورا؛ استنباطی",
+      "speaker_evidence_fa": "از خطاب و محتوای همین پیام و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده است.",
+      "applied_tone_fa": "تشویق‌کننده و روشن؛ پروفایل عمومی غیرمصوب مستقل",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x4055",
+      "profile_id": "zora-diving-instructor",
+      "speaker_status": "مسئول شیرجهٔ زورا؛ استنباطی",
+      "speaker_evidence_fa": "از خطاب و محتوای همین پیام و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده است.",
+      "applied_tone_fa": "تشویق‌کننده و روشن؛ پروفایل عمومی غیرمصوب مستقل",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x4056",
+      "profile_id": "zora-diving-instructor",
+      "speaker_status": "مسئول شیرجهٔ زورا؛ استنباطی",
+      "speaker_evidence_fa": "از خطاب و محتوای همین پیام و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده است.",
+      "applied_tone_fa": "تشویق‌کننده و روشن؛ پروفایل عمومی غیرمصوب مستقل",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x4057",
+      "profile_id": "sheik",
+      "speaker_status": "شیخ؛ استنباطی",
+      "speaker_evidence_fa": "از خطاب و محتوای همین پیام و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده است.",
+      "applied_tone_fa": "آرام و سنجیده؛ همدل و کم‌حرف مطابق انتخاب D",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x4058",
+      "profile_id": "sheik",
+      "speaker_status": "شیخ؛ استنباطی",
+      "speaker_evidence_fa": "از خطاب و محتوای همین پیام و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده است.",
+      "applied_tone_fa": "آرام و سنجیده؛ همدل و کم‌حرف مطابق انتخاب D",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x4059",
+      "profile_id": "sheik",
+      "speaker_status": "شیخ؛ استنباطی",
+      "speaker_evidence_fa": "از خطاب و محتوای همین پیام و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده است.",
+      "applied_tone_fa": "آرام و سنجیده؛ همدل و کم‌حرف مطابق انتخاب D",
+      "text_fragment_count": 6,
+      "status": "draft"
+    }
+  ],
+  "final_assistant_checks": {
+    "agent_review_sha256": "98ca380e5bcabb7c73bc213558c98b9fa69f5da4ba0548827c3c51fb365f4843",
+    "source_structure": "passed",
+    "fixed_digit_sequence": "passed",
+    "word_lint": "passed",
+    "inline_word_boundaries": "passed",
+    "nonprose_ids": [
+      "0x403C",
+      "0x403D",
+      "0x4040",
+      "0x4044"
+    ],
+    "human_approved": false,
+    "font_fit": "not-run; no private/font.json",
+    "in_game": "not-run"
+  },
+  "notes_fa": []
+}
