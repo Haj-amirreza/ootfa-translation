@@ -1,0 +1,318 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/session5x-26-603d-605c.json",
+  "translation_sha256": "e437e67bf4abb91e347f87a28e105f8ccf2d5e75d864ea9de639b2fe19b361e3",
+  "scope_fa": "بازبینی و بازنویسی از پیش‌نویس قدیمی با مقابلهٔ تک‌تک پیام‌ها و کنترل‌ها با منبع؛ تعویض اصطلاح به‌تنهایی پذیرش نیست.",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x603D",
+      "profile_id": "nabooru",
+      "speaker_status": "نابورو",
+      "speaker_evidence_fa": "ادامهٔ اسارت نابورو و خطاب مستقیم به NAME؛ انتساب بافتی.",
+      "applied_tone_fa": "انتخاب D مصوب؛ خطر فوری، قاطع و بدون شوخی.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x603E",
+      "profile_id": "nabooru",
+      "speaker_status": "نابورو",
+      "speaker_evidence_fa": "ادامهٔ اسارت و جادوی دو خواهر؛ انتساب بافتی.",
+      "applied_tone_fa": "انتخاب D؛ هراس و مقاومت فوری.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x603F",
+      "profile_id": "gerudo-archery",
+      "speaker_status": "مسئول تیراندازی سوارهٔ گرودو",
+      "speaker_evidence_fa": "میدان تیراندازی، مقررات و پاداش‌ها در منبع؛ انتساب بافتی.",
+      "applied_tone_fa": "رقابت‌جو و دقیق؛ محاورهٔ ملایم، عددها و POINTS زنده محفوظ.",
+      "text_fragment_count": 11,
+      "status": "draft"
+    },
+    {
+      "id": "0x6040",
+      "profile_id": "gerudo-archery",
+      "speaker_status": "مسئول تیراندازی سوارهٔ گرودو",
+      "speaker_evidence_fa": "میدان تیراندازی، مقررات و پاداش‌ها در منبع؛ انتساب بافتی.",
+      "applied_tone_fa": "رقابت‌جو و دقیق؛ محاورهٔ ملایم، عددها و POINTS زنده محفوظ.",
+      "text_fragment_count": 16,
+      "status": "draft"
+    },
+    {
+      "id": "0x6041",
+      "profile_id": "gerudo-archery",
+      "speaker_status": "مسئول تیراندازی سوارهٔ گرودو",
+      "speaker_evidence_fa": "میدان تیراندازی، مقررات و پاداش‌ها در منبع؛ انتساب بافتی.",
+      "applied_tone_fa": "رقابت‌جو و دقیق؛ محاورهٔ ملایم، عددها و POINTS زنده محفوظ.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x6042",
+      "profile_id": "gerudo-archery",
+      "speaker_status": "مسئول تیراندازی سوارهٔ گرودو",
+      "speaker_evidence_fa": "میدان تیراندازی، مقررات و پاداش‌ها در منبع؛ انتساب بافتی.",
+      "applied_tone_fa": "رقابت‌جو و دقیق؛ محاورهٔ ملایم، عددها و POINTS زنده محفوظ.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x6043",
+      "profile_id": "gerudo-archery",
+      "speaker_status": "مسئول تیراندازی سوارهٔ گرودو",
+      "speaker_evidence_fa": "میدان تیراندازی، مقررات و پاداش‌ها در منبع؛ انتساب بافتی.",
+      "applied_tone_fa": "رقابت‌جو و دقیق؛ محاورهٔ ملایم، عددها و POINTS زنده محفوظ.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x6044",
+      "profile_id": "gerudo-archery",
+      "speaker_status": "مسئول تیراندازی سوارهٔ گرودو",
+      "speaker_evidence_fa": "میدان تیراندازی، مقررات و پاداش‌ها در منبع؛ انتساب بافتی.",
+      "applied_tone_fa": "رقابت‌جو و دقیق؛ محاورهٔ ملایم، عددها و POINTS زنده محفوظ.",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x6045",
+      "profile_id": "gerudo-archery",
+      "speaker_status": "مسئول تیراندازی سوارهٔ گرودو",
+      "speaker_evidence_fa": "میدان تیراندازی، مقررات و پاداش‌ها در منبع؛ انتساب بافتی.",
+      "applied_tone_fa": "رقابت‌جو و دقیق؛ محاورهٔ ملایم، عددها و POINTS زنده محفوظ.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x6046",
+      "profile_id": "gerudo-archery",
+      "speaker_status": "مسئول تیراندازی سوارهٔ گرودو",
+      "speaker_evidence_fa": "میدان تیراندازی، مقررات و پاداش‌ها در منبع؛ انتساب بافتی.",
+      "applied_tone_fa": "رقابت‌جو و دقیق؛ محاورهٔ ملایم، عددها و POINTS زنده محفوظ.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x6047",
+      "profile_id": "gerudo-archery",
+      "speaker_status": "مسئول تیراندازی سوارهٔ گرودو",
+      "speaker_evidence_fa": "میدان تیراندازی، مقررات و پاداش‌ها در منبع؛ انتساب بافتی.",
+      "applied_tone_fa": "رقابت‌جو و دقیق؛ محاورهٔ ملایم، عددها و POINTS زنده محفوظ.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x6048",
+      "profile_id": "witch-sisters",
+      "speaker_status": "یکی از دو خواهر؛ نام دقیق نامطمئن",
+      "speaker_evidence_fa": "مشاجرهٔ پیوستهٔ دو جادوگر؛ گویندهٔ دقیق از خود پیام روشن نیست.",
+      "applied_tone_fa": "پروندهٔ عمومی؛ بدخواه و نمایشی در نبرد، لجباز و طنزآلود در دعوای سن؛ محاورهٔ ملایم.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x6049",
+      "profile_id": "koume",
+      "speaker_status": "کومه؛ انتساب بافتی",
+      "speaker_evidence_fa": "قدرت آتش در پروندهٔ کومه؛ actor مستقل تأیید نشده.",
+      "applied_tone_fa": "پروندهٔ عمومی؛ بدخواه و نمایشی در نبرد، لجباز و طنزآلود در دعوای سن؛ محاورهٔ ملایم.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x604A",
+      "profile_id": "kotake",
+      "speaker_status": "کوتاکه؛ انتساب بافتی",
+      "speaker_evidence_fa": "قدرت یخ در پروندهٔ کوتاکه؛ actor مستقل تأیید نشده.",
+      "applied_tone_fa": "پروندهٔ عمومی؛ بدخواه و نمایشی در نبرد، لجباز و طنزآلود در دعوای سن؛ محاورهٔ ملایم.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x604B",
+      "profile_id": "koume",
+      "speaker_status": "کومه؛ انتساب بافتی",
+      "speaker_evidence_fa": "خطاب صریح به کوتاکه.",
+      "applied_tone_fa": "پروندهٔ عمومی؛ بدخواه و نمایشی در نبرد، لجباز و طنزآلود در دعوای سن؛ محاورهٔ ملایم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x604C",
+      "profile_id": "kotake",
+      "speaker_status": "کوتاکه؛ انتساب بافتی",
+      "speaker_evidence_fa": "خطاب صریح به کومه.",
+      "applied_tone_fa": "پروندهٔ عمومی؛ بدخواه و نمایشی در نبرد، لجباز و طنزآلود در دعوای سن؛ محاورهٔ ملایم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x604D",
+      "profile_id": "koume",
+      "speaker_status": "کومه؛ انتساب بافتی",
+      "speaker_evidence_fa": "خطاب صریح به کوتاکه.",
+      "applied_tone_fa": "پروندهٔ عمومی؛ بدخواه و نمایشی در نبرد، لجباز و طنزآلود در دعوای سن؛ محاورهٔ ملایم.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x604E",
+      "profile_id": "witch-sisters",
+      "speaker_status": "یکی از دو خواهر؛ نام دقیق نامطمئن",
+      "speaker_evidence_fa": "مشاجرهٔ پیوستهٔ دو جادوگر؛ گویندهٔ دقیق از خود پیام روشن نیست.",
+      "applied_tone_fa": "پروندهٔ عمومی؛ بدخواه و نمایشی در نبرد، لجباز و طنزآلود در دعوای سن؛ محاورهٔ ملایم.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x604F",
+      "profile_id": "witch-sisters",
+      "speaker_status": "یکی از دو خواهر؛ نام دقیق نامطمئن",
+      "speaker_evidence_fa": "مشاجرهٔ پیوستهٔ دو جادوگر؛ گویندهٔ دقیق از خود پیام روشن نیست.",
+      "applied_tone_fa": "پروندهٔ عمومی؛ بدخواه و نمایشی در نبرد، لجباز و طنزآلود در دعوای سن؛ محاورهٔ ملایم.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x6050",
+      "profile_id": "witch-sisters",
+      "speaker_status": "یکی از دو خواهر؛ نام دقیق نامطمئن",
+      "speaker_evidence_fa": "مشاجرهٔ پیوستهٔ دو جادوگر؛ گویندهٔ دقیق از خود پیام روشن نیست.",
+      "applied_tone_fa": "پروندهٔ عمومی؛ بدخواه و نمایشی در نبرد، لجباز و طنزآلود در دعوای سن؛ محاورهٔ ملایم.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x6051",
+      "profile_id": "witch-sisters",
+      "speaker_status": "یکی از دو خواهر؛ نام دقیق نامطمئن",
+      "speaker_evidence_fa": "مشاجرهٔ پیوستهٔ دو جادوگر؛ گویندهٔ دقیق از خود پیام روشن نیست.",
+      "applied_tone_fa": "پروندهٔ عمومی؛ بدخواه و نمایشی در نبرد، لجباز و طنزآلود در دعوای سن؛ محاورهٔ ملایم.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x6052",
+      "profile_id": "witch-sisters",
+      "speaker_status": "یکی از دو خواهر؛ نام دقیق نامطمئن",
+      "speaker_evidence_fa": "مشاجرهٔ پیوستهٔ دو جادوگر؛ گویندهٔ دقیق از خود پیام روشن نیست.",
+      "applied_tone_fa": "پروندهٔ عمومی؛ بدخواه و نمایشی در نبرد، لجباز و طنزآلود در دعوای سن؛ محاورهٔ ملایم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x6053",
+      "profile_id": "witch-sisters",
+      "speaker_status": "یکی از دو خواهر؛ نام دقیق نامطمئن",
+      "speaker_evidence_fa": "مشاجرهٔ پیوستهٔ دو جادوگر؛ گویندهٔ دقیق از خود پیام روشن نیست.",
+      "applied_tone_fa": "پروندهٔ عمومی؛ بدخواه و نمایشی در نبرد، لجباز و طنزآلود در دعوای سن؛ محاورهٔ ملایم.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x6054",
+      "profile_id": "witch-sisters",
+      "speaker_status": "یکی از دو خواهر؛ نام دقیق نامطمئن",
+      "speaker_evidence_fa": "مشاجرهٔ پیوستهٔ دو جادوگر؛ گویندهٔ دقیق از خود پیام روشن نیست.",
+      "applied_tone_fa": "پروندهٔ عمومی؛ بدخواه و نمایشی در نبرد، لجباز و طنزآلود در دعوای سن؛ محاورهٔ ملایم.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x6055",
+      "profile_id": "witch-sisters",
+      "speaker_status": "یکی از دو خواهر؛ نام دقیق نامطمئن",
+      "speaker_evidence_fa": "مشاجرهٔ پیوستهٔ دو جادوگر؛ گویندهٔ دقیق از خود پیام روشن نیست.",
+      "applied_tone_fa": "پروندهٔ عمومی؛ بدخواه و نمایشی در نبرد، لجباز و طنزآلود در دعوای سن؛ محاورهٔ ملایم.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x6056",
+      "profile_id": "witch-sisters",
+      "speaker_status": "یکی از دو خواهر؛ نام دقیق نامطمئن",
+      "speaker_evidence_fa": "مشاجرهٔ پیوستهٔ دو جادوگر؛ گویندهٔ دقیق از خود پیام روشن نیست.",
+      "applied_tone_fa": "پروندهٔ عمومی؛ بدخواه و نمایشی در نبرد، لجباز و طنزآلود در دعوای سن؛ محاورهٔ ملایم.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x6057",
+      "profile_id": "witch-sisters",
+      "speaker_status": "یکی از دو خواهر؛ نام دقیق نامطمئن",
+      "speaker_evidence_fa": "مشاجرهٔ پیوستهٔ دو جادوگر؛ گویندهٔ دقیق از خود پیام روشن نیست.",
+      "applied_tone_fa": "پروندهٔ عمومی؛ بدخواه و نمایشی در نبرد، لجباز و طنزآلود در دعوای سن؛ محاورهٔ ملایم.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x6058",
+      "profile_id": "witch-sisters",
+      "speaker_status": "یکی از دو خواهر؛ نام دقیق نامطمئن",
+      "speaker_evidence_fa": "مشاجرهٔ پیوستهٔ دو جادوگر؛ گویندهٔ دقیق از خود پیام روشن نیست.",
+      "applied_tone_fa": "پروندهٔ عمومی؛ بدخواه و نمایشی در نبرد، لجباز و طنزآلود در دعوای سن؛ محاورهٔ ملایم.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x6059",
+      "profile_id": "koume",
+      "speaker_status": "کومه؛ انتساب بافتی",
+      "speaker_evidence_fa": "خطاب به کوتاکه.",
+      "applied_tone_fa": "پروندهٔ عمومی؛ بدخواه و نمایشی در نبرد، لجباز و طنزآلود در دعوای سن؛ محاورهٔ ملایم.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x605A",
+      "profile_id": "kotake",
+      "speaker_status": "کوتاکه؛ انتساب بافتی",
+      "speaker_evidence_fa": "خطاب به کومه؛ نام‌های منفرد در قطعه‌های منبع حفظ شدند.",
+      "applied_tone_fa": "پروندهٔ عمومی؛ بدخواه و نمایشی در نبرد، لجباز و طنزآلود در دعوای سن؛ محاورهٔ ملایم.",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x605B",
+      "profile_id": "carpenters",
+      "speaker_status": "ایچیرو؛ آوانویسی موقت",
+      "speaker_evidence_fa": "معرفی صریح نام و شغل در منبع.",
+      "applied_tone_fa": "درمانده، سپس شاد و قدردان؛ محاورهٔ ملایم.",
+      "text_fragment_count": 15,
+      "status": "draft"
+    },
+    {
+      "id": "0x605C",
+      "profile_id": "carpenters",
+      "speaker_status": "جیرو؛ آوانویسی موقت",
+      "speaker_evidence_fa": "معرفی صریح نام و شغل در منبع.",
+      "applied_tone_fa": "سپاسگزار، هراسان و مشتاق رفتن؛ محاورهٔ ملایم.",
+      "text_fragment_count": 13,
+      "status": "draft"
+    }
+  ],
+  "final_assistant_checks": {
+    "agent_review_sha256": "d881601a3e7ad0966b6f6b90049db6dcbd8aa20c1f9be75e2d6b66e58712d81b",
+    "source_structure": "passed",
+    "fixed_digit_sequence": "passed; thousands separators normalized",
+    "word_lint": "passed",
+    "inline_word_boundaries": "passed",
+    "nonprose_ids": [],
+    "human_approved": false,
+    "font_fit": "not-run; no private/font.json",
+    "in_game": "not-run"
+  },
+  "notes_fa": [
+    "همهٔ ۳۲ پیام/قطعه‌ها مقابله شد؛ POINTS زنده،۲۰ تیر،۲۰ روپی،۱۰۰۰/۱۵۰۰ امتیاز و سن‌های۴۰۰/۳۸۰ محفوظ‌اند.",
+    "اختلاف سه همکار اسیر در605B و دو رفیق در605C مطابق منبع است.",
+    "گویندهٔ منفرد برخی خط‌های دو خواهر نامطمئن و با witch-sisters ثبت شد؛ نام‌های کوتاکه/کومه و نجارها موقت‌اند.",
+    "Double Dynamite Attack ترجمهٔ توصیفی است؛ نام گروهی عجوج و معجوج به خواهران منفرد نسبت داده نشد.",
+    "عرض، اجرا و بازبینی انسانی انجام نشد.",
+    "QA مستقل: همهٔ ۳۲ پیام/قطعه/کنترل با منبع بازخوانی شد؛ معنای متن موجود پذیرفته و حفظ شد. ۲۰ تیر،۲۰ روپی،۱۰۰۰/۱۵۰۰ امتیاز، POINTS زنده،۴۰۰/۳۸۰ سال و سه/دو همکار مجدداً مقابله شد؛ تعیین خواهر منفرد در خط‌های بی‌نام قطعی نشد."
+  ]
+}
