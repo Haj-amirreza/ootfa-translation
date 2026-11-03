@@ -1,0 +1,324 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/session5x-31-704d-706c.json",
+  "translation_sha256": "b3aeba562827221b20ca369ad74f50f7d053454a76df256ca3da0f3dace9d501",
+  "scope_fa": "بازبینی و بازنویسی از پیش‌نویس قدیمی با مقابلهٔ تک‌تک پیام‌ها و کنترل‌ها با منبع؛ تعویض اصطلاح به‌تنهایی پذیرش نیست.",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x704D",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ شهروند پایتخت",
+      "speaker_evidence_fa": "خبر سوار سفید یا گفتار پرسه‌زن؛ بازیگر دقیق تأیید نشده. مقابلهٔ مستقل تمام توکن‌ها انجام شد؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم طبق پروندهٔ عمومی.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x704E",
+      "profile_id": "rauru",
+      "speaker_status": "رائورا، متنی/استنباطی",
+      "speaker_evidence_fa": "معرفی رائورا و توضیح فرزانگان؛ دعای پایانی 706C از توالی روایت استنباط شده، actor تأیید نشده. مقابلهٔ مستقل تمام توکن‌ها انجام شد؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ آرام، دقیق و باوقار؛ دعای پایانی رسمی.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x704F",
+      "profile_id": "rauru",
+      "speaker_status": "رائورا، متنی/استنباطی",
+      "speaker_evidence_fa": "معرفی رائورا و توضیح فرزانگان؛ دعای پایانی 706C از توالی روایت استنباط شده، actor تأیید نشده. مقابلهٔ مستقل تمام توکن‌ها انجام شد؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ آرام، دقیق و باوقار؛ دعای پایانی رسمی.",
+      "text_fragment_count": 26,
+      "status": "draft"
+    },
+    {
+      "id": "0x7050",
+      "profile_id": "navi",
+      "speaker_status": "ناوی، استنباطی",
+      "speaker_evidence_fa": "واکنش همراه لینک به بزرگ‌شدن و بازگشت به معبد زمان. مقابلهٔ مستقل تمام توکن‌ها انجام شد؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ شگفت‌زده، صمیمی و روشن.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x7051",
+      "profile_id": "rauru",
+      "speaker_status": "رائورا، متنی/استنباطی",
+      "speaker_evidence_fa": "معرفی رائورا و توضیح فرزانگان؛ دعای پایانی 706C از توالی روایت استنباط شده، actor تأیید نشده. مقابلهٔ مستقل تمام توکن‌ها انجام شد؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ آرام، دقیق و باوقار؛ دعای پایانی رسمی.",
+      "text_fragment_count": 23,
+      "status": "draft"
+    },
+    {
+      "id": "0x7052",
+      "profile_id": "rauru",
+      "speaker_status": "رائورا، متنی/استنباطی",
+      "speaker_evidence_fa": "معرفی رائورا و توضیح فرزانگان؛ دعای پایانی 706C از توالی روایت استنباط شده، actor تأیید نشده. مقابلهٔ مستقل تمام توکن‌ها انجام شد؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ آرام، دقیق و باوقار؛ دعای پایانی رسمی.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7053",
+      "profile_id": "rauru",
+      "speaker_status": "رائورا، متنی/استنباطی",
+      "speaker_evidence_fa": "معرفی رائورا و توضیح فرزانگان؛ دعای پایانی 706C از توالی روایت استنباط شده، actor تأیید نشده. مقابلهٔ مستقل تمام توکن‌ها انجام شد؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ آرام، دقیق و باوقار؛ دعای پایانی رسمی.",
+      "text_fragment_count": 42,
+      "status": "draft"
+    },
+    {
+      "id": "0x7054",
+      "profile_id": "navi",
+      "speaker_status": "ناوی، استنباطی",
+      "speaker_evidence_fa": "واکنش همراه لینک به بزرگ‌شدن و بازگشت به معبد زمان. مقابلهٔ مستقل تمام توکن‌ها انجام شد؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ شگفت‌زده، صمیمی و روشن.",
+      "text_fragment_count": 12,
+      "status": "draft"
+    },
+    {
+      "id": "0x7055",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ شهروند پایتخت",
+      "speaker_evidence_fa": "خبر سوار سفید یا گفتار پرسه‌زن؛ بازیگر دقیق تأیید نشده. مقابلهٔ مستقل تمام توکن‌ها انجام شد؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم طبق پروندهٔ عمومی.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x7056",
+      "profile_id": "sheik",
+      "speaker_status": "شیخ، استنباط روایت معبد",
+      "speaker_evidence_fa": "شرح افسانه و مقدمهٔ افشای هویت زلدا؛ انتساب بافتی، بدون تأیید actor. مقابلهٔ مستقل تمام توکن‌ها انجام شد؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ رازآلود و سنجیده، توضیح روشن.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x7057",
+      "profile_id": "sheik",
+      "speaker_status": "شیخ، استنباط روایت معبد",
+      "speaker_evidence_fa": "شرح افسانه و مقدمهٔ افشای هویت زلدا؛ انتساب بافتی، بدون تأیید actor. مقابلهٔ مستقل تمام توکن‌ها انجام شد؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ رازآلود و سنجیده، توضیح روشن.",
+      "text_fragment_count": 29,
+      "status": "draft"
+    },
+    {
+      "id": "0x7058",
+      "profile_id": "ambiguous",
+      "speaker_status": "فروشندهٔ نامشخص",
+      "speaker_evidence_fa": "فقط بسته‌بودن کسب‌وکار معلوم است؛ نوع مغازه از متن تنها روشن نیست. مقابلهٔ مستقل تمام توکن‌ها انجام شد؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "ساده و مؤدب مطابق دستور عمومی؛ پروفایل مستقل تعیین نشد.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7059",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدای بزرگسال، استنباطی",
+      "speaker_evidence_fa": "افشای هویت، یادآوری فرار و هشدار نبرد گانون؛ actor مستقلاً تأیید نشده. مقابلهٔ مستقل تمام توکن‌ها انجام شد؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب، بزرگسالی: متین، صادق و در خطر کوتاه و مستقیم.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x705A",
+      "profile_id": "sheik",
+      "speaker_status": "شیخ، استنباط روایت معبد",
+      "speaker_evidence_fa": "شرح افسانه و مقدمهٔ افشای هویت زلدا؛ انتساب بافتی، بدون تأیید actor. مقابلهٔ مستقل تمام توکن‌ها انجام شد؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ رازآلود و سنجیده، توضیح روشن.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x705B",
+      "profile_id": "sheik",
+      "speaker_status": "شیخ، استنباط روایت معبد",
+      "speaker_evidence_fa": "شرح افسانه و مقدمهٔ افشای هویت زلدا؛ انتساب بافتی، بدون تأیید actor. مقابلهٔ مستقل تمام توکن‌ها انجام شد؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ رازآلود و سنجیده، توضیح روشن.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x705C",
+      "profile_id": "sheik",
+      "speaker_status": "شیخ، استنباط روایت معبد",
+      "speaker_evidence_fa": "شرح افسانه و مقدمهٔ افشای هویت زلدا؛ انتساب بافتی، بدون تأیید actor. مقابلهٔ مستقل تمام توکن‌ها انجام شد؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ رازآلود و سنجیده، توضیح روشن.",
+      "text_fragment_count": 33,
+      "status": "draft"
+    },
+    {
+      "id": "0x705D",
+      "profile_id": "sheik",
+      "speaker_status": "شیخ، استنباط روایت معبد",
+      "speaker_evidence_fa": "شرح افسانه و مقدمهٔ افشای هویت زلدا؛ انتساب بافتی، بدون تأیید actor. مقابلهٔ مستقل تمام توکن‌ها انجام شد؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ رازآلود و سنجیده، توضیح روشن.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x705E",
+      "profile_id": "sheik",
+      "speaker_status": "شیخ، استنباط روایت معبد",
+      "speaker_evidence_fa": "شرح افسانه و مقدمهٔ افشای هویت زلدا؛ انتساب بافتی، بدون تأیید actor. مقابلهٔ مستقل تمام توکن‌ها انجام شد؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ رازآلود و سنجیده، توضیح روشن.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x705F",
+      "profile_id": "sheik",
+      "speaker_status": "شیخ، استنباط روایت معبد",
+      "speaker_evidence_fa": "شرح افسانه و مقدمهٔ افشای هویت زلدا؛ انتساب بافتی، بدون تأیید actor. مقابلهٔ مستقل تمام توکن‌ها انجام شد؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ رازآلود و سنجیده، توضیح روشن.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x7060",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدای بزرگسال، استنباطی",
+      "speaker_evidence_fa": "افشای هویت، یادآوری فرار و هشدار نبرد گانون؛ actor مستقلاً تأیید نشده. مقابلهٔ مستقل تمام توکن‌ها انجام شد؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب، بزرگسالی: متین، صادق و در خطر کوتاه و مستقیم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7061",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدای بزرگسال، استنباطی",
+      "speaker_evidence_fa": "افشای هویت، یادآوری فرار و هشدار نبرد گانون؛ actor مستقلاً تأیید نشده. مقابلهٔ مستقل تمام توکن‌ها انجام شد؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب، بزرگسالی: متین، صادق و در خطر کوتاه و مستقیم.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x7062",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدای بزرگسال، استنباطی",
+      "speaker_evidence_fa": "افشای هویت، یادآوری فرار و هشدار نبرد گانون؛ actor مستقلاً تأیید نشده. مقابلهٔ مستقل تمام توکن‌ها انجام شد؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب، بزرگسالی: متین، صادق و در خطر کوتاه و مستقیم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7063",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدای بزرگسال، استنباطی",
+      "speaker_evidence_fa": "افشای هویت، یادآوری فرار و هشدار نبرد گانون؛ actor مستقلاً تأیید نشده. مقابلهٔ مستقل تمام توکن‌ها انجام شد؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب، بزرگسالی: متین، صادق و در خطر کوتاه و مستقیم.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x7064",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدای بزرگسال، استنباطی",
+      "speaker_evidence_fa": "افشای هویت، یادآوری فرار و هشدار نبرد گانون؛ actor مستقلاً تأیید نشده. مقابلهٔ مستقل تمام توکن‌ها انجام شد؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب، بزرگسالی: متین، صادق و در خطر کوتاه و مستقیم.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x7065",
+      "profile_id": "ganondorf",
+      "speaker_status": "گانون‌دورف، استنباطی",
+      "speaker_evidence_fa": "تعقیب زلدا طی هفت سال و دعوت تهدیدآمیز به دژ خود. مقابلهٔ مستقل تمام توکن‌ها انجام شد؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "custom_revised مصوب؛ سلطه‌جو و تحسین طعنه‌آمیز بدون تصویرسازی افزوده.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x7066",
+      "profile_id": "ganondorf",
+      "speaker_status": "گانون‌دورف، استنباطی",
+      "speaker_evidence_fa": "تعقیب زلدا طی هفت سال و دعوت تهدیدآمیز به دژ خود. مقابلهٔ مستقل تمام توکن‌ها انجام شد؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "custom_revised مصوب؛ سلطه‌جو و تحسین طعنه‌آمیز بدون تصویرسازی افزوده.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x7067",
+      "profile_id": "rauru",
+      "speaker_status": "رائورا، متنی/استنباطی",
+      "speaker_evidence_fa": "معرفی رائورا و توضیح فرزانگان؛ دعای پایانی 706C از توالی روایت استنباط شده، actor تأیید نشده. مقابلهٔ مستقل تمام توکن‌ها انجام شد؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ آرام، دقیق و باوقار؛ دعای پایانی رسمی.",
+      "text_fragment_count": 12,
+      "status": "draft"
+    },
+    {
+      "id": "0x7068",
+      "profile_id": "narration",
+      "speaker_status": "جای‌نگهدار فاقد نثر",
+      "speaker_evidence_fa": "متن منبع تنها شناسهٔ هگز است و عیناً حفظ شد. مقابلهٔ مستقل تمام توکن‌ها انجام شد؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "فاقد نثر؛ بدون ترجمه.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x7069",
+      "profile_id": "narration",
+      "speaker_status": "جای‌نگهدار فاقد نثر",
+      "speaker_evidence_fa": "متن منبع تنها شناسهٔ هگز است و عیناً حفظ شد. مقابلهٔ مستقل تمام توکن‌ها انجام شد؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "فاقد نثر؛ بدون ترجمه.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x706A",
+      "profile_id": "narration",
+      "speaker_status": "جای‌نگهدار فاقد نثر",
+      "speaker_evidence_fa": "متن منبع تنها شناسهٔ هگز است و عیناً حفظ شد. مقابلهٔ مستقل تمام توکن‌ها انجام شد؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "فاقد نثر؛ بدون ترجمه.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x706B",
+      "profile_id": "narration",
+      "speaker_status": "جای‌نگهدار فاقد نثر",
+      "speaker_evidence_fa": "متن منبع تنها شناسهٔ هگز است و عیناً حفظ شد. مقابلهٔ مستقل تمام توکن‌ها انجام شد؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "فاقد نثر؛ بدون ترجمه.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x706C",
+      "profile_id": "rauru",
+      "speaker_status": "رائورا، متنی/استنباطی",
+      "speaker_evidence_fa": "معرفی رائورا و توضیح فرزانگان؛ دعای پایانی 706C از توالی روایت استنباط شده، actor تأیید نشده. مقابلهٔ مستقل تمام توکن‌ها انجام شد؛ actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ آرام، دقیق و باوقار؛ دعای پایانی رسمی.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    }
+  ],
+  "final_assistant_checks": {
+    "agent_review_sha256": "1f8af7cb62921cac01853427ac6aa8699c825a89e0c29dbb194f882f73291150",
+    "source_structure": "passed",
+    "fixed_digit_sequence": "passed; thousands separators normalized",
+    "word_lint": "passed",
+    "inline_word_boundaries": "passed",
+    "nonprose_ids": [
+      "0x7068",
+      "0x7069",
+      "0x706A",
+      "0x706B"
+    ],
+    "human_approved": false,
+    "font_fit": "not-run; no private/font.json",
+    "in_game": "not-run"
+  },
+  "notes_fa": [
+    "مرجع ثابت helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88؛ هر پیام با تمام منبع و کنترل‌ها مقابله شد.",
+    "7053 و705D: King of Thieves/شاه دزدان موقت و موضوع باز است؛ King of Evil طبق مصوبه شاه اهریمن شد.",
+    "705E/705F: اجزای سه فروغ به فروغ شجاعت و فروغ بصیرت اصلاح شدند؛ رنگ و شکست خط حفظ است.",
+    "704F: محفل فرزانگان اصلاح شد؛ معبد روشنایی، پایهٔ زمان، برج گانون و سدهای پلید نام‌های توصیفی بدون مصوبهٔ مستقل‌اند.",
+    "7068..706B دقیقاً فاقد نثر و دست‌نخورده‌اند.",
+    "نگاشت actor قطعی نشده؛ 706C به رائورا از بافت پایانی نسبت داده شده. فونت و آزمون ROM/انسانی در دسترس نیست.",
+    "اعتبارسنجی مستقل ootfa.translation.validate_translation_segments با کاتالوگ و شمار قطعات گذشت؛ این پیش‌نویس به علت کاهش دامنهٔ نشست منتشر نشده است."
+  ]
+}
