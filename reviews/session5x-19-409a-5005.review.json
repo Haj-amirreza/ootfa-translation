@@ -1,0 +1,316 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/session5x-19-409a-5005.json",
+  "translation_sha256": "eee3cd4ef81d04b727c0a683fe793e990c0b22d1b30c671f677a6e6009906981",
+  "scope_fa": "بازبینی و بازنویسی از پیش‌نویس قدیمی با مقابلهٔ تک‌تک پیام‌ها و کنترل‌ها با منبع؛ تعویض اصطلاح به‌تنهایی پذیرش نیست.",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x409A",
+      "profile_id": "fishing-hole-man",
+      "speaker_status": "صاحب ماهیگیری (استنباطی)",
+      "speaker_evidence_fa": "گفتار صید و طعمه، جایزه، چوب و جریمهٔ کلاه؛ انتساب بافتی.",
+      "applied_tone_fa": "خودمانی و پرشور؛ اعتراض/شوخی دقیقاً به اقتضای متن.",
+      "text_fragment_count": 9,
+      "status": "draft"
+    },
+    {
+      "id": "0x409B",
+      "profile_id": "fishing-hole-man",
+      "speaker_status": "صاحب ماهیگیری (استنباطی)",
+      "speaker_evidence_fa": "گفتار صید و طعمه، جایزه، چوب و جریمهٔ کلاه؛ انتساب بافتی.",
+      "applied_tone_fa": "خودمانی و پرشور؛ اعتراض/شوخی دقیقاً به اقتضای متن.",
+      "text_fragment_count": 8,
+      "status": "draft"
+    },
+    {
+      "id": "0x409C",
+      "profile_id": "fishing-hole-man",
+      "speaker_status": "صاحب ماهیگیری (استنباطی)",
+      "speaker_evidence_fa": "گفتار صید و طعمه، جایزه، چوب و جریمهٔ کلاه؛ انتساب بافتی.",
+      "applied_tone_fa": "خودمانی و پرشور؛ اعتراض/شوخی دقیقاً به اقتضای متن.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x409D",
+      "profile_id": "narration",
+      "speaker_status": "سیستم/تابلو",
+      "speaker_evidence_fa": "قوانین، رکورد یا سؤال سیستمی تعامل/دریافت.",
+      "applied_tone_fa": "روایت روشن و خنثی با محاورهٔ ملایم در سؤال‌ها.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x409E",
+      "profile_id": "fishing-hole-man",
+      "speaker_status": "صاحب ماهیگیری (استنباطی)",
+      "speaker_evidence_fa": "گفتار صید و طعمه، جایزه، چوب و جریمهٔ کلاه؛ انتساب بافتی.",
+      "applied_tone_fa": "خودمانی و پرشور؛ اعتراض/شوخی دقیقاً به اقتضای متن.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x409F",
+      "profile_id": "fishing-hole-man",
+      "speaker_status": "صاحب ماهیگیری (استنباطی)",
+      "speaker_evidence_fa": "گفتار صید و طعمه، جایزه، چوب و جریمهٔ کلاه؛ انتساب بافتی.",
+      "applied_tone_fa": "خودمانی و پرشور؛ اعتراض/شوخی دقیقاً به اقتضای متن.",
+      "text_fragment_count": 12,
+      "status": "draft"
+    },
+    {
+      "id": "0x40A0",
+      "profile_id": "bonooru",
+      "speaker_status": "بونورو (صریح/ادامهٔ بافت)",
+      "speaker_evidence_fa": "معرفی Bonooru و حافظهٔ نوا؛ پیام‌های مرتبط از بافت مترسک.",
+      "applied_tone_fa": "شاد، خودمانی و موسیقی‌دوست؛ پاداش و حافظه مطابق منبع.",
+      "text_fragment_count": 11,
+      "status": "draft"
+    },
+    {
+      "id": "0x40A1",
+      "profile_id": "bonooru",
+      "speaker_status": "بونورو (صریح/ادامهٔ بافت)",
+      "speaker_evidence_fa": "معرفی Bonooru و حافظهٔ نوا؛ پیام‌های مرتبط از بافت مترسک.",
+      "applied_tone_fa": "شاد، خودمانی و موسیقی‌دوست؛ پاداش و حافظه مطابق منبع.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x40A2",
+      "profile_id": "bonooru",
+      "speaker_status": "بونورو (صریح/ادامهٔ بافت)",
+      "speaker_evidence_fa": "معرفی Bonooru و حافظهٔ نوا؛ پیام‌های مرتبط از بافت مترسک.",
+      "applied_tone_fa": "شاد، خودمانی و موسیقی‌دوست؛ پاداش و حافظه مطابق منبع.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x40A3",
+      "profile_id": "bonooru",
+      "speaker_status": "بونورو (صریح/ادامهٔ بافت)",
+      "speaker_evidence_fa": "معرفی Bonooru و حافظهٔ نوا؛ پیام‌های مرتبط از بافت مترسک.",
+      "applied_tone_fa": "شاد، خودمانی و موسیقی‌دوست؛ پاداش و حافظه مطابق منبع.",
+      "text_fragment_count": 9,
+      "status": "draft"
+    },
+    {
+      "id": "0x40A4",
+      "profile_id": "bonooru",
+      "speaker_status": "بونورو (صریح/ادامهٔ بافت)",
+      "speaker_evidence_fa": "معرفی Bonooru و حافظهٔ نوا؛ پیام‌های مرتبط از بافت مترسک.",
+      "applied_tone_fa": "شاد، خودمانی و موسیقی‌دوست؛ پاداش و حافظه مطابق منبع.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x40A5",
+      "profile_id": "bonooru",
+      "speaker_status": "بونورو (صریح/ادامهٔ بافت)",
+      "speaker_evidence_fa": "معرفی Bonooru و حافظهٔ نوا؛ پیام‌های مرتبط از بافت مترسک.",
+      "applied_tone_fa": "شاد، خودمانی و موسیقی‌دوست؛ پاداش و حافظه مطابق منبع.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x40A6",
+      "profile_id": "bonooru",
+      "speaker_status": "بونورو (صریح/ادامهٔ بافت)",
+      "speaker_evidence_fa": "معرفی Bonooru و حافظهٔ نوا؛ پیام‌های مرتبط از بافت مترسک.",
+      "applied_tone_fa": "شاد، خودمانی و موسیقی‌دوست؛ پاداش و حافظه مطابق منبع.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x40A7",
+      "profile_id": "bonooru",
+      "speaker_status": "بونورو (صریح/ادامهٔ بافت)",
+      "speaker_evidence_fa": "معرفی Bonooru و حافظهٔ نوا؛ پیام‌های مرتبط از بافت مترسک.",
+      "applied_tone_fa": "شاد، خودمانی و موسیقی‌دوست؛ پاداش و حافظه مطابق منبع.",
+      "text_fragment_count": 14,
+      "status": "draft"
+    },
+    {
+      "id": "0x40A8",
+      "profile_id": "bonooru",
+      "speaker_status": "بونورو (صریح/ادامهٔ بافت)",
+      "speaker_evidence_fa": "معرفی Bonooru و حافظهٔ نوا؛ پیام‌های مرتبط از بافت مترسک.",
+      "applied_tone_fa": "شاد، خودمانی و موسیقی‌دوست؛ پاداش و حافظه مطابق منبع.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x40A9",
+      "profile_id": "ambiguous",
+      "speaker_status": "قورباغه‌های خواننده (هویت گروه صریح)",
+      "speaker_evidence_fa": "اشارهٔ صریح به frogs و آوای ribbit؛ پروفایل مستقل قورباغه در مرجع موجود نیست.",
+      "applied_tone_fa": "بازیگوش و موسیقایی با محاورهٔ ملایم؛ آوای قور حفظ شد.",
+      "text_fragment_count": 8,
+      "status": "draft"
+    },
+    {
+      "id": "0x40AA",
+      "profile_id": "ambiguous",
+      "speaker_status": "قورباغه‌های خواننده (هویت گروه صریح)",
+      "speaker_evidence_fa": "اشارهٔ صریح به frogs و آوای ribbit؛ پروفایل مستقل قورباغه در مرجع موجود نیست.",
+      "applied_tone_fa": "بازیگوش و موسیقایی با محاورهٔ ملایم؛ آوای قور حفظ شد.",
+      "text_fragment_count": 8,
+      "status": "draft"
+    },
+    {
+      "id": "0x40AB",
+      "profile_id": "ambiguous",
+      "speaker_status": "قورباغه‌های خواننده (هویت گروه صریح)",
+      "speaker_evidence_fa": "اشارهٔ صریح به frogs و آوای ribbit؛ پروفایل مستقل قورباغه در مرجع موجود نیست.",
+      "applied_tone_fa": "بازیگوش و موسیقایی با محاورهٔ ملایم؛ آوای قور حفظ شد.",
+      "text_fragment_count": 8,
+      "status": "draft"
+    },
+    {
+      "id": "0x40AC",
+      "profile_id": "ambiguous",
+      "speaker_status": "قورباغه‌های خواننده (هویت گروه صریح)",
+      "speaker_evidence_fa": "اشارهٔ صریح به frogs و آوای ribbit؛ پروفایل مستقل قورباغه در مرجع موجود نیست.",
+      "applied_tone_fa": "بازیگوش و موسیقایی با محاورهٔ ملایم؛ آوای قور حفظ شد.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x40AD",
+      "profile_id": "bonooru",
+      "speaker_status": "بونورو (صریح/ادامهٔ بافت)",
+      "speaker_evidence_fa": "معرفی Bonooru و حافظهٔ نوا؛ پیام‌های مرتبط از بافت مترسک.",
+      "applied_tone_fa": "شاد، خودمانی و موسیقی‌دوست؛ پاداش و حافظه مطابق منبع.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x40AE",
+      "profile_id": "narration",
+      "speaker_status": "سیستم/تابلو",
+      "speaker_evidence_fa": "قوانین، رکورد یا سؤال سیستمی تعامل/دریافت.",
+      "applied_tone_fa": "روایت روشن و خنثی با محاورهٔ ملایم در سؤال‌ها.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x40AF",
+      "profile_id": "fishing-hole-man",
+      "speaker_status": "صاحب ماهیگیری (استنباطی)",
+      "speaker_evidence_fa": "گفتار صید و طعمه، جایزه، چوب و جریمهٔ کلاه؛ انتساب بافتی.",
+      "applied_tone_fa": "خودمانی و پرشور؛ اعتراض/شوخی دقیقاً به اقتضای متن.",
+      "text_fragment_count": 8,
+      "status": "draft"
+    },
+    {
+      "id": "0x40B0",
+      "profile_id": "fishing-hole-man",
+      "speaker_status": "صاحب ماهیگیری (استنباطی)",
+      "speaker_evidence_fa": "گفتار صید و طعمه، جایزه، چوب و جریمهٔ کلاه؛ انتساب بافتی.",
+      "applied_tone_fa": "خودمانی و پرشور؛ اعتراض/شوخی دقیقاً به اقتضای متن.",
+      "text_fragment_count": 9,
+      "status": "draft"
+    },
+    {
+      "id": "0x40B1",
+      "profile_id": "narration",
+      "speaker_status": "سیستم/تابلو",
+      "speaker_evidence_fa": "قوانین، رکورد یا سؤال سیستمی تعامل/دریافت.",
+      "applied_tone_fa": "روایت روشن و خنثی با محاورهٔ ملایم در سؤال‌ها.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x40B2",
+      "profile_id": "fishing-hole-man",
+      "speaker_status": "صاحب ماهیگیری (استنباطی)",
+      "speaker_evidence_fa": "گفتار صید و طعمه، جایزه، چوب و جریمهٔ کلاه؛ انتساب بافتی.",
+      "applied_tone_fa": "خودمانی و پرشور؛ اعتراض/شوخی دقیقاً به اقتضای متن.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x40B3",
+      "profile_id": "fishing-hole-man",
+      "speaker_status": "صاحب ماهیگیری (استنباطی)",
+      "speaker_evidence_fa": "گفتار صید و طعمه، جایزه، چوب و جریمهٔ کلاه؛ انتساب بافتی.",
+      "applied_tone_fa": "خودمانی و پرشور؛ اعتراض/شوخی دقیقاً به اقتضای متن.",
+      "text_fragment_count": 8,
+      "status": "draft"
+    },
+    {
+      "id": "0x5000",
+      "profile_id": "ambiguous",
+      "speaker_status": "یکی از برادران آهنگساز؛ شارپ/فلت نامشخص",
+      "speaker_evidence_fa": "روح دربارهٔ نوای آفتاب توضیح می‌دهد؛ هر دو پروفایل sharp و flat خوانده شد ولی تمایز فرد از این متن احراز نشد.",
+      "applied_tone_fa": "ابتدا فریاد متعجب، سپس راهنمایی آرام و روشن.",
+      "text_fragment_count": 17,
+      "status": "draft"
+    },
+    {
+      "id": "0x5001",
+      "profile_id": "dampe",
+      "speaker_status": "دامپه (5003 امضای صریح؛ 5001 استنباطی)",
+      "speaker_evidence_fa": "گنج کش‌آمدنی/جمع‌شدنی در قبر و امضای Dampé؛ انتساب 5001 بافتی است.",
+      "applied_tone_fa": "خوش‌مشرب و علاقه‌مند به یافتهٔ عجیب؛ یادداشت ساده و دعوت‌کننده.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x5002",
+      "profile_id": "narration",
+      "speaker_status": "سیستم/تابلو",
+      "speaker_evidence_fa": "قوانین، رکورد یا سؤال سیستمی تعامل/دریافت.",
+      "applied_tone_fa": "روایت روشن و خنثی با محاورهٔ ملایم در سؤال‌ها.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x5003",
+      "profile_id": "dampe",
+      "speaker_status": "دامپه (5003 امضای صریح؛ 5001 استنباطی)",
+      "speaker_evidence_fa": "گنج کش‌آمدنی/جمع‌شدنی در قبر و امضای Dampé؛ انتساب 5001 بافتی است.",
+      "applied_tone_fa": "خوش‌مشرب و علاقه‌مند به یافتهٔ عجیب؛ یادداشت ساده و دعوت‌کننده.",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x5004",
+      "profile_id": "narration",
+      "speaker_status": "سیستم/تابلو",
+      "speaker_evidence_fa": "قوانین، رکورد یا سؤال سیستمی تعامل/دریافت.",
+      "applied_tone_fa": "روایت روشن و خنثی با محاورهٔ ملایم در سؤال‌ها.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x5005",
+      "profile_id": "narration",
+      "speaker_status": "سیستم/تابلو",
+      "speaker_evidence_fa": "قوانین، رکورد یا سؤال سیستمی تعامل/دریافت.",
+      "applied_tone_fa": "روایت روشن و خنثی با محاورهٔ ملایم در سؤال‌ها.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    }
+  ],
+  "final_assistant_checks": {
+    "agent_review_sha256": "c338a8100b9ae339c90b057d2359326c367548b8f440e8410d1e09a6aee58b2b",
+    "source_structure": "passed",
+    "fixed_digit_sequence": "passed",
+    "word_lint": "passed",
+    "inline_word_boundaries": "passed",
+    "nonprose_ids": [],
+    "human_approved": false,
+    "font_fit": "not-run; no private/font.json",
+    "in_game": "not-run"
+  },
+  "notes_fa": [
+    "مرجع cb61ded3cafe9784c5122bc0a3f21c37a42ecf88؛ bonooru، fishing-hole-man، dampe، sharp و flat خوانده شد. دامپه انتخاب D مصوب؛ بقیه الگوی عمومی‌اند.",
+    "۳۲ پیام با متن کامل/کنترل/رنگ مقابله شد؛ keepsake فقط یادگاری رنگی است؛ Sun's Song طبق واژه‌نامه نوای آفتاب و Poe شبح شد. وزن‌های زنده و جریمهٔ ۵۰ روپی ثابت‌اند.",
+    "قورباغه‌ها پروفایل مستقل ندارند؛ شارپ/فلت در 5000 تفکیک نشده‌اند و ambiguous ثبت شد. بونورو/پی‌یر و لوچ هایرول نام‌های توصیفی/موقت‌اند.",
+    "فونت حاضر نیست؛ عرض، اجرا و تأیید انسانی انجام نشده است."
+  ]
+}
