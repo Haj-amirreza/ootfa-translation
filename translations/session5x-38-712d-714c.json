@@ -1,0 +1,309 @@
+{
+  "format": "ootfa-translation-segments-v1",
+  "entries": [
+    {
+      "id": "0x712D",
+      "source_sha256": "16b59fe6c00fa32b066e934c0b730586838f8fb13708584bae57578f082940ed",
+      "texts": [
+        "وا ها ها!",
+        "کار و کاسبی چطوره،",
+        "آقای قهرمان؟",
+        "ها ها ها!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x712E",
+      "source_sha256": "b32e05dee0ec4c74a28b2486c740d131333e296cd3456a88f67fba92c033bee0",
+      "texts": [
+        "سر پستم.",
+        "می‌فهمی؟",
+        "سر پستم!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x712F",
+      "source_sha256": "651e6677c33eaddd3d9fb9b143a42df259a659db48a4ea333b6c53e1564b3184",
+      "texts": [
+        "هوم، خب، راستش نمی‌دونم",
+        "دربارهٔ این یکی چی بگم..."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x7130",
+      "source_sha256": "d691bbeb22f22bfcf69cf1615f2470999ff0d689ef599746ed458fc146ee5317",
+      "texts": [
+        "اوه، وای! چه نازه!",
+        "ولی کوکوها خیلی نازترن!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x7131",
+      "source_sha256": "594c54740b0c11c1c5a72fa46b62c4cc27cf999344e1300d9f723cb90f5856e2",
+      "texts": [
+        "ها، چی؟",
+        "ناراحتی؟",
+        "خوشحالی؟",
+        "راستش نمی‌تونم بفهمم..."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x7132",
+      "source_sha256": "0217e8ffe69ddc2eec01f7bae7c08835ad7274a2c29c50cbe8e091fd9199b409",
+      "texts": [
+        "ببخش، راستش خیلی",
+        "به اون علاقه ندارم."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x7133",
+      "source_sha256": "655c32e929ab0c99ff22253c59468cfab506cd5293288ae7d0045942004bd59a",
+      "texts": [
+        "اون بچه که توی آرامستان",
+        "بازی می‌کنه، دربارهٔ صورتش",
+        "یک چیزی می‌گفت..."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x7134",
+      "source_sha256": "cf40879d31b3ad7ea77b4a311b95d2298687d53299792fe6b3e48dfa178a415d",
+      "texts": [
+        "من واقعاً آدم خوبی‌ام.",
+        "باورم نمی‌کنی؟"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x7135",
+      "source_sha256": "441749b5d7f65d7dc74644f33ae0cc5f548d433b3841a7c79594f7b8496f6633",
+      "texts": [
+        "واااای!",
+        "فکر کردم اون پیرزنی!",
+        "این‌طوری من رو نترسون!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x7136",
+      "source_sha256": "c1b9a46734240764767f115dd094f624ca4f2ff9eeadc7b850b999f436d9abcd",
+      "texts": [
+        "یادمه پدرم دربارهٔ یک",
+        "شمشیرساز حرف می‌زد... ولی",
+        "به‌هرحال خیلی برام",
+        "مهم نیست."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x7137",
+      "source_sha256": "1697bdf27a4f19b5fa866f509b98393fcdbe510a1f1034def9b6cdc0436eedf7",
+      "texts": [
+        "من از هیچ هیولای جنگلی",
+        "نمی‌ترسم! می‌خوای",
+        "من رو دست بندازی؟"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x7138",
+      "source_sha256": "3c15f1a22dbeb09b8ffed00c06be6ffcd86184b4c26bc9c96f6ff976282106e0",
+      "texts": [
+        "اون چیه؟ از اینجا",
+        "خوب نمی‌تونم ببینمش..."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x7139",
+      "source_sha256": "ed427f370bd1f86e6c1fa85a4139c2365faafc1fabcc91b787829e3a65f49a9d",
+      "texts": [
+        "باز هم سلام! امروز چطوری؟"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x713A",
+      "source_sha256": "f1a02a4ba24f057c384536dbb2e0e053599079481be58d71eb091a050c163eeb",
+      "texts": [
+        "امروز همه‌چیز روبه‌راهه!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x713B",
+      "source_sha256": "578b69cd9d62d8fe01236b84362690909cec62aad08cc66c5262f4008fb2ee1d",
+      "texts": [
+        "خسته‌م... خیلی خسته‌م..."
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x713C",
+      "source_sha256": "56dc5ab5b31877de34d6df0964d814f3018e548297ebaa9eb9331e51f1142ff3",
+      "texts": [
+        "هیچ اهمیتی به",
+        "روباه‌ها نمی‌دم!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x713D",
+      "source_sha256": "0d3b11473369447b1a7c57dd4e1f2dcce7522fe0608938ff3ca0f34f7f93c7e6",
+      "texts": [
+        "چقدر آزاردهنده‌ست!",
+        "چشمم رو اذیت می‌کنه!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x713E",
+      "source_sha256": "d435809811f594305abf9fe8ffb798e3f6feded9321438a8d96c758e613fce6b",
+      "texts": [
+        "خیلی خوش‌قیافه‌ست!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x713F",
+      "source_sha256": "928615164e93bb3e014311af0ab653410f56aabbe4fbf1a4679178b411152529",
+      "texts": [
+        "واااای!",
+        "تو چت شده؟",
+        "اخلاقت بده؟"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x7140",
+      "source_sha256": "fb11c1f64eb8d451b3f75c7acd8e3f0a0241b4fb86a1d568c15aeb5572d2d02e",
+      "texts": [
+        "احمق!",
+        "وقتی با کسی حرف می‌زنی،",
+        "باید توی چشم‌هاش نگاه کنی!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x7141",
+      "source_sha256": "eb67a5ac470654c14a6dbdde7a8d0e553c1816c4b54ecab40a76bbeba639bc7c",
+      "texts": [
+        "احمق!",
+        "وقتی با کسی حرف می‌زنی،",
+        "نباید بهش زل بزنی!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x7142",
+      "source_sha256": "f04be4357d2c4f1a666c3c24c8fc86355d7a787b85738c2e1f8c705444f33b96",
+      "texts": [
+        "احمق!",
+        "وقتی با کسی حرف می‌زنی،",
+        "باید نقابت رو برداری!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x7143",
+      "source_sha256": "cf1b7b0dca4a598f9b3e55c8fbdb8921eedba89c517ef5b7ce9daae3442c75b9",
+      "texts": [
+        "احمق!",
+        "نمی‌دونم چرا این رو بهت",
+        "می‌گم، ولی... هستی دیگه!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x7144",
+      "source_sha256": "e054c39ea3331ffa8ecf9552a8b5dd1ae6d47bfb2f05a2661cc648b2dbc6048b",
+      "texts": [
+        "اون رو از کجا آوردی؟",
+        "چی؟",
+        "نقابه؟"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x7145",
+      "source_sha256": "fa8c06da506e62cbb8fe35b6b94caedc30a4ff652c4bafe5becb565b2ba02348",
+      "texts": [
+        "اوه، راحتم بذار...",
+        "نمی‌بینی الان",
+        "غرق موسیقی‌ام؟"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x7146",
+      "source_sha256": "1c5a6db7674eb63b9faffd11f47c1d2b260be691f9abd3288ecb273f641fd169",
+      "texts": [
+        "نقاب هم مثل ساز موسیقیه؛",
+        "شخصیت صاحبش رو",
+        "نشون می‌ده. بچه، از",
+        "ابتکارت خوشم می‌آد!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x7147",
+      "source_sha256": "934a0a9bbf9b6c4c99778ebc8e71977e5707464b230ca078ee0fc52d84557196",
+      "texts": [
+        "چه سر بزرگی!",
+        "چطور از اون در رد شدی؟!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x7148",
+      "source_sha256": "538f7c4c7b8f28fc63fd5b763d6b119f3daea0c28f12cc97984e74b60a40d1ae",
+      "texts": [
+        "پسرجون، از روباه‌ها متنفرم!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x7149",
+      "source_sha256": "ae2e1f4a15dd588fde02a631a6194a603095150b64afc5a925eb148528e38692",
+      "texts": [
+        "اگه این آزاردهنده‌ترین",
+        "چهره‌ای نباشه که توی عمرم",
+        "دیدم، پس نمی‌دونم",
+        "چی هست!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x714A",
+      "source_sha256": "dc14b7199726e421482d4f0ca70876c7dcd574a59231feff638364b5741d990f",
+      "texts": [
+        "هی، عجب چهرهٔ خوبی",
+        "داری، پسرجون!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x714B",
+      "source_sha256": "b0346cdae1fce5c0adbdeb9c7a8f31847df316e18ce288af8f0e39b0b40db173",
+      "texts": [
+        "شکایتی داری؟",
+        "خب، حرفت رو بزن!"
+      ],
+      "status": "draft"
+    },
+    {
+      "id": "0x714C",
+      "source_sha256": "a620fa8fb84bc0ff69c1c0e36498fba7ad74bc6996f76ecd6651ce6bc7f3b9d8",
+      "texts": [
+        "لطفاً دست از بازی بردار",
+        "و نفرینمون رو بشکن!"
+      ],
+      "status": "draft"
+    }
+  ]
+}

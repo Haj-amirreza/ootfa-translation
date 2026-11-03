@@ -1,0 +1,317 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/session5x-38-712d-714c.json",
+  "translation_sha256": "7110c10544b5c55645cad96a2e1c190dfc45925f6484aeba60acad9eab275888",
+  "scope_fa": "بازبینی و بازنویسی از پیش‌نویس قدیمی با مقابلهٔ تک‌تک پیام‌ها و کنترل‌ها با منبع؛ تعویض اصطلاح به‌تنهایی پذیرش نیست.",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x712D",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش نقاب یا گفتار کوتاه؛ از متن به‌تنهایی بازیگر دقیق تأیید نمی‌شود.",
+      "applied_tone_fa": "کوتاه و محاوره‌ای؛ تعجب، تندی یا خستگی به اندازهٔ اصل.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x712E",
+      "profile_id": "hylian-soldiers",
+      "speaker_status": "نگهبان نامشخص",
+      "speaker_evidence_fa": "تکرار صریح «سر پستم» نقش نگهبانی را می‌رساند؛ فرد دقیق تأیید نشده.",
+      "applied_tone_fa": "کوتاه، محکم و تأکیدی مطابق پروندهٔ عمومی سربازان.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x712F",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش نقاب یا گفتار کوتاه؛ از متن به‌تنهایی بازیگر دقیق تأیید نمی‌شود.",
+      "applied_tone_fa": "کوتاه و محاوره‌ای؛ تعجب، تندی یا خستگی به اندازهٔ اصل.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x7130",
+      "profile_id": "cucco-lady",
+      "speaker_status": "احتمالاً بانوی مرغ‌ها؛ تأییدنشده",
+      "speaker_evidence_fa": "ترجیح آشکار کوکوها به نقاب؛ انتساب استنباطی است.",
+      "applied_tone_fa": "صمیمی و مشتاق کوکوها مطابق پروندهٔ عمومی.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x7131",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش نقاب یا گفتار کوتاه؛ از متن به‌تنهایی بازیگر دقیق تأیید نمی‌شود.",
+      "applied_tone_fa": "کوتاه و محاوره‌ای؛ تعجب، تندی یا خستگی به اندازهٔ اصل.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x7132",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش نقاب یا گفتار کوتاه؛ از متن به‌تنهایی بازیگر دقیق تأیید نمی‌شود.",
+      "applied_tone_fa": "کوتاه و محاوره‌ای؛ تعجب، تندی یا خستگی به اندازهٔ اصل.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x7133",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش نقاب یا گفتار کوتاه؛ از متن به‌تنهایی بازیگر دقیق تأیید نمی‌شود.",
+      "applied_tone_fa": "کوتاه و محاوره‌ای؛ تعجب، تندی یا خستگی به اندازهٔ اصل.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7134",
+      "profile_id": "grog",
+      "speaker_status": "احتمالاً پسر استاد نجار؛ تأییدنشده",
+      "speaker_evidence_fa": "آدم خوب، پیرزن، پدر و شمشیرساز در توالی واکنش‌ها؛ نگاشت actor مستقیم بررسی نشده.",
+      "applied_tone_fa": "کم‌حوصله و تودار با واکنش ترس در جای خود، مطابق پروندهٔ عمومی.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x7135",
+      "profile_id": "grog",
+      "speaker_status": "احتمالاً پسر استاد نجار؛ تأییدنشده",
+      "speaker_evidence_fa": "آدم خوب، پیرزن، پدر و شمشیرساز در توالی واکنش‌ها؛ نگاشت actor مستقیم بررسی نشده.",
+      "applied_tone_fa": "کم‌حوصله و تودار با واکنش ترس در جای خود، مطابق پروندهٔ عمومی.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7136",
+      "profile_id": "grog",
+      "speaker_status": "احتمالاً پسر استاد نجار؛ تأییدنشده",
+      "speaker_evidence_fa": "آدم خوب، پیرزن، پدر و شمشیرساز در توالی واکنش‌ها؛ نگاشت actor مستقیم بررسی نشده.",
+      "applied_tone_fa": "کم‌حوصله و تودار با واکنش ترس در جای خود، مطابق پروندهٔ عمومی.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x7137",
+      "profile_id": "grog",
+      "speaker_status": "احتمالاً پسر استاد نجار؛ تأییدنشده",
+      "speaker_evidence_fa": "آدم خوب، پیرزن، پدر و شمشیرساز در توالی واکنش‌ها؛ نگاشت actor مستقیم بررسی نشده.",
+      "applied_tone_fa": "کم‌حوصله و تودار با واکنش ترس در جای خود، مطابق پروندهٔ عمومی.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7138",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش نقاب یا گفتار کوتاه؛ از متن به‌تنهایی بازیگر دقیق تأیید نمی‌شود.",
+      "applied_tone_fa": "کوتاه و محاوره‌ای؛ تعجب، تندی یا خستگی به اندازهٔ اصل.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x7139",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش نقاب یا گفتار کوتاه؛ از متن به‌تنهایی بازیگر دقیق تأیید نمی‌شود.",
+      "applied_tone_fa": "کوتاه و محاوره‌ای؛ تعجب، تندی یا خستگی به اندازهٔ اصل.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x713A",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش نقاب یا گفتار کوتاه؛ از متن به‌تنهایی بازیگر دقیق تأیید نمی‌شود.",
+      "applied_tone_fa": "کوتاه و محاوره‌ای؛ تعجب، تندی یا خستگی به اندازهٔ اصل.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x713B",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش نقاب یا گفتار کوتاه؛ از متن به‌تنهایی بازیگر دقیق تأیید نمی‌شود.",
+      "applied_tone_fa": "کوتاه و محاوره‌ای؛ تعجب، تندی یا خستگی به اندازهٔ اصل.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x713C",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش نقاب یا گفتار کوتاه؛ از متن به‌تنهایی بازیگر دقیق تأیید نمی‌شود.",
+      "applied_tone_fa": "کوتاه و محاوره‌ای؛ تعجب، تندی یا خستگی به اندازهٔ اصل.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x713D",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش نقاب یا گفتار کوتاه؛ از متن به‌تنهایی بازیگر دقیق تأیید نمی‌شود.",
+      "applied_tone_fa": "کوتاه و محاوره‌ای؛ تعجب، تندی یا خستگی به اندازهٔ اصل.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x713E",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش نقاب یا گفتار کوتاه؛ از متن به‌تنهایی بازیگر دقیق تأیید نمی‌شود.",
+      "applied_tone_fa": "کوتاه و محاوره‌ای؛ تعجب، تندی یا خستگی به اندازهٔ اصل.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x713F",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش نقاب یا گفتار کوتاه؛ از متن به‌تنهایی بازیگر دقیق تأیید نمی‌شود.",
+      "applied_tone_fa": "کوتاه و محاوره‌ای؛ تعجب، تندی یا خستگی به اندازهٔ اصل.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7140",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش نقاب یا گفتار کوتاه؛ از متن به‌تنهایی بازیگر دقیق تأیید نمی‌شود.",
+      "applied_tone_fa": "کوتاه و محاوره‌ای؛ تعجب، تندی یا خستگی به اندازهٔ اصل.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7141",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش نقاب یا گفتار کوتاه؛ از متن به‌تنهایی بازیگر دقیق تأیید نمی‌شود.",
+      "applied_tone_fa": "کوتاه و محاوره‌ای؛ تعجب، تندی یا خستگی به اندازهٔ اصل.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7142",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش نقاب یا گفتار کوتاه؛ از متن به‌تنهایی بازیگر دقیق تأیید نمی‌شود.",
+      "applied_tone_fa": "کوتاه و محاوره‌ای؛ تعجب، تندی یا خستگی به اندازهٔ اصل.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7143",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش نقاب یا گفتار کوتاه؛ از متن به‌تنهایی بازیگر دقیق تأیید نمی‌شود.",
+      "applied_tone_fa": "کوتاه و محاوره‌ای؛ تعجب، تندی یا خستگی به اندازهٔ اصل.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7144",
+      "profile_id": "guru-guru",
+      "speaker_status": "احتمالاً مرد آسیاب؛ تأییدنشده",
+      "speaker_evidence_fa": "غرق ریتم بودن و قیاس نقاب با ساز، در توالی واکنش‌های مرد آسیاب استنباط می‌شود.",
+      "applied_tone_fa": "موسیقی‌دوست و خودمانی؛ مزاحمت را کوتاه پس می‌زند.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7145",
+      "profile_id": "guru-guru",
+      "speaker_status": "احتمالاً مرد آسیاب؛ تأییدنشده",
+      "speaker_evidence_fa": "غرق ریتم بودن و قیاس نقاب با ساز، در توالی واکنش‌های مرد آسیاب استنباط می‌شود.",
+      "applied_tone_fa": "موسیقی‌دوست و خودمانی؛ مزاحمت را کوتاه پس می‌زند.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7146",
+      "profile_id": "guru-guru",
+      "speaker_status": "احتمالاً مرد آسیاب؛ تأییدنشده",
+      "speaker_evidence_fa": "غرق ریتم بودن و قیاس نقاب با ساز، در توالی واکنش‌های مرد آسیاب استنباط می‌شود.",
+      "applied_tone_fa": "موسیقی‌دوست و خودمانی؛ مزاحمت را کوتاه پس می‌زند.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x7147",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش نقاب یا گفتار کوتاه؛ از متن به‌تنهایی بازیگر دقیق تأیید نمی‌شود.",
+      "applied_tone_fa": "کوتاه و محاوره‌ای؛ تعجب، تندی یا خستگی به اندازهٔ اصل.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x7148",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش نقاب یا گفتار کوتاه؛ از متن به‌تنهایی بازیگر دقیق تأیید نمی‌شود.",
+      "applied_tone_fa": "کوتاه و محاوره‌ای؛ تعجب، تندی یا خستگی به اندازهٔ اصل.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x7149",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش نقاب یا گفتار کوتاه؛ از متن به‌تنهایی بازیگر دقیق تأیید نمی‌شود.",
+      "applied_tone_fa": "کوتاه و محاوره‌ای؛ تعجب، تندی یا خستگی به اندازهٔ اصل.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x714A",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش نقاب یا گفتار کوتاه؛ از متن به‌تنهایی بازیگر دقیق تأیید نمی‌شود.",
+      "applied_tone_fa": "کوتاه و محاوره‌ای؛ تعجب، تندی یا خستگی به اندازهٔ اصل.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x714B",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش نقاب یا گفتار کوتاه؛ از متن به‌تنهایی بازیگر دقیق تأیید نمی‌شود.",
+      "applied_tone_fa": "کوتاه و محاوره‌ای؛ تعجب، تندی یا خستگی به اندازهٔ اصل.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x714C",
+      "profile_id": "skulltula-house",
+      "speaker_status": "عضو نامشخص خاندان نفرین‌شده",
+      "speaker_evidence_fa": "درخواست شکستن نفرین جمعی با بافت خاندان نفرین‌شده سازگار است؛ عضو دقیق روشن نیست.",
+      "applied_tone_fa": "خواهش جدی و کمی بی‌حوصله مطابق پروندهٔ عمومی خاندان.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    }
+  ],
+  "final_assistant_checks": {
+    "agent_review_sha256": "9b34a90e51cdfe2e5783ee65a0369e8547f5641f53d99e0ca6502e820bc45faa",
+    "source_structure": "passed",
+    "fixed_digit_sequence": "passed; thousands separators normalized",
+    "word_lint": "passed",
+    "inline_word_boundaries": "passed",
+    "nonprose_ids": [],
+    "human_approved": false,
+    "font_fit": "not-run; no private/font.json",
+    "in_game": "not-run"
+  },
+  "notes_fa": [
+    "QA مستقل: هر۳۲پیام/قطعه/کنترل با منبع بازخوانی شد؛ واکنش‌های کوتاه فاقد هویت مشخص همچنان ambiguous ماندند.",
+    "7134 شناسهٔ مفرد خوبی‌ام با نیم‌فاصله روشن شد؛7145 in a groove با غرق موسیقی‌ام طبیعی شد؛714B speak up به حرفت رو بزن برگردانده شد تا بلندی صدا به متن افزوده نشود.",
+    "لحن بانوی کوکوها،گراگ،مرد آسیاب،سرباز و خاندان تارتن از پرونده‌های عمومی خوانده شد؛ هیچ‌کدام تأیید فردی ندارند؛ انتساب‌های بافتی و احتمالی حفظ شد.",
+    "7140..7143 تفاوت نگاه‌کردن به چشم/زل‌نزدن/برداشتن نقاب و شوخی احمق‌خواندن حفظ شد.",
+    "فونت غایب؛ سنجش عرض، بازی و تأیید انسانی انجام نشده؛ همه draft هستند."
+  ]
+}
