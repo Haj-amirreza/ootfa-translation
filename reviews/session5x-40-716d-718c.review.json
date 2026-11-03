@@ -1,0 +1,318 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/session5x-40-716d-718c.json",
+  "translation_sha256": "5eef6294ff74d38f7b26d676816dcf6dbd4bc3b79390422243b127abd9f38ec6",
+  "scope_fa": "",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x716D",
+      "profile_id": "graveyard-boy",
+      "speaker_status": "پسر آرامستان (احتمالی)",
+      "speaker_evidence_fa": "پسرِ نقاب‌دار از نقاب خود و ترسناک‌شدن می‌گوید؛ انتساب احتمالی به پسر آرامستان از زنجیرهٔ نقاب، actor تأیید نشده.",
+      "applied_tone_fa": "الگوی عمومی غیرمصوب فردی؛ کودکانه و ذوق‌زده، با خنده.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x716E",
+      "profile_id": "graveyard-boy",
+      "speaker_status": "پسر آرامستان (احتمالی)",
+      "speaker_evidence_fa": "پسرِ نقاب‌دار از نقاب خود و ترسناک‌شدن می‌گوید؛ انتساب احتمالی به پسر آرامستان از زنجیرهٔ نقاب، actor تأیید نشده.",
+      "applied_tone_fa": "الگوی عمومی غیرمصوب فردی؛ کودکانه و ذوق‌زده، با خنده.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x716F",
+      "profile_id": "graveyard-boy",
+      "speaker_status": "پسر آرامستان (احتمالی)",
+      "speaker_evidence_fa": "پسرِ نقاب‌دار از نقاب خود و ترسناک‌شدن می‌گوید؛ انتساب احتمالی به پسر آرامستان از زنجیرهٔ نقاب، actor تأیید نشده.",
+      "applied_tone_fa": "الگوی عمومی غیرمصوب فردی؛ کودکانه و ذوق‌زده، با خنده.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7170",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدای کودک (احتمالی)",
+      "speaker_evidence_fa": "واکنش‌های خنده‌دار کودکانه و اشاره به پنهانی گذشتن از نگهبان‌ها با زلدای کودک سازگار است؛ انتساب بافتی، actor تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ زلدای کودک صمیمی، بازیگوش و کنجکاو.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7171",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدای کودک (احتمالی)",
+      "speaker_evidence_fa": "واکنش‌های خنده‌دار کودکانه و اشاره به پنهانی گذشتن از نگهبان‌ها با زلدای کودک سازگار است؛ انتساب بافتی، actor تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ زلدای کودک صمیمی، بازیگوش و کنجکاو.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7172",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدای کودک (احتمالی)",
+      "speaker_evidence_fa": "واکنش‌های خنده‌دار کودکانه و اشاره به پنهانی گذشتن از نگهبان‌ها با زلدای کودک سازگار است؛ انتساب بافتی، actor تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ زلدای کودک صمیمی، بازیگوش و کنجکاو.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x7173",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدای کودک (احتمالی)",
+      "speaker_evidence_fa": "واکنش‌های خنده‌دار کودکانه و اشاره به پنهانی گذشتن از نگهبان‌ها با زلدای کودک سازگار است؛ انتساب بافتی، actor تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ زلدای کودک صمیمی، بازیگوش و کنجکاو.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7174",
+      "profile_id": "malon",
+      "speaker_status": "مالون",
+      "speaker_evidence_fa": "خطاب fairy boy و مجموعهٔ واکنش‌های چراگاه، قرینهٔ مالون است؛ انتساب صحنه‌ای مستقلاً آزموده نشده.",
+      "applied_tone_fa": "custom_mix مصوب؛ شاد و شوخ، لقب اختصاصی پسر جنگلی.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x7175",
+      "profile_id": "malon",
+      "speaker_status": "مالون",
+      "speaker_evidence_fa": "خطاب fairy boy و مجموعهٔ واکنش‌های چراگاه، قرینهٔ مالون است؛ انتساب صحنه‌ای مستقلاً آزموده نشده.",
+      "applied_tone_fa": "custom_mix مصوب؛ شاد و شوخ، لقب اختصاصی پسر جنگلی.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7176",
+      "profile_id": "malon",
+      "speaker_status": "مالون",
+      "speaker_evidence_fa": "خطاب fairy boy و مجموعهٔ واکنش‌های چراگاه، قرینهٔ مالون است؛ انتساب صحنه‌ای مستقلاً آزموده نشده.",
+      "applied_tone_fa": "custom_mix مصوب؛ شاد و شوخ، لقب اختصاصی پسر جنگلی.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x7177",
+      "profile_id": "malon",
+      "speaker_status": "مالون",
+      "speaker_evidence_fa": "خطاب fairy boy و مجموعهٔ واکنش‌های چراگاه، قرینهٔ مالون است؛ انتساب صحنه‌ای مستقلاً آزموده نشده.",
+      "applied_tone_fa": "custom_mix مصوب؛ شاد و شوخ، لقب اختصاصی پسر جنگلی.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x7178",
+      "profile_id": "talon",
+      "speaker_status": "تالون (بافتی)",
+      "speaker_evidence_fa": "شوخی با اینگو و همسر و خمیازه، قرینهٔ تالون است؛ انتساب بافتی و نه actor مستقل.",
+      "applied_tone_fa": "D مصوب؛ حواس‌پرت، شوخ و خواب‌آلود، بدون لهجه‌سازی.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x7179",
+      "profile_id": "talon",
+      "speaker_status": "تالون (بافتی)",
+      "speaker_evidence_fa": "شوخی با اینگو و همسر و خمیازه، قرینهٔ تالون است؛ انتساب بافتی و نه actor مستقل.",
+      "applied_tone_fa": "D مصوب؛ حواس‌پرت، شوخ و خواب‌آلود، بدون لهجه‌سازی.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x717A",
+      "profile_id": "talon",
+      "speaker_status": "تالون (بافتی)",
+      "speaker_evidence_fa": "شوخی با اینگو و همسر و خمیازه، قرینهٔ تالون است؛ انتساب بافتی و نه actor مستقل.",
+      "applied_tone_fa": "D مصوب؛ حواس‌پرت، شوخ و خواب‌آلود، بدون لهجه‌سازی.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x717B",
+      "profile_id": "talon",
+      "speaker_status": "تالون (بافتی)",
+      "speaker_evidence_fa": "شوخی با اینگو و همسر و خمیازه، قرینهٔ تالون است؛ انتساب بافتی و نه actor مستقل.",
+      "applied_tone_fa": "D مصوب؛ حواس‌پرت، شوخ و خواب‌آلود، بدون لهجه‌سازی.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x717C",
+      "profile_id": "ingo",
+      "speaker_status": "اینگو (بافتی)",
+      "speaker_evidence_fa": "غرولند دربارهٔ کار و رفتار تند با بچه قرینهٔ اینگو است؛ انتساب بافتی، actor تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ غرغرو و تند، خنده/تشکر فقط مطابق منبع.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x717D",
+      "profile_id": "ingo",
+      "speaker_status": "اینگو (بافتی)",
+      "speaker_evidence_fa": "غرولند دربارهٔ کار و رفتار تند با بچه قرینهٔ اینگو است؛ انتساب بافتی، actor تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ غرغرو و تند، خنده/تشکر فقط مطابق منبع.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x717E",
+      "profile_id": "ingo",
+      "speaker_status": "اینگو (بافتی)",
+      "speaker_evidence_fa": "غرولند دربارهٔ کار و رفتار تند با بچه قرینهٔ اینگو است؛ انتساب بافتی، actor تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ غرغرو و تند، خنده/تشکر فقط مطابق منبع.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x717F",
+      "profile_id": "ingo",
+      "speaker_status": "اینگو (بافتی)",
+      "speaker_evidence_fa": "غرولند دربارهٔ کار و رفتار تند با بچه قرینهٔ اینگو است؛ انتساب بافتی، actor تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ غرغرو و تند، خنده/تشکر فقط مطابق منبع.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x7180",
+      "profile_id": "lake-scientist",
+      "speaker_status": "پژوهشگر دریاچه (بافتی)",
+      "speaker_evidence_fa": "داروسازی و دوستی با گورون کوه‌پیکر قرینهٔ پژوهشگر دریاچه است؛ انتساب بافتی، actor تأیید نشده.",
+      "applied_tone_fa": "الگوی عمومی غیرمصوب فردی؛ کنجکاو و دقیق در شرح مادهٔ دارویی.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x7181",
+      "profile_id": "lake-scientist",
+      "speaker_status": "پژوهشگر دریاچه (بافتی)",
+      "speaker_evidence_fa": "داروسازی و دوستی با گورون کوه‌پیکر قرینهٔ پژوهشگر دریاچه است؛ انتساب بافتی، actor تأیید نشده.",
+      "applied_tone_fa": "الگوی عمومی غیرمصوب فردی؛ کنجکاو و دقیق در شرح مادهٔ دارویی.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x7182",
+      "profile_id": "lake-scientist",
+      "speaker_status": "پژوهشگر دریاچه (بافتی)",
+      "speaker_evidence_fa": "داروسازی و دوستی با گورون کوه‌پیکر قرینهٔ پژوهشگر دریاچه است؛ انتساب بافتی، actor تأیید نشده.",
+      "applied_tone_fa": "الگوی عمومی غیرمصوب فردی؛ کنجکاو و دقیق در شرح مادهٔ دارویی.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x7183",
+      "profile_id": "lake-scientist",
+      "speaker_status": "پژوهشگر دریاچه (بافتی)",
+      "speaker_evidence_fa": "داروسازی و دوستی با گورون کوه‌پیکر قرینهٔ پژوهشگر دریاچه است؛ انتساب بافتی، actor تأیید نشده.",
+      "applied_tone_fa": "الگوی عمومی غیرمصوب فردی؛ کنجکاو و دقیق در شرح مادهٔ دارویی.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x7184",
+      "profile_id": "bean-seller",
+      "speaker_status": "فروشندهٔ لوبیا",
+      "speaker_evidence_fa": "آوای جویدن و پیشنهاد خرید لوبیا هویت فروشندهٔ لوبیا را از مضمون نشان می‌دهد؛ actor آزموده نشده.",
+      "applied_tone_fa": "الگوی عمومی غیرمصوب فردی؛ خودمانی و جویدن‌همراه، معامله روشن.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7185",
+      "profile_id": "bean-seller",
+      "speaker_status": "فروشندهٔ لوبیا",
+      "speaker_evidence_fa": "آوای جویدن و پیشنهاد خرید لوبیا هویت فروشندهٔ لوبیا را از مضمون نشان می‌دهد؛ actor آزموده نشده.",
+      "applied_tone_fa": "الگوی عمومی غیرمصوب فردی؛ خودمانی و جویدن‌همراه، معامله روشن.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x7186",
+      "profile_id": "bean-seller",
+      "speaker_status": "فروشندهٔ لوبیا",
+      "speaker_evidence_fa": "آوای جویدن و پیشنهاد خرید لوبیا هویت فروشندهٔ لوبیا را از مضمون نشان می‌دهد؛ actor آزموده نشده.",
+      "applied_tone_fa": "الگوی عمومی غیرمصوب فردی؛ خودمانی و جویدن‌همراه، معامله روشن.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x7187",
+      "profile_id": "bean-seller",
+      "speaker_status": "فروشندهٔ لوبیا",
+      "speaker_evidence_fa": "آوای جویدن و پیشنهاد خرید لوبیا هویت فروشندهٔ لوبیا را از مضمون نشان می‌دهد؛ actor آزموده نشده.",
+      "applied_tone_fa": "الگوی عمومی غیرمصوب فردی؛ خودمانی و جویدن‌همراه، معامله روشن.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7188",
+      "profile_id": "zora-villagers",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "اشاره به شنا و کوچک‌بودن برای زورا، قرینهٔ ساکن زورا؛ هویت فردی از متن قطعی نیست.",
+      "applied_tone_fa": "الگوی عمومی غیرمصوب فردی؛ ساده و کمی طعنه‌آمیز طبق منبع.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x7189",
+      "profile_id": "zora-villagers",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "اشاره به شنا و کوچک‌بودن برای زورا، قرینهٔ ساکن زورا؛ هویت فردی از متن قطعی نیست.",
+      "applied_tone_fa": "الگوی عمومی غیرمصوب فردی؛ ساده و کمی طعنه‌آمیز طبق منبع.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x718A",
+      "profile_id": "zora-villagers",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "اشاره به شنا و کوچک‌بودن برای زورا، قرینهٔ ساکن زورا؛ هویت فردی از متن قطعی نیست.",
+      "applied_tone_fa": "الگوی عمومی غیرمصوب فردی؛ ساده و کمی طعنه‌آمیز طبق منبع.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x718B",
+      "profile_id": "zora-villagers",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "اشاره به شنا و کوچک‌بودن برای زورا، قرینهٔ ساکن زورا؛ هویت فردی از متن قطعی نیست.",
+      "applied_tone_fa": "الگوی عمومی غیرمصوب فردی؛ ساده و کمی طعنه‌آمیز طبق منبع.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x718C",
+      "profile_id": "king-zora",
+      "speaker_status": "پادشاه زورا (احتمالی)",
+      "speaker_evidence_fa": "خندهٔ رسمی و خطاب هایلیان‌ها با پادشاه زورا سازگار است؛ انتساب در این پیام کوتاه بافتی و نیازمند تأیید صحنه.",
+      "applied_tone_fa": "D مصوب؛ آرام و باوقار، با خندهٔ موجود در منبع.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    }
+  ],
+  "final_assistant_checks": {
+    "agent_review_sha256": "9dd5c68ddc007ba36097ad3d67f5dc8e11a15e500a1c7271c2794698830d36d2",
+    "source_structure": "passed",
+    "fixed_digit_sequence": "passed",
+    "word_lint": "passed",
+    "inline_word_boundaries": "passed",
+    "nonprose_ids": [],
+    "human_approved": false,
+    "font_fit": "not-run; no private/font.json",
+    "in_game": "not-run"
+  },
+  "notes_fa": [
+    "۳۲ پیام با قطعه‌های منبع و تمام کنترل‌ها مقابله و بازنویسی شد.",
+    "Fairy Boy فقط در گفتار مالون به پسر جنگلی برگردانده شد؛ Castle Town پایتخت هایرول و Biggoron گورون کوه‌پیکر است.",
+    "کیتون نام شخصیت فاقد مدخل مستقل واژه‌نامه است؛ کین‌تون اشتباه‌گویی عمدی تالون مطابق متن مبدأ حفظ شد.",
+    "7177 عبارت boys will be boys عذر رفتار پسرانه است؛ شیطنت تازه به متن تحمیل نشد. 7183 water soluble به حل‌شدن در آب برگردانده شد.",
+    "گروه‌بندی گوینده‌ها قرینهٔ بافتی است و actor مستقلاً تأیید نشده؛ به‌ویژه 716D..716F و 7170..7173 و 7188..718C نیازمند تأیید صحنه‌اند.",
+    "فونت حاضر نیست؛ سنجش عرض، اجرای بازی و تأیید انسانی انجام نشده؛ همه draft هستند."
+  ]
+}

@@ -6,8 +6,8 @@
   "reduced_goal_ids": 864,
   "original_remaining": 1317,
   "published_new_ids": 288,
-  "published_coverage": 1629,
-  "remaining_active_ids": 485,
+  "published_coverage": 1661,
+  "remaining_active_ids": 453,
   "ready_for_root_review_ids": 736,
   "unreviewed_seed_ids": 192,
   "not_started_ids": 101,
@@ -1398,7 +1398,10 @@
         "0x718B",
         "0x718C"
       ],
-      "status": "not_started"
+      "status": "accepted_into_active_draft",
+      "active_file": "translations/session5x-40-716d-718c.json",
+      "active_sha256": "5eef6294ff74d38f7b26d676816dcf6dbd4bc3b79390422243b127abd9f38ec6",
+      "human_approved": false
     },
     {
       "batch": 41,
