@@ -1,0 +1,317 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/session5x-36-70ed-710c.json",
+  "translation_sha256": "702b9860b770ff387c8306ac7c787fc3c2495a2c2f76c6286762f834a42bc2fa",
+  "scope_fa": "بازبینی و بازنویسی از پیش‌نویس قدیمی با مقابلهٔ تک‌تک پیام‌ها و کنترل‌ها با منبع؛ تعویض اصطلاح به‌تنهایی پذیرش نیست.",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x70ED",
+      "profile_id": "buyer-market",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "پیشنهاد خرید محتویات بطری و درخواست با دکمهٔ C؛ نقش خریدار روشن است، هویت دقیق بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "ملتمسانه در درخواست، صریح و دقیق در معامله؛ محاورهٔ ملایم مطابق پروندهٔ عمومی خریدار.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x70EE",
+      "profile_id": "buyer-market",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "پیشنهاد خرید محتویات بطری و درخواست با دکمهٔ C؛ نقش خریدار روشن است، هویت دقیق بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "ملتمسانه در درخواست، صریح و دقیق در معامله؛ محاورهٔ ملایم مطابق پروندهٔ عمومی خریدار.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x70EF",
+      "profile_id": "buyer-market",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "پیشنهاد خرید محتویات بطری و درخواست با دکمهٔ C؛ نقش خریدار روشن است، هویت دقیق بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "ملتمسانه در درخواست، صریح و دقیق در معامله؛ محاورهٔ ملایم مطابق پروندهٔ عمومی خریدار.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x70F0",
+      "profile_id": "buyer-market",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "پیشنهاد خرید محتویات بطری و درخواست با دکمهٔ C؛ نقش خریدار روشن است، هویت دقیق بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "ملتمسانه در درخواست، صریح و دقیق در معامله؛ محاورهٔ ملایم مطابق پروندهٔ عمومی خریدار.",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x70F1",
+      "profile_id": "buyer-market",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "پیشنهاد خرید محتویات بطری و درخواست با دکمهٔ C؛ نقش خریدار روشن است، هویت دقیق بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "ملتمسانه در درخواست، صریح و دقیق در معامله؛ محاورهٔ ملایم مطابق پروندهٔ عمومی خریدار.",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x70F2",
+      "profile_id": "buyer-market",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "پیشنهاد خرید محتویات بطری و درخواست با دکمهٔ C؛ نقش خریدار روشن است، هویت دقیق بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "ملتمسانه در درخواست، صریح و دقیق در معامله؛ محاورهٔ ملایم مطابق پروندهٔ عمومی خریدار.",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x70F3",
+      "profile_id": "buyer-market",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "پیشنهاد خرید محتویات بطری و درخواست با دکمهٔ C؛ نقش خریدار روشن است، هویت دقیق بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "ملتمسانه در درخواست، صریح و دقیق در معامله؛ محاورهٔ ملایم مطابق پروندهٔ عمومی خریدار.",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x70F4",
+      "profile_id": "poe-collector",
+      "speaker_status": "خریدار اشباح (استنباط از متن)",
+      "speaker_evidence_fa": "گفتار دربارهٔ مغازهٔ ارواح، خرید شبح، کارت امتیاز و پاداش ۱٬۰۰۰؛ انتساب از خود متن است.",
+      "applied_tone_fa": "شادمانی عجیب، خنده و معاملهٔ حسابگرانه؛ محاورهٔ ملایم مطابق پروندهٔ عمومی.",
+      "text_fragment_count": 27,
+      "status": "draft"
+    },
+    {
+      "id": "0x70F5",
+      "profile_id": "poe-collector",
+      "speaker_status": "خریدار اشباح (استنباط از متن)",
+      "speaker_evidence_fa": "گفتار دربارهٔ مغازهٔ ارواح، خرید شبح، کارت امتیاز و پاداش ۱٬۰۰۰؛ انتساب از خود متن است.",
+      "applied_tone_fa": "شادمانی عجیب، خنده و معاملهٔ حسابگرانه؛ محاورهٔ ملایم مطابق پروندهٔ عمومی.",
+      "text_fragment_count": 10,
+      "status": "draft"
+    },
+    {
+      "id": "0x70F6",
+      "profile_id": "poe-collector",
+      "speaker_status": "خریدار اشباح (استنباط از متن)",
+      "speaker_evidence_fa": "گفتار دربارهٔ مغازهٔ ارواح، خرید شبح، کارت امتیاز و پاداش ۱٬۰۰۰؛ انتساب از خود متن است.",
+      "applied_tone_fa": "شادمانی عجیب، خنده و معاملهٔ حسابگرانه؛ محاورهٔ ملایم مطابق پروندهٔ عمومی.",
+      "text_fragment_count": 13,
+      "status": "draft"
+    },
+    {
+      "id": "0x70F7",
+      "profile_id": "poe-collector",
+      "speaker_status": "خریدار اشباح (استنباط از متن)",
+      "speaker_evidence_fa": "گفتار دربارهٔ مغازهٔ ارواح، خرید شبح، کارت امتیاز و پاداش ۱٬۰۰۰؛ انتساب از خود متن است.",
+      "applied_tone_fa": "شادمانی عجیب، خنده و معاملهٔ حسابگرانه؛ محاورهٔ ملایم مطابق پروندهٔ عمومی.",
+      "text_fragment_count": 17,
+      "status": "draft"
+    },
+    {
+      "id": "0x70F8",
+      "profile_id": "poe-collector",
+      "speaker_status": "خریدار اشباح (استنباط از متن)",
+      "speaker_evidence_fa": "گفتار دربارهٔ مغازهٔ ارواح، خرید شبح، کارت امتیاز و پاداش ۱٬۰۰۰؛ انتساب از خود متن است.",
+      "applied_tone_fa": "شادمانی عجیب، خنده و معاملهٔ حسابگرانه؛ محاورهٔ ملایم مطابق پروندهٔ عمومی.",
+      "text_fragment_count": 20,
+      "status": "draft"
+    },
+    {
+      "id": "0x70F9",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدای کودک (استنباط از توالی دیدار)",
+      "speaker_evidence_fa": "شناخت پری، گوهر جنگل، رؤیای هایرول و معرفی صریح زلدا در 70FF؛ توالی دیدار کودکی.",
+      "applied_tone_fa": "کنجکاو، مؤدب و صمیمی مطابق مرحلهٔ کودکیِ گزینهٔ مصوب D.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x70FA",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدای کودک (استنباط از توالی دیدار)",
+      "speaker_evidence_fa": "شناخت پری، گوهر جنگل، رؤیای هایرول و معرفی صریح زلدا در 70FF؛ توالی دیدار کودکی.",
+      "applied_tone_fa": "کنجکاو، مؤدب و صمیمی مطابق مرحلهٔ کودکیِ گزینهٔ مصوب D.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x70FB",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدای کودک (استنباط از توالی دیدار)",
+      "speaker_evidence_fa": "شناخت پری، گوهر جنگل، رؤیای هایرول و معرفی صریح زلدا در 70FF؛ توالی دیدار کودکی.",
+      "applied_tone_fa": "کنجکاو، مؤدب و صمیمی مطابق مرحلهٔ کودکیِ گزینهٔ مصوب D.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x70FC",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدای کودک (استنباط از توالی دیدار)",
+      "speaker_evidence_fa": "شناخت پری، گوهر جنگل، رؤیای هایرول و معرفی صریح زلدا در 70FF؛ توالی دیدار کودکی.",
+      "applied_tone_fa": "کنجکاو، مؤدب و صمیمی مطابق مرحلهٔ کودکیِ گزینهٔ مصوب D.",
+      "text_fragment_count": 13,
+      "status": "draft"
+    },
+    {
+      "id": "0x70FD",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدای کودک (استنباط از توالی دیدار)",
+      "speaker_evidence_fa": "شناخت پری، گوهر جنگل، رؤیای هایرول و معرفی صریح زلدا در 70FF؛ توالی دیدار کودکی.",
+      "applied_tone_fa": "کنجکاو، مؤدب و صمیمی مطابق مرحلهٔ کودکیِ گزینهٔ مصوب D.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x70FE",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدای کودک (استنباط از توالی دیدار)",
+      "speaker_evidence_fa": "شناخت پری، گوهر جنگل، رؤیای هایرول و معرفی صریح زلدا در 70FF؛ توالی دیدار کودکی.",
+      "applied_tone_fa": "کنجکاو، مؤدب و صمیمی مطابق مرحلهٔ کودکیِ گزینهٔ مصوب D.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x70FF",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدای کودک (استنباط از توالی دیدار)",
+      "speaker_evidence_fa": "شناخت پری، گوهر جنگل، رؤیای هایرول و معرفی صریح زلدا در 70FF؛ توالی دیدار کودکی.",
+      "applied_tone_fa": "کنجکاو، مؤدب و صمیمی مطابق مرحلهٔ کودکیِ گزینهٔ مصوب D.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7100",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش کوتاه به نقاب؛ متن به‌تنهایی هویت، سن یا محل گوینده را قطعی نمی‌کند.",
+      "applied_tone_fa": "واکنش طبیعی و کوتاه؛ شوخی، ترس یا تعجب فقط مطابق همین متن.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x7101",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش کوتاه به نقاب؛ متن به‌تنهایی هویت، سن یا محل گوینده را قطعی نمی‌کند.",
+      "applied_tone_fa": "واکنش طبیعی و کوتاه؛ شوخی، ترس یا تعجب فقط مطابق همین متن.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7102",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش کوتاه به نقاب؛ متن به‌تنهایی هویت، سن یا محل گوینده را قطعی نمی‌کند.",
+      "applied_tone_fa": "واکنش طبیعی و کوتاه؛ شوخی، ترس یا تعجب فقط مطابق همین متن.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x7103",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش کوتاه به نقاب؛ متن به‌تنهایی هویت، سن یا محل گوینده را قطعی نمی‌کند.",
+      "applied_tone_fa": "واکنش طبیعی و کوتاه؛ شوخی، ترس یا تعجب فقط مطابق همین متن.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x7104",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش کوتاه به نقاب؛ متن به‌تنهایی هویت، سن یا محل گوینده را قطعی نمی‌کند.",
+      "applied_tone_fa": "واکنش طبیعی و کوتاه؛ شوخی، ترس یا تعجب فقط مطابق همین متن.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x7105",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش کوتاه به نقاب؛ متن به‌تنهایی هویت، سن یا محل گوینده را قطعی نمی‌کند.",
+      "applied_tone_fa": "واکنش طبیعی و کوتاه؛ شوخی، ترس یا تعجب فقط مطابق همین متن.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x7106",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش کوتاه به نقاب؛ متن به‌تنهایی هویت، سن یا محل گوینده را قطعی نمی‌کند.",
+      "applied_tone_fa": "واکنش طبیعی و کوتاه؛ شوخی، ترس یا تعجب فقط مطابق همین متن.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x7107",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش کوتاه به نقاب؛ متن به‌تنهایی هویت، سن یا محل گوینده را قطعی نمی‌کند.",
+      "applied_tone_fa": "واکنش طبیعی و کوتاه؛ شوخی، ترس یا تعجب فقط مطابق همین متن.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x7108",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش کوتاه به نقاب؛ متن به‌تنهایی هویت، سن یا محل گوینده را قطعی نمی‌کند.",
+      "applied_tone_fa": "واکنش طبیعی و کوتاه؛ شوخی، ترس یا تعجب فقط مطابق همین متن.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7109",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش کوتاه به نقاب؛ متن به‌تنهایی هویت، سن یا محل گوینده را قطعی نمی‌کند.",
+      "applied_tone_fa": "واکنش طبیعی و کوتاه؛ شوخی، ترس یا تعجب فقط مطابق همین متن.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x710A",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش کوتاه به نقاب؛ متن به‌تنهایی هویت، سن یا محل گوینده را قطعی نمی‌کند.",
+      "applied_tone_fa": "واکنش طبیعی و کوتاه؛ شوخی، ترس یا تعجب فقط مطابق همین متن.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x710B",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش کوتاه به نقاب؛ متن به‌تنهایی هویت، سن یا محل گوینده را قطعی نمی‌کند.",
+      "applied_tone_fa": "واکنش طبیعی و کوتاه؛ شوخی، ترس یا تعجب فقط مطابق همین متن.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x710C",
+      "profile_id": "ambiguous",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "واکنش کوتاه به نقاب؛ متن به‌تنهایی هویت، سن یا محل گوینده را قطعی نمی‌کند.",
+      "applied_tone_fa": "واکنش طبیعی و کوتاه؛ شوخی، ترس یا تعجب فقط مطابق همین متن.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    }
+  ],
+  "final_assistant_checks": {
+    "agent_review_sha256": "c4d83f3c2f162f403b0c3a8da1ba913a662df51f1cd2edc4ea8610d337924daa",
+    "source_structure": "passed",
+    "fixed_digit_sequence": "passed; thousands separators normalized",
+    "word_lint": "passed",
+    "inline_word_boundaries": "passed",
+    "nonprose_ids": [],
+    "human_approved": false,
+    "font_fit": "not-run; no private/font.json",
+    "in_game": "not-run"
+  },
+  "notes_fa": [
+    "QA مستقل: هر۳۲پیام/قطعه/کنترل با منبع بازخوانی شد؛ قیمت‌های۱۵۰/۱۰۰/۵۰/۲۵،فروش شبح۱۰/۵۰،پاداش۱۰۰ وهدف۱۰۰۰ و HIGHSCORE زنده محفوظ‌اند.",
+    "Ghost Shop در70F4 با کاربرد توصیفی مغازهٔ اشباح در508F یکدست شد؛ نام مصوب مستقل نیست. Big Poes در70F8 جمع شد و cool eyes در7108 به چشم‌های آروم برگردانده شد تا خونسردی به خود چشم نسبت داده نشود.",
+    "لحن زلدای کودک D مصوب و عمومی خریدار/خریدار اشباح غیرمصوب فردی از پرونده خوانده شد؛ گوینده‌های کوتاه همچنان ambiguous هستند.",
+    "صفحه، رنگ، C، NAME و امتیاز زنده حفظ شد؛ هیچ مقدار زنده‌ای ثابت نشد.",
+    "فونت غایب؛ عرض، بازی و تأیید انسانی انجام نشده؛ همه draft هستند."
+  ]
+}
