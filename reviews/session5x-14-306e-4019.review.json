@@ -1,0 +1,314 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/session5x-14-306e-4019.json",
+  "translation_sha256": "2f1f66e74f57ae6e9e185609908217d53ec09099e6e956028288d7c230e9666d",
+  "scope_fa": "بازبینی و بازنویسی از پیش‌نویس قدیمی با مقابلهٔ تک‌تک پیام‌ها و کنترل‌ها با منبع؛ تعویض اصطلاح به‌تنهایی پذیرش نیست.",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x306E",
+      "profile_id": "goron-villagers",
+      "speaker_status": "goron-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای گفتار/پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "پادشاه زورا D: باوقار، نگران/سپاسگزار؛ کپورا D: راهنمای خوش‌برخورد و پرحرف؛ دیگر شخصیت‌ها طبق الگوی عمومی خوانده‌شده و فاقد تصویب مستقل.",
+      "text_fragment_count": 8,
+      "status": "draft"
+    },
+    {
+      "id": "0x306F",
+      "profile_id": "goron-villagers",
+      "speaker_status": "goron-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای گفتار/پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "پادشاه زورا D: باوقار، نگران/سپاسگزار؛ کپورا D: راهنمای خوش‌برخورد و پرحرف؛ دیگر شخصیت‌ها طبق الگوی عمومی خوانده‌شده و فاقد تصویب مستقل.",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x3070",
+      "profile_id": "goron-villagers",
+      "speaker_status": "goron-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای گفتار/پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "پادشاه زورا D: باوقار، نگران/سپاسگزار؛ کپورا D: راهنمای خوش‌برخورد و پرحرف؛ دیگر شخصیت‌ها طبق الگوی عمومی خوانده‌شده و فاقد تصویب مستقل.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x3071",
+      "profile_id": "goron-villagers",
+      "speaker_status": "goron-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای گفتار/پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "پادشاه زورا D: باوقار، نگران/سپاسگزار؛ کپورا D: راهنمای خوش‌برخورد و پرحرف؛ دیگر شخصیت‌ها طبق الگوی عمومی خوانده‌شده و فاقد تصویب مستقل.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x3072",
+      "profile_id": "narration",
+      "speaker_status": "nonprose",
+      "speaker_evidence_fa": "جای‌نگهدار شناسه‌ای فاقد نثر؛ عین بایت‌های متن منبع حفظ شد.",
+      "applied_tone_fa": "فاقد نثر؛ بدون ترجمه یا داستان‌سازی.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x3073",
+      "profile_id": "narration",
+      "speaker_status": "nonprose",
+      "speaker_evidence_fa": "جای‌نگهدار شناسه‌ای فاقد نثر؛ عین بایت‌های متن منبع حفظ شد.",
+      "applied_tone_fa": "فاقد نثر؛ بدون ترجمه یا داستان‌سازی.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x4000",
+      "profile_id": "lake-scientist",
+      "speaker_status": "lake-scientist (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای گفتار/پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "پادشاه زورا D: باوقار، نگران/سپاسگزار؛ کپورا D: راهنمای خوش‌برخورد و پرحرف؛ دیگر شخصیت‌ها طبق الگوی عمومی خوانده‌شده و فاقد تصویب مستقل.",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x4001",
+      "profile_id": "lake-scientist",
+      "speaker_status": "lake-scientist (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای گفتار/پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "پادشاه زورا D: باوقار، نگران/سپاسگزار؛ کپورا D: راهنمای خوش‌برخورد و پرحرف؛ دیگر شخصیت‌ها طبق الگوی عمومی خوانده‌شده و فاقد تصویب مستقل.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x4002",
+      "profile_id": "kaepora-gaebora",
+      "speaker_status": "kaepora-gaebora (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای گفتار/پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "پادشاه زورا D: باوقار، نگران/سپاسگزار؛ کپورا D: راهنمای خوش‌برخورد و پرحرف؛ دیگر شخصیت‌ها طبق الگوی عمومی خوانده‌شده و فاقد تصویب مستقل.",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x4003",
+      "profile_id": "kaepora-gaebora",
+      "speaker_status": "kaepora-gaebora (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای گفتار/پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "پادشاه زورا D: باوقار، نگران/سپاسگزار؛ کپورا D: راهنمای خوش‌برخورد و پرحرف؛ دیگر شخصیت‌ها طبق الگوی عمومی خوانده‌شده و فاقد تصویب مستقل.",
+      "text_fragment_count": 29,
+      "status": "draft"
+    },
+    {
+      "id": "0x4004",
+      "profile_id": "kaepora-gaebora",
+      "speaker_status": "kaepora-gaebora (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای گفتار/پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "پادشاه زورا D: باوقار، نگران/سپاسگزار؛ کپورا D: راهنمای خوش‌برخورد و پرحرف؛ دیگر شخصیت‌ها طبق الگوی عمومی خوانده‌شده و فاقد تصویب مستقل.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x4005",
+      "profile_id": "narration",
+      "speaker_status": "system + letter attributed to Ruto (inferred)",
+      "speaker_evidence_fa": "روایت سیستم و نامهٔ امضاشدهٔ روتو؛ متن نامه با لحن روتو A خوانده‌شده تطبیق یافت.",
+      "applied_tone_fa": "پادشاه زورا D: باوقار، نگران/سپاسگزار؛ کپورا D: راهنمای خوش‌برخورد و پرحرف؛ دیگر شخصیت‌ها طبق الگوی عمومی خوانده‌شده و فاقد تصویب مستقل.",
+      "text_fragment_count": 16,
+      "status": "draft"
+    },
+    {
+      "id": "0x4006",
+      "profile_id": "zora-villagers",
+      "speaker_status": "zora-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای گفتار/پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "پادشاه زورا D: باوقار، نگران/سپاسگزار؛ کپورا D: راهنمای خوش‌برخورد و پرحرف؛ دیگر شخصیت‌ها طبق الگوی عمومی خوانده‌شده و فاقد تصویب مستقل.",
+      "text_fragment_count": 9,
+      "status": "draft"
+    },
+    {
+      "id": "0x4007",
+      "profile_id": "zora-villagers",
+      "speaker_status": "zora-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای گفتار/پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "پادشاه زورا D: باوقار، نگران/سپاسگزار؛ کپورا D: راهنمای خوش‌برخورد و پرحرف؛ دیگر شخصیت‌ها طبق الگوی عمومی خوانده‌شده و فاقد تصویب مستقل.",
+      "text_fragment_count": 8,
+      "status": "draft"
+    },
+    {
+      "id": "0x4008",
+      "profile_id": "zora-villagers",
+      "speaker_status": "zora-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای گفتار/پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "پادشاه زورا D: باوقار، نگران/سپاسگزار؛ کپورا D: راهنمای خوش‌برخورد و پرحرف؛ دیگر شخصیت‌ها طبق الگوی عمومی خوانده‌شده و فاقد تصویب مستقل.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x4009",
+      "profile_id": "zora-villagers",
+      "speaker_status": "zora-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای گفتار/پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "پادشاه زورا D: باوقار، نگران/سپاسگزار؛ کپورا D: راهنمای خوش‌برخورد و پرحرف؛ دیگر شخصیت‌ها طبق الگوی عمومی خوانده‌شده و فاقد تصویب مستقل.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x400A",
+      "profile_id": "zora-villagers",
+      "speaker_status": "zora-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای گفتار/پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "پادشاه زورا D: باوقار، نگران/سپاسگزار؛ کپورا D: راهنمای خوش‌برخورد و پرحرف؛ دیگر شخصیت‌ها طبق الگوی عمومی خوانده‌شده و فاقد تصویب مستقل.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x400B",
+      "profile_id": "zora-villagers",
+      "speaker_status": "zora-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای گفتار/پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "پادشاه زورا D: باوقار، نگران/سپاسگزار؛ کپورا D: راهنمای خوش‌برخورد و پرحرف؛ دیگر شخصیت‌ها طبق الگوی عمومی خوانده‌شده و فاقد تصویب مستقل.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x400C",
+      "profile_id": "zora-villagers",
+      "speaker_status": "zora-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای گفتار/پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "پادشاه زورا D: باوقار، نگران/سپاسگزار؛ کپورا D: راهنمای خوش‌برخورد و پرحرف؛ دیگر شخصیت‌ها طبق الگوی عمومی خوانده‌شده و فاقد تصویب مستقل.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x400D",
+      "profile_id": "zora-villagers",
+      "speaker_status": "zora-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای گفتار/پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "پادشاه زورا D: باوقار، نگران/سپاسگزار؛ کپورا D: راهنمای خوش‌برخورد و پرحرف؛ دیگر شخصیت‌ها طبق الگوی عمومی خوانده‌شده و فاقد تصویب مستقل.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x400E",
+      "profile_id": "zora-villagers",
+      "speaker_status": "zora-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای گفتار/پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "پادشاه زورا D: باوقار، نگران/سپاسگزار؛ کپورا D: راهنمای خوش‌برخورد و پرحرف؛ دیگر شخصیت‌ها طبق الگوی عمومی خوانده‌شده و فاقد تصویب مستقل.",
+      "text_fragment_count": 12,
+      "status": "draft"
+    },
+    {
+      "id": "0x400F",
+      "profile_id": "zora-villagers",
+      "speaker_status": "zora-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای گفتار/پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "پادشاه زورا D: باوقار، نگران/سپاسگزار؛ کپورا D: راهنمای خوش‌برخورد و پرحرف؛ دیگر شخصیت‌ها طبق الگوی عمومی خوانده‌شده و فاقد تصویب مستقل.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x4010",
+      "profile_id": "zora-villagers",
+      "speaker_status": "zora-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای گفتار/پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "پادشاه زورا D: باوقار، نگران/سپاسگزار؛ کپورا D: راهنمای خوش‌برخورد و پرحرف؛ دیگر شخصیت‌ها طبق الگوی عمومی خوانده‌شده و فاقد تصویب مستقل.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x4011",
+      "profile_id": "zora-villagers",
+      "speaker_status": "zora-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای گفتار/پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "پادشاه زورا D: باوقار، نگران/سپاسگزار؛ کپورا D: راهنمای خوش‌برخورد و پرحرف؛ دیگر شخصیت‌ها طبق الگوی عمومی خوانده‌شده و فاقد تصویب مستقل.",
+      "text_fragment_count": 8,
+      "status": "draft"
+    },
+    {
+      "id": "0x4012",
+      "profile_id": "king-zora",
+      "speaker_status": "king-zora (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای گفتار/پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "پادشاه زورا D: باوقار، نگران/سپاسگزار؛ کپورا D: راهنمای خوش‌برخورد و پرحرف؛ دیگر شخصیت‌ها طبق الگوی عمومی خوانده‌شده و فاقد تصویب مستقل.",
+      "text_fragment_count": 10,
+      "status": "draft"
+    },
+    {
+      "id": "0x4013",
+      "profile_id": "king-zora",
+      "speaker_status": "king-zora (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای گفتار/پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "پادشاه زورا D: باوقار، نگران/سپاسگزار؛ کپورا D: راهنمای خوش‌برخورد و پرحرف؛ دیگر شخصیت‌ها طبق الگوی عمومی خوانده‌شده و فاقد تصویب مستقل.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x4014",
+      "profile_id": "king-zora",
+      "speaker_status": "king-zora (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای گفتار/پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "پادشاه زورا D: باوقار، نگران/سپاسگزار؛ کپورا D: راهنمای خوش‌برخورد و پرحرف؛ دیگر شخصیت‌ها طبق الگوی عمومی خوانده‌شده و فاقد تصویب مستقل.",
+      "text_fragment_count": 15,
+      "status": "draft"
+    },
+    {
+      "id": "0x4015",
+      "profile_id": "king-zora",
+      "speaker_status": "king-zora (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای گفتار/پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "پادشاه زورا D: باوقار، نگران/سپاسگزار؛ کپورا D: راهنمای خوش‌برخورد و پرحرف؛ دیگر شخصیت‌ها طبق الگوی عمومی خوانده‌شده و فاقد تصویب مستقل.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x4016",
+      "profile_id": "king-zora",
+      "speaker_status": "king-zora (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای گفتار/پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "پادشاه زورا D: باوقار، نگران/سپاسگزار؛ کپورا D: راهنمای خوش‌برخورد و پرحرف؛ دیگر شخصیت‌ها طبق الگوی عمومی خوانده‌شده و فاقد تصویب مستقل.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x4017",
+      "profile_id": "kaepora-gaebora",
+      "speaker_status": "kaepora-gaebora (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای گفتار/پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "پادشاه زورا D: باوقار، نگران/سپاسگزار؛ کپورا D: راهنمای خوش‌برخورد و پرحرف؛ دیگر شخصیت‌ها طبق الگوی عمومی خوانده‌شده و فاقد تصویب مستقل.",
+      "text_fragment_count": 10,
+      "status": "draft"
+    },
+    {
+      "id": "0x4018",
+      "profile_id": "lake-scientist",
+      "speaker_status": "lake-scientist (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای گفتار/پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "پادشاه زورا D: باوقار، نگران/سپاسگزار؛ کپورا D: راهنمای خوش‌برخورد و پرحرف؛ دیگر شخصیت‌ها طبق الگوی عمومی خوانده‌شده و فاقد تصویب مستقل.",
+      "text_fragment_count": 8,
+      "status": "draft"
+    },
+    {
+      "id": "0x4019",
+      "profile_id": "lake-scientist",
+      "speaker_status": "lake-scientist (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای گفتار/پیوستگی صحنه؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "پادشاه زورا D: باوقار، نگران/سپاسگزار؛ کپورا D: راهنمای خوش‌برخورد و پرحرف؛ دیگر شخصیت‌ها طبق الگوی عمومی خوانده‌شده و فاقد تصویب مستقل.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    }
+  ],
+  "final_assistant_checks": {
+    "agent_review_sha256": "ffa0483937ab02f2ca25a1abd5e280e689b0a3d3bd47b8263683988e40a4cb77",
+    "source_structure": "passed",
+    "fixed_digit_sequence": "passed",
+    "word_lint": "passed",
+    "inline_word_boundaries": "passed",
+    "nonprose_ids": [
+      "0x3072",
+      "0x3073"
+    ],
+    "human_approved": false,
+    "font_fit": "not-run; no private/font.json",
+    "in_game": "not-run"
+  },
+  "notes_fa": []
+}
