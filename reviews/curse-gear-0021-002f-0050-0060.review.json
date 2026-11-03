@@ -1,0 +1,317 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/curse-gear-0021-002f-0050-0060.json",
+  "translation_sha256": "5d02dbb79434253a70183ffc21dd8500aae4185e92828dead6097bccd48c51a7",
+  "scope_fa": "خاندان نفرین‌شده، شمار زندهٔ تارتن‌ها، تیراندازی، ارتقای ظرفیت و تجهیزات؛ نام‌های فاقد مدخل قطعی همچنان پیش‌نویس.",
+  "terms_applied_fa": [
+    "ردای گورون",
+    "ردای آب‌زادان",
+    "خمرهٔ جادو",
+    "پاپوش بادپیما",
+    "روپی"
+  ],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x0021",
+      "profile_id": "skulltula-house",
+      "speaker_status": "inferred_from_context",
+      "speaker_evidence_fa": "از توضیح خانواده/فرزندان یا بازی تیراندازی استنباط شده؛ actor/callsite مستقلاً بررسی نشده.",
+      "applied_tone_fa": "روایت سیستم: روشن و خنثی؛ خاندان نفرین‌شده امیدوار و سپاسگزار؛ صاحب تیراندازی: پرانرژی ولی دقیق. پروفایل‌های عمومی تأیید موردی نیستند.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0022",
+      "profile_id": "skulltula-house",
+      "speaker_status": "inferred_from_context",
+      "speaker_evidence_fa": "از توضیح خانواده/فرزندان یا بازی تیراندازی استنباط شده؛ actor/callsite مستقلاً بررسی نشده.",
+      "applied_tone_fa": "روایت سیستم: روشن و خنثی؛ خاندان نفرین‌شده امیدوار و سپاسگزار؛ صاحب تیراندازی: پرانرژی ولی دقیق. پروفایل‌های عمومی تأیید موردی نیستند.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x0023",
+      "profile_id": "skulltula-house",
+      "speaker_status": "inferred_from_context",
+      "speaker_evidence_fa": "از توضیح خانواده/فرزندان یا بازی تیراندازی استنباط شده؛ actor/callsite مستقلاً بررسی نشده.",
+      "applied_tone_fa": "روایت سیستم: روشن و خنثی؛ خاندان نفرین‌شده امیدوار و سپاسگزار؛ صاحب تیراندازی: پرانرژی ولی دقیق. پروفایل‌های عمومی تأیید موردی نیستند.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x0024",
+      "profile_id": "cursed-rich-man",
+      "speaker_status": "inferred_from_context",
+      "speaker_evidence_fa": "از توضیح خانواده/فرزندان یا بازی تیراندازی استنباط شده؛ actor/callsite مستقلاً بررسی نشده.",
+      "applied_tone_fa": "روایت سیستم: روشن و خنثی؛ خاندان نفرین‌شده امیدوار و سپاسگزار؛ صاحب تیراندازی: پرانرژی ولی دقیق. پروفایل‌های عمومی تأیید موردی نیستند.",
+      "text_fragment_count": 18,
+      "status": "draft"
+    },
+    {
+      "id": "0x0025",
+      "profile_id": "skulltula-house",
+      "speaker_status": "inferred_from_context",
+      "speaker_evidence_fa": "از توضیح خانواده/فرزندان یا بازی تیراندازی استنباط شده؛ actor/callsite مستقلاً بررسی نشده.",
+      "applied_tone_fa": "روایت سیستم: روشن و خنثی؛ خاندان نفرین‌شده امیدوار و سپاسگزار؛ صاحب تیراندازی: پرانرژی ولی دقیق. پروفایل‌های عمومی تأیید موردی نیستند.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x0026",
+      "profile_id": "cursed-rich-man",
+      "speaker_status": "inferred_from_context",
+      "speaker_evidence_fa": "از توضیح خانواده/فرزندان یا بازی تیراندازی استنباط شده؛ actor/callsite مستقلاً بررسی نشده.",
+      "applied_tone_fa": "روایت سیستم: روشن و خنثی؛ خاندان نفرین‌شده امیدوار و سپاسگزار؛ صاحب تیراندازی: پرانرژی ولی دقیق. پروفایل‌های عمومی تأیید موردی نیستند.",
+      "text_fragment_count": 26,
+      "status": "draft"
+    },
+    {
+      "id": "0x0027",
+      "profile_id": "cursed-rich-man",
+      "speaker_status": "inferred_from_context",
+      "speaker_evidence_fa": "از توضیح خانواده/فرزندان یا بازی تیراندازی استنباط شده؛ actor/callsite مستقلاً بررسی نشده.",
+      "applied_tone_fa": "روایت سیستم: روشن و خنثی؛ خاندان نفرین‌شده امیدوار و سپاسگزار؛ صاحب تیراندازی: پرانرژی ولی دقیق. پروفایل‌های عمومی تأیید موردی نیستند.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x0028",
+      "profile_id": "skulltula-house",
+      "speaker_status": "inferred_from_context",
+      "speaker_evidence_fa": "از توضیح خانواده/فرزندان یا بازی تیراندازی استنباط شده؛ actor/callsite مستقلاً بررسی نشده.",
+      "applied_tone_fa": "روایت سیستم: روشن و خنثی؛ خاندان نفرین‌شده امیدوار و سپاسگزار؛ صاحب تیراندازی: پرانرژی ولی دقیق. پروفایل‌های عمومی تأیید موردی نیستند.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x0029",
+      "profile_id": "cursed-rich-man",
+      "speaker_status": "inferred_from_context",
+      "speaker_evidence_fa": "از توضیح خانواده/فرزندان یا بازی تیراندازی استنباط شده؛ actor/callsite مستقلاً بررسی نشده.",
+      "applied_tone_fa": "روایت سیستم: روشن و خنثی؛ خاندان نفرین‌شده امیدوار و سپاسگزار؛ صاحب تیراندازی: پرانرژی ولی دقیق. پروفایل‌های عمومی تأیید موردی نیستند.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x002A",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شرایط دریافت/تجهیزات یا دیدن خاک، روایت سیستم است.",
+      "applied_tone_fa": "روایت سیستم: روشن و خنثی؛ خاندان نفرین‌شده امیدوار و سپاسگزار؛ صاحب تیراندازی: پرانرژی ولی دقیق. پروفایل‌های عمومی تأیید موردی نیستند.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x002B",
+      "profile_id": "shooting-gallery-owner",
+      "speaker_status": "inferred_from_context",
+      "speaker_evidence_fa": "از توضیح خانواده/فرزندان یا بازی تیراندازی استنباط شده؛ actor/callsite مستقلاً بررسی نشده.",
+      "applied_tone_fa": "روایت سیستم: روشن و خنثی؛ خاندان نفرین‌شده امیدوار و سپاسگزار؛ صاحب تیراندازی: پرانرژی ولی دقیق. پروفایل‌های عمومی تأیید موردی نیستند.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x002C",
+      "profile_id": "shooting-gallery-owner",
+      "speaker_status": "inferred_from_context",
+      "speaker_evidence_fa": "از توضیح خانواده/فرزندان یا بازی تیراندازی استنباط شده؛ actor/callsite مستقلاً بررسی نشده.",
+      "applied_tone_fa": "روایت سیستم: روشن و خنثی؛ خاندان نفرین‌شده امیدوار و سپاسگزار؛ صاحب تیراندازی: پرانرژی ولی دقیق. پروفایل‌های عمومی تأیید موردی نیستند.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x002D",
+      "profile_id": "shooting-gallery-owner",
+      "speaker_status": "inferred_from_context",
+      "speaker_evidence_fa": "از توضیح خانواده/فرزندان یا بازی تیراندازی استنباط شده؛ actor/callsite مستقلاً بررسی نشده.",
+      "applied_tone_fa": "روایت سیستم: روشن و خنثی؛ خاندان نفرین‌شده امیدوار و سپاسگزار؛ صاحب تیراندازی: پرانرژی ولی دقیق. پروفایل‌های عمومی تأیید موردی نیستند.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x002E",
+      "profile_id": "shooting-gallery-owner",
+      "speaker_status": "inferred_from_context",
+      "speaker_evidence_fa": "از توضیح خانواده/فرزندان یا بازی تیراندازی استنباط شده؛ actor/callsite مستقلاً بررسی نشده.",
+      "applied_tone_fa": "روایت سیستم: روشن و خنثی؛ خاندان نفرین‌شده امیدوار و سپاسگزار؛ صاحب تیراندازی: پرانرژی ولی دقیق. پروفایل‌های عمومی تأیید موردی نیستند.",
+      "text_fragment_count": 16,
+      "status": "draft"
+    },
+    {
+      "id": "0x002F",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شرایط دریافت/تجهیزات یا دیدن خاک، روایت سیستم است.",
+      "applied_tone_fa": "روایت سیستم: روشن و خنثی؛ خاندان نفرین‌شده امیدوار و سپاسگزار؛ صاحب تیراندازی: پرانرژی ولی دقیق. پروفایل‌های عمومی تأیید موردی نیستند.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x0050",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شرایط دریافت/تجهیزات یا دیدن خاک، روایت سیستم است.",
+      "applied_tone_fa": "روایت سیستم: روشن و خنثی؛ خاندان نفرین‌شده امیدوار و سپاسگزار؛ صاحب تیراندازی: پرانرژی ولی دقیق. پروفایل‌های عمومی تأیید موردی نیستند.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x0051",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شرایط دریافت/تجهیزات یا دیدن خاک، روایت سیستم است.",
+      "applied_tone_fa": "روایت سیستم: روشن و خنثی؛ خاندان نفرین‌شده امیدوار و سپاسگزار؛ صاحب تیراندازی: پرانرژی ولی دقیق. پروفایل‌های عمومی تأیید موردی نیستند.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x0052",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شرایط دریافت/تجهیزات یا دیدن خاک، روایت سیستم است.",
+      "applied_tone_fa": "روایت سیستم: روشن و خنثی؛ خاندان نفرین‌شده امیدوار و سپاسگزار؛ صاحب تیراندازی: پرانرژی ولی دقیق. پروفایل‌های عمومی تأیید موردی نیستند.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x0053",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شرایط دریافت/تجهیزات یا دیدن خاک، روایت سیستم است.",
+      "applied_tone_fa": "روایت سیستم: روشن و خنثی؛ خاندان نفرین‌شده امیدوار و سپاسگزار؛ صاحب تیراندازی: پرانرژی ولی دقیق. پروفایل‌های عمومی تأیید موردی نیستند.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x0054",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شرایط دریافت/تجهیزات یا دیدن خاک، روایت سیستم است.",
+      "applied_tone_fa": "روایت سیستم: روشن و خنثی؛ خاندان نفرین‌شده امیدوار و سپاسگزار؛ صاحب تیراندازی: پرانرژی ولی دقیق. پروفایل‌های عمومی تأیید موردی نیستند.",
+      "text_fragment_count": 10,
+      "status": "draft"
+    },
+    {
+      "id": "0x0055",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شرایط دریافت/تجهیزات یا دیدن خاک، روایت سیستم است.",
+      "applied_tone_fa": "روایت سیستم: روشن و خنثی؛ خاندان نفرین‌شده امیدوار و سپاسگزار؛ صاحب تیراندازی: پرانرژی ولی دقیق. پروفایل‌های عمومی تأیید موردی نیستند.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x0056",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شرایط دریافت/تجهیزات یا دیدن خاک، روایت سیستم است.",
+      "applied_tone_fa": "روایت سیستم: روشن و خنثی؛ خاندان نفرین‌شده امیدوار و سپاسگزار؛ صاحب تیراندازی: پرانرژی ولی دقیق. پروفایل‌های عمومی تأیید موردی نیستند.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x0057",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شرایط دریافت/تجهیزات یا دیدن خاک، روایت سیستم است.",
+      "applied_tone_fa": "روایت سیستم: روشن و خنثی؛ خاندان نفرین‌شده امیدوار و سپاسگزار؛ صاحب تیراندازی: پرانرژی ولی دقیق. پروفایل‌های عمومی تأیید موردی نیستند.",
+      "text_fragment_count": 8,
+      "status": "draft"
+    },
+    {
+      "id": "0x0058",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شرایط دریافت/تجهیزات یا دیدن خاک، روایت سیستم است.",
+      "applied_tone_fa": "روایت سیستم: روشن و خنثی؛ خاندان نفرین‌شده امیدوار و سپاسگزار؛ صاحب تیراندازی: پرانرژی ولی دقیق. پروفایل‌های عمومی تأیید موردی نیستند.",
+      "text_fragment_count": 11,
+      "status": "draft"
+    },
+    {
+      "id": "0x0059",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شرایط دریافت/تجهیزات یا دیدن خاک، روایت سیستم است.",
+      "applied_tone_fa": "روایت سیستم: روشن و خنثی؛ خاندان نفرین‌شده امیدوار و سپاسگزار؛ صاحب تیراندازی: پرانرژی ولی دقیق. پروفایل‌های عمومی تأیید موردی نیستند.",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x005A",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شرایط دریافت/تجهیزات یا دیدن خاک، روایت سیستم است.",
+      "applied_tone_fa": "روایت سیستم: روشن و خنثی؛ خاندان نفرین‌شده امیدوار و سپاسگزار؛ صاحب تیراندازی: پرانرژی ولی دقیق. پروفایل‌های عمومی تأیید موردی نیستند.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x005B",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شرایط دریافت/تجهیزات یا دیدن خاک، روایت سیستم است.",
+      "applied_tone_fa": "روایت سیستم: روشن و خنثی؛ خاندان نفرین‌شده امیدوار و سپاسگزار؛ صاحب تیراندازی: پرانرژی ولی دقیق. پروفایل‌های عمومی تأیید موردی نیستند.",
+      "text_fragment_count": 13,
+      "status": "draft"
+    },
+    {
+      "id": "0x005C",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شرایط دریافت/تجهیزات یا دیدن خاک، روایت سیستم است.",
+      "applied_tone_fa": "روایت سیستم: روشن و خنثی؛ خاندان نفرین‌شده امیدوار و سپاسگزار؛ صاحب تیراندازی: پرانرژی ولی دقیق. پروفایل‌های عمومی تأیید موردی نیستند.",
+      "text_fragment_count": 8,
+      "status": "draft"
+    },
+    {
+      "id": "0x005D",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شرایط دریافت/تجهیزات یا دیدن خاک، روایت سیستم است.",
+      "applied_tone_fa": "روایت سیستم: روشن و خنثی؛ خاندان نفرین‌شده امیدوار و سپاسگزار؛ صاحب تیراندازی: پرانرژی ولی دقیق. پروفایل‌های عمومی تأیید موردی نیستند.",
+      "text_fragment_count": 10,
+      "status": "draft"
+    },
+    {
+      "id": "0x005E",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شرایط دریافت/تجهیزات یا دیدن خاک، روایت سیستم است.",
+      "applied_tone_fa": "روایت سیستم: روشن و خنثی؛ خاندان نفرین‌شده امیدوار و سپاسگزار؛ صاحب تیراندازی: پرانرژی ولی دقیق. پروفایل‌های عمومی تأیید موردی نیستند.",
+      "text_fragment_count": 10,
+      "status": "draft"
+    },
+    {
+      "id": "0x005F",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شرایط دریافت/تجهیزات یا دیدن خاک، روایت سیستم است.",
+      "applied_tone_fa": "روایت سیستم: روشن و خنثی؛ خاندان نفرین‌شده امیدوار و سپاسگزار؛ صاحب تیراندازی: پرانرژی ولی دقیق. پروفایل‌های عمومی تأیید موردی نیستند.",
+      "text_fragment_count": 9,
+      "status": "draft"
+    },
+    {
+      "id": "0x0060",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "شرایط دریافت/تجهیزات یا دیدن خاک، روایت سیستم است.",
+      "applied_tone_fa": "روایت سیستم: روشن و خنثی؛ خاندان نفرین‌شده امیدوار و سپاسگزار؛ صاحب تیراندازی: پرانرژی ولی دقیق. پروفایل‌های عمومی تأیید موردی نیستند.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    }
+  ],
+  "acceptance": {
+    "structure": "passed",
+    "human_approved": false,
+    "font_fit": "not-run; font metadata absent",
+    "in_game": "not-run",
+    "live_token_counter": "original TOKENS insert retained",
+    "notes_fa": [
+      "تارتنِ نفرین بازگردان توصیفی Spider of the Curse است؛ مدخل مصوبِ مستقلی معرفی نشده.",
+      "روایت سیستم با شخصیت فروشنده مخلوط نشده؛ عنوان‌های ردای گورون، ردای آب‌زادان، خمرهٔ جادو و پاپوش بادپیما طبق مصوبه‌اند.",
+      "نام بقیهٔ تجهیزات فاقد مدخل مصوب، توصیفی/پیش‌نویس است. ظرفیت‌ها و قیمت‌ها از منبع حفظ شدند."
+    ]
+  }
+}
