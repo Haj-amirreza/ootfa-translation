@@ -1,0 +1,317 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/ranch-games-2080-209f.json",
+  "translation_sha256": "ba09489e1cb1a5d500e51f497bb4b1c31a0db1485d56ec3d6f9d80afdb81caec",
+  "scope_fa": "۱۹ پیام بازی کوکوها/اسب‌سواری و ۱۳ برچسب عددی یا شناسه‌ای فاقد نثر؛ جایگزین‌نکردن متن ساختگی برای جای‌نگهدارها.",
+  "terms_applied_fa": [
+    "روپی",
+    "کوکو",
+    "اپونا",
+    "چراگاه لون‌لون"
+  ],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x2080",
+      "profile_id": "talon",
+      "speaker_status": "inferred_from_context",
+      "speaker_evidence_fa": "از محتوای بازی کوکوها یا مسابقهٔ اپونا استنباط شده؛ actor/callsite تأیید نشده.",
+      "applied_tone_fa": "تالون D: خوش‌مشرب و بازیگوش؛ مالون: صمیمی و تشویق‌کننده. عدد/قیمت و ترتیب گزینه‌ها حفظ شده.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x2081",
+      "profile_id": "talon",
+      "speaker_status": "inferred_from_context",
+      "speaker_evidence_fa": "از محتوای بازی کوکوها یا مسابقهٔ اپونا استنباط شده؛ actor/callsite تأیید نشده.",
+      "applied_tone_fa": "تالون D: خوش‌مشرب و بازیگوش؛ مالون: صمیمی و تشویق‌کننده. عدد/قیمت و ترتیب گزینه‌ها حفظ شده.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x2082",
+      "profile_id": "talon",
+      "speaker_status": "inferred_from_context",
+      "speaker_evidence_fa": "از محتوای بازی کوکوها یا مسابقهٔ اپونا استنباط شده؛ actor/callsite تأیید نشده.",
+      "applied_tone_fa": "تالون D: خوش‌مشرب و بازیگوش؛ مالون: صمیمی و تشویق‌کننده. عدد/قیمت و ترتیب گزینه‌ها حفظ شده.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x2083",
+      "profile_id": "talon",
+      "speaker_status": "inferred_from_context",
+      "speaker_evidence_fa": "از محتوای بازی کوکوها یا مسابقهٔ اپونا استنباط شده؛ actor/callsite تأیید نشده.",
+      "applied_tone_fa": "تالون D: خوش‌مشرب و بازیگوش؛ مالون: صمیمی و تشویق‌کننده. عدد/قیمت و ترتیب گزینه‌ها حفظ شده.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x2084",
+      "profile_id": "talon",
+      "speaker_status": "inferred_from_context",
+      "speaker_evidence_fa": "از محتوای بازی کوکوها یا مسابقهٔ اپونا استنباط شده؛ actor/callsite تأیید نشده.",
+      "applied_tone_fa": "تالون D: خوش‌مشرب و بازیگوش؛ مالون: صمیمی و تشویق‌کننده. عدد/قیمت و ترتیب گزینه‌ها حفظ شده.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x2085",
+      "profile_id": "talon",
+      "speaker_status": "inferred_from_context",
+      "speaker_evidence_fa": "از محتوای بازی کوکوها یا مسابقهٔ اپونا استنباط شده؛ actor/callsite تأیید نشده.",
+      "applied_tone_fa": "تالون D: خوش‌مشرب و بازیگوش؛ مالون: صمیمی و تشویق‌کننده. عدد/قیمت و ترتیب گزینه‌ها حفظ شده.",
+      "text_fragment_count": 8,
+      "status": "draft"
+    },
+    {
+      "id": "0x2086",
+      "profile_id": "talon",
+      "speaker_status": "inferred_from_context",
+      "speaker_evidence_fa": "از محتوای بازی کوکوها یا مسابقهٔ اپونا استنباط شده؛ actor/callsite تأیید نشده.",
+      "applied_tone_fa": "تالون D: خوش‌مشرب و بازیگوش؛ مالون: صمیمی و تشویق‌کننده. عدد/قیمت و ترتیب گزینه‌ها حفظ شده.",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x2087",
+      "profile_id": "talon",
+      "speaker_status": "inferred_from_context",
+      "speaker_evidence_fa": "از محتوای بازی کوکوها یا مسابقهٔ اپونا استنباط شده؛ actor/callsite تأیید نشده.",
+      "applied_tone_fa": "تالون D: خوش‌مشرب و بازیگوش؛ مالون: صمیمی و تشویق‌کننده. عدد/قیمت و ترتیب گزینه‌ها حفظ شده.",
+      "text_fragment_count": 15,
+      "status": "draft"
+    },
+    {
+      "id": "0x2088",
+      "profile_id": "talon",
+      "speaker_status": "inferred_from_context",
+      "speaker_evidence_fa": "از محتوای بازی کوکوها یا مسابقهٔ اپونا استنباط شده؛ actor/callsite تأیید نشده.",
+      "applied_tone_fa": "تالون D: خوش‌مشرب و بازیگوش؛ مالون: صمیمی و تشویق‌کننده. عدد/قیمت و ترتیب گزینه‌ها حفظ شده.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x2089",
+      "profile_id": "talon",
+      "speaker_status": "inferred_from_context",
+      "speaker_evidence_fa": "از محتوای بازی کوکوها یا مسابقهٔ اپونا استنباط شده؛ actor/callsite تأیید نشده.",
+      "applied_tone_fa": "تالون D: خوش‌مشرب و بازیگوش؛ مالون: صمیمی و تشویق‌کننده. عدد/قیمت و ترتیب گزینه‌ها حفظ شده.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x208A",
+      "profile_id": "talon",
+      "speaker_status": "inferred_from_context",
+      "speaker_evidence_fa": "از محتوای بازی کوکوها یا مسابقهٔ اپونا استنباط شده؛ actor/callsite تأیید نشده.",
+      "applied_tone_fa": "تالون D: خوش‌مشرب و بازیگوش؛ مالون: صمیمی و تشویق‌کننده. عدد/قیمت و ترتیب گزینه‌ها حفظ شده.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x208B",
+      "profile_id": "talon",
+      "speaker_status": "inferred_from_context",
+      "speaker_evidence_fa": "از محتوای بازی کوکوها یا مسابقهٔ اپونا استنباط شده؛ actor/callsite تأیید نشده.",
+      "applied_tone_fa": "تالون D: خوش‌مشرب و بازیگوش؛ مالون: صمیمی و تشویق‌کننده. عدد/قیمت و ترتیب گزینه‌ها حفظ شده.",
+      "text_fragment_count": 18,
+      "status": "draft"
+    },
+    {
+      "id": "0x208C",
+      "profile_id": "malon",
+      "speaker_status": "inferred_from_context",
+      "speaker_evidence_fa": "از محتوای بازی کوکوها یا مسابقهٔ اپونا استنباط شده؛ actor/callsite تأیید نشده.",
+      "applied_tone_fa": "تالون D: خوش‌مشرب و بازیگوش؛ مالون: صمیمی و تشویق‌کننده. عدد/قیمت و ترتیب گزینه‌ها حفظ شده.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x208D",
+      "profile_id": "malon",
+      "speaker_status": "inferred_from_context",
+      "speaker_evidence_fa": "از محتوای بازی کوکوها یا مسابقهٔ اپونا استنباط شده؛ actor/callsite تأیید نشده.",
+      "applied_tone_fa": "تالون D: خوش‌مشرب و بازیگوش؛ مالون: صمیمی و تشویق‌کننده. عدد/قیمت و ترتیب گزینه‌ها حفظ شده.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x208E",
+      "profile_id": "malon",
+      "speaker_status": "inferred_from_context",
+      "speaker_evidence_fa": "از محتوای بازی کوکوها یا مسابقهٔ اپونا استنباط شده؛ actor/callsite تأیید نشده.",
+      "applied_tone_fa": "تالون D: خوش‌مشرب و بازیگوش؛ مالون: صمیمی و تشویق‌کننده. عدد/قیمت و ترتیب گزینه‌ها حفظ شده.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x208F",
+      "profile_id": "malon",
+      "speaker_status": "inferred_from_context",
+      "speaker_evidence_fa": "از محتوای بازی کوکوها یا مسابقهٔ اپونا استنباط شده؛ actor/callsite تأیید نشده.",
+      "applied_tone_fa": "تالون D: خوش‌مشرب و بازیگوش؛ مالون: صمیمی و تشویق‌کننده. عدد/قیمت و ترتیب گزینه‌ها حفظ شده.",
+      "text_fragment_count": 8,
+      "status": "draft"
+    },
+    {
+      "id": "0x2090",
+      "profile_id": "malon",
+      "speaker_status": "inferred_from_context",
+      "speaker_evidence_fa": "از محتوای بازی کوکوها یا مسابقهٔ اپونا استنباط شده؛ actor/callsite تأیید نشده.",
+      "applied_tone_fa": "تالون D: خوش‌مشرب و بازیگوش؛ مالون: صمیمی و تشویق‌کننده. عدد/قیمت و ترتیب گزینه‌ها حفظ شده.",
+      "text_fragment_count": 9,
+      "status": "draft"
+    },
+    {
+      "id": "0x2091",
+      "profile_id": "malon",
+      "speaker_status": "inferred_from_context",
+      "speaker_evidence_fa": "از محتوای بازی کوکوها یا مسابقهٔ اپونا استنباط شده؛ actor/callsite تأیید نشده.",
+      "applied_tone_fa": "تالون D: خوش‌مشرب و بازیگوش؛ مالون: صمیمی و تشویق‌کننده. عدد/قیمت و ترتیب گزینه‌ها حفظ شده.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x2092",
+      "profile_id": "malon",
+      "speaker_status": "inferred_from_context",
+      "speaker_evidence_fa": "از محتوای بازی کوکوها یا مسابقهٔ اپونا استنباط شده؛ actor/callsite تأیید نشده.",
+      "applied_tone_fa": "تالون D: خوش‌مشرب و بازیگوش؛ مالون: صمیمی و تشویق‌کننده. عدد/قیمت و ترتیب گزینه‌ها حفظ شده.",
+      "text_fragment_count": 8,
+      "status": "draft"
+    },
+    {
+      "id": "0x2093",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع فقط شناسهٔ عددی/هگز دارد؛ نثری برای ترجمه نیست و عیناً حفظ شد.",
+      "applied_tone_fa": "تالون D: خوش‌مشرب و بازیگوش؛ مالون: صمیمی و تشویق‌کننده. عدد/قیمت و ترتیب گزینه‌ها حفظ شده.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x2094",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع فقط شناسهٔ عددی/هگز دارد؛ نثری برای ترجمه نیست و عیناً حفظ شد.",
+      "applied_tone_fa": "تالون D: خوش‌مشرب و بازیگوش؛ مالون: صمیمی و تشویق‌کننده. عدد/قیمت و ترتیب گزینه‌ها حفظ شده.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x2095",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع فقط شناسهٔ عددی/هگز دارد؛ نثری برای ترجمه نیست و عیناً حفظ شد.",
+      "applied_tone_fa": "تالون D: خوش‌مشرب و بازیگوش؛ مالون: صمیمی و تشویق‌کننده. عدد/قیمت و ترتیب گزینه‌ها حفظ شده.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x2096",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع فقط شناسهٔ عددی/هگز دارد؛ نثری برای ترجمه نیست و عیناً حفظ شد.",
+      "applied_tone_fa": "تالون D: خوش‌مشرب و بازیگوش؛ مالون: صمیمی و تشویق‌کننده. عدد/قیمت و ترتیب گزینه‌ها حفظ شده.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x2097",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع فقط شناسهٔ عددی/هگز دارد؛ نثری برای ترجمه نیست و عیناً حفظ شد.",
+      "applied_tone_fa": "تالون D: خوش‌مشرب و بازیگوش؛ مالون: صمیمی و تشویق‌کننده. عدد/قیمت و ترتیب گزینه‌ها حفظ شده.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x2098",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع فقط شناسهٔ عددی/هگز دارد؛ نثری برای ترجمه نیست و عیناً حفظ شد.",
+      "applied_tone_fa": "تالون D: خوش‌مشرب و بازیگوش؛ مالون: صمیمی و تشویق‌کننده. عدد/قیمت و ترتیب گزینه‌ها حفظ شده.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x2099",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع فقط شناسهٔ عددی/هگز دارد؛ نثری برای ترجمه نیست و عیناً حفظ شد.",
+      "applied_tone_fa": "تالون D: خوش‌مشرب و بازیگوش؛ مالون: صمیمی و تشویق‌کننده. عدد/قیمت و ترتیب گزینه‌ها حفظ شده.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x209A",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع فقط شناسهٔ عددی/هگز دارد؛ نثری برای ترجمه نیست و عیناً حفظ شد.",
+      "applied_tone_fa": "تالون D: خوش‌مشرب و بازیگوش؛ مالون: صمیمی و تشویق‌کننده. عدد/قیمت و ترتیب گزینه‌ها حفظ شده.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x209B",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع فقط شناسهٔ عددی/هگز دارد؛ نثری برای ترجمه نیست و عیناً حفظ شد.",
+      "applied_tone_fa": "تالون D: خوش‌مشرب و بازیگوش؛ مالون: صمیمی و تشویق‌کننده. عدد/قیمت و ترتیب گزینه‌ها حفظ شده.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x209C",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع فقط شناسهٔ عددی/هگز دارد؛ نثری برای ترجمه نیست و عیناً حفظ شد.",
+      "applied_tone_fa": "تالون D: خوش‌مشرب و بازیگوش؛ مالون: صمیمی و تشویق‌کننده. عدد/قیمت و ترتیب گزینه‌ها حفظ شده.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x209D",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع فقط شناسهٔ عددی/هگز دارد؛ نثری برای ترجمه نیست و عیناً حفظ شد.",
+      "applied_tone_fa": "تالون D: خوش‌مشرب و بازیگوش؛ مالون: صمیمی و تشویق‌کننده. عدد/قیمت و ترتیب گزینه‌ها حفظ شده.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x209E",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع فقط شناسهٔ عددی/هگز دارد؛ نثری برای ترجمه نیست و عیناً حفظ شد.",
+      "applied_tone_fa": "تالون D: خوش‌مشرب و بازیگوش؛ مالون: صمیمی و تشویق‌کننده. عدد/قیمت و ترتیب گزینه‌ها حفظ شده.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x209F",
+      "profile_id": "nonprose-placeholder",
+      "speaker_status": "no_speaker",
+      "speaker_evidence_fa": "منبع فقط شناسهٔ عددی/هگز دارد؛ نثری برای ترجمه نیست و عیناً حفظ شد.",
+      "applied_tone_fa": "تالون D: خوش‌مشرب و بازیگوش؛ مالون: صمیمی و تشویق‌کننده. عدد/قیمت و ترتیب گزینه‌ها حفظ شده.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    }
+  ],
+  "acceptance": {
+    "source_structure": "passed",
+    "prose_messages": 19,
+    "unchanged_nonprose_placeholders": 13,
+    "prices_choice_order_and_live_timers": "preserved",
+    "fit": "not-run; private/font.json absent",
+    "human_approved": false,
+    "in_game": "not-run",
+    "unapproved_descriptive_names": [
+      "شیر لون‌لون",
+      "ابرکوکو"
+    ]
+  }
+}
