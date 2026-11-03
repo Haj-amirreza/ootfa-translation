@@ -1,0 +1,321 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/session5x-28-607d-700c.json",
+  "translation_sha256": "ad143120e517de587c64339b83e6435cbe0622ad2df0e5d2e71b7ae282078b49",
+  "scope_fa": "بازبینی و بازنویسی از پیش‌نویس قدیمی با مقابلهٔ تک‌تک پیام‌ها و کنترل‌ها با منبع؛ تعویض اصطلاح به‌تنهایی پذیرش نیست.",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x607D",
+      "profile_id": "running-man",
+      "speaker_status": "مرد دونده؛ استنباطی",
+      "speaker_evidence_fa": "از معرفی، محتوای دیالوگ و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "رقابتی و کمی خودنما؛ نفس‌زدن و تأکیدها مطابق منبع",
+      "text_fragment_count": 12,
+      "status": "draft"
+    },
+    {
+      "id": "0x607E",
+      "profile_id": "running-man",
+      "speaker_status": "مرد دونده؛ استنباطی",
+      "speaker_evidence_fa": "از معرفی، محتوای دیالوگ و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "رقابتی و کمی خودنما؛ نفس‌زدن و تأکیدها مطابق منبع",
+      "text_fragment_count": 8,
+      "status": "draft"
+    },
+    {
+      "id": "0x607F",
+      "profile_id": "running-man",
+      "speaker_status": "مرد دونده؛ استنباطی",
+      "speaker_evidence_fa": "از معرفی، محتوای دیالوگ و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "رقابتی و کمی خودنما؛ نفس‌زدن و تأکیدها مطابق منبع",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x6080",
+      "profile_id": "running-man",
+      "speaker_status": "مرد دونده؛ استنباطی",
+      "speaker_evidence_fa": "از معرفی، محتوای دیالوگ و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "رقابتی و کمی خودنما؛ نفس‌زدن و تأکیدها مطابق منبع",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x6081",
+      "profile_id": "running-man",
+      "speaker_status": "مرد دونده؛ استنباطی",
+      "speaker_evidence_fa": "از معرفی، محتوای دیالوگ و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "رقابتی و کمی خودنما؛ نفس‌زدن و تأکیدها مطابق منبع",
+      "text_fragment_count": 8,
+      "status": "draft"
+    },
+    {
+      "id": "0x6082",
+      "profile_id": "running-man",
+      "speaker_status": "مرد دونده؛ استنباطی",
+      "speaker_evidence_fa": "از معرفی، محتوای دیالوگ و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "رقابتی و کمی خودنما؛ نفس‌زدن و تأکیدها مطابق منبع",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x6083",
+      "profile_id": "running-man",
+      "speaker_status": "مرد دونده؛ استنباطی",
+      "speaker_evidence_fa": "از معرفی، محتوای دیالوگ و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "رقابتی و کمی خودنما؛ نفس‌زدن و تأکیدها مطابق منبع",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x6084",
+      "profile_id": "running-man",
+      "speaker_status": "مرد دونده؛ استنباطی",
+      "speaker_evidence_fa": "از معرفی، محتوای دیالوگ و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "رقابتی و کمی خودنما؛ نفس‌زدن و تأکیدها مطابق منبع",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x6085",
+      "profile_id": "running-man",
+      "speaker_status": "مرد دونده؛ استنباطی",
+      "speaker_evidence_fa": "از معرفی، محتوای دیالوگ و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "رقابتی و کمی خودنما؛ نفس‌زدن و تأکیدها مطابق منبع",
+      "text_fragment_count": 14,
+      "status": "draft"
+    },
+    {
+      "id": "0x6086",
+      "profile_id": "running-man",
+      "speaker_status": "مرد دونده؛ استنباطی",
+      "speaker_evidence_fa": "از معرفی، محتوای دیالوگ و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "رقابتی و کمی خودنما؛ نفس‌زدن و تأکیدها مطابق منبع",
+      "text_fragment_count": 14,
+      "status": "draft"
+    },
+    {
+      "id": "0x6087",
+      "profile_id": "narration",
+      "speaker_status": "روایت سیستم",
+      "speaker_evidence_fa": "از معرفی، محتوای دیالوگ و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "شناسهٔ فاقد نثر عیناً؛ مشاهدهٔ خنثی",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x6088",
+      "profile_id": "narration",
+      "speaker_status": "روایت سیستم",
+      "speaker_evidence_fa": "از معرفی، محتوای دیالوگ و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "شناسهٔ فاقد نثر عیناً؛ مشاهدهٔ خنثی",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x6089",
+      "profile_id": "narration",
+      "speaker_status": "روایت سیستم",
+      "speaker_evidence_fa": "از معرفی، محتوای دیالوگ و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "شناسهٔ فاقد نثر عیناً؛ مشاهدهٔ خنثی",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x608A",
+      "profile_id": "narration",
+      "speaker_status": "روایت سیستم",
+      "speaker_evidence_fa": "از معرفی، محتوای دیالوگ و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "شناسهٔ فاقد نثر عیناً؛ مشاهدهٔ خنثی",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x608B",
+      "profile_id": "narration",
+      "speaker_status": "روایت سیستم",
+      "speaker_evidence_fa": "از معرفی، محتوای دیالوگ و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "شناسهٔ فاقد نثر عیناً؛ مشاهدهٔ خنثی",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x608C",
+      "profile_id": "narration",
+      "speaker_status": "روایت سیستم",
+      "speaker_evidence_fa": "از معرفی، محتوای دیالوگ و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "شناسهٔ فاقد نثر عیناً؛ مشاهدهٔ خنثی",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x608D",
+      "profile_id": "narration",
+      "speaker_status": "روایت سیستم",
+      "speaker_evidence_fa": "از معرفی، محتوای دیالوگ و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "شناسهٔ فاقد نثر عیناً؛ مشاهدهٔ خنثی",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x608E",
+      "profile_id": "narration",
+      "speaker_status": "روایت سیستم",
+      "speaker_evidence_fa": "از معرفی، محتوای دیالوگ و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "شناسهٔ فاقد نثر عیناً؛ مشاهدهٔ خنثی",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x608F",
+      "profile_id": "narration",
+      "speaker_status": "روایت سیستم",
+      "speaker_evidence_fa": "از معرفی، محتوای دیالوگ و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "شناسهٔ فاقد نثر عیناً؛ مشاهدهٔ خنثی",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x7000",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ شهروند پایتخت",
+      "speaker_evidence_fa": "از معرفی، محتوای دیالوگ و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "ساده و کمی محاوره‌ای مطابق موقعیت؛ هویت فردی نامعلوم",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x7001",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ شهروند پایتخت",
+      "speaker_evidence_fa": "از معرفی، محتوای دیالوگ و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "ساده و کمی محاوره‌ای مطابق موقعیت؛ هویت فردی نامعلوم",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7002",
+      "profile_id": "hylian-soldiers",
+      "speaker_status": "نگهبان؛ استنباطی",
+      "speaker_evidence_fa": "از معرفی، محتوای دیالوگ و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "توضیح/هشدار روشن؛ خستگی و شوخی فقط در7004",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x7003",
+      "profile_id": "hylian-soldiers",
+      "speaker_status": "نگهبان؛ استنباطی",
+      "speaker_evidence_fa": "از معرفی، محتوای دیالوگ و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "توضیح/هشدار روشن؛ خستگی و شوخی فقط در7004",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7004",
+      "profile_id": "hylian-soldiers",
+      "speaker_status": "نگهبان؛ استنباطی",
+      "speaker_evidence_fa": "از معرفی، محتوای دیالوگ و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "توضیح/هشدار روشن؛ خستگی و شوخی فقط در7004",
+      "text_fragment_count": 13,
+      "status": "draft"
+    },
+    {
+      "id": "0x7005",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدای کودک؛ استنباطی",
+      "speaker_evidence_fa": "از معرفی، محتوای دیالوگ و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "صمیمی و مصمم؛ هشدار مستقیم مطابق انتخاب D",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x7006",
+      "profile_id": "hylian-soldiers",
+      "speaker_status": "نگهبان؛ استنباطی",
+      "speaker_evidence_fa": "از معرفی، محتوای دیالوگ و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "توضیح/هشدار روشن؛ خستگی و شوخی فقط در7004",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x7007",
+      "profile_id": "wounded-soldier",
+      "speaker_status": "سرباز زخمی؛ استنباطی",
+      "speaker_evidence_fa": "از معرفی، محتوای دیالوگ و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "دردمند و بریده با حفظ خبر و لکنت منبع",
+      "text_fragment_count": 33,
+      "status": "draft"
+    },
+    {
+      "id": "0x7008",
+      "profile_id": "narration",
+      "speaker_status": "روایت سیستم",
+      "speaker_evidence_fa": "از معرفی، محتوای دیالوگ و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "شناسهٔ فاقد نثر عیناً؛ مشاهدهٔ خنثی",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x7009",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدای کودک؛ استنباطی",
+      "speaker_evidence_fa": "از معرفی، محتوای دیالوگ و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "صمیمی و مصمم؛ هشدار مستقیم مطابق انتخاب D",
+      "text_fragment_count": 13,
+      "status": "draft"
+    },
+    {
+      "id": "0x700A",
+      "profile_id": "ganondorf",
+      "speaker_status": "گانون‌دورف؛ استنباطی",
+      "speaker_evidence_fa": "از معرفی، محتوای دیالوگ و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "مغرور و تمسخرآمیز با محاورهٔ کنترل‌شده؛ سبک مصوب اصلاح‌شده",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x700B",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ شهروند پایتخت",
+      "speaker_evidence_fa": "از معرفی، محتوای دیالوگ و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "ساده و کمی محاوره‌ای مطابق موقعیت؛ هویت فردی نامعلوم",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x700C",
+      "profile_id": "buyer-market",
+      "speaker_status": "خریدار شهر؛ استنباطی",
+      "speaker_evidence_fa": "از معرفی، محتوای دیالوگ و توالی صحنه استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "درخواست معاملهٔ روشن و ملتمسانه؛ نقش توصیفی",
+      "text_fragment_count": 8,
+      "status": "draft"
+    }
+  ],
+  "final_assistant_checks": {
+    "agent_review_sha256": "df5352e1a77df7f81782c1a29c3d9cc957ee53c21e8622826493de0635feec0c",
+    "source_structure": "passed",
+    "fixed_digit_sequence": "passed",
+    "word_lint": "passed",
+    "inline_word_boundaries": "passed",
+    "nonprose_ids": [
+      "0x6087",
+      "0x6088",
+      "0x6089",
+      "0x608A",
+      "0x608B",
+      "0x608C",
+      "0x608D",
+      "0x608E",
+      "0x608F"
+    ],
+    "human_approved": false,
+    "font_fit": "not-run; no private/font.json",
+    "in_game": "not-run"
+  },
+  "notes_fa": []
+}
