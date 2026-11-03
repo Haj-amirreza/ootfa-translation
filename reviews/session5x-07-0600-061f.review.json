@@ -1,0 +1,321 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/session5x-07-0600-061f.json",
+  "translation_sha256": "ecb08bcc8494d6d0b2163e2c8715e9bea82c64d0212847546ac5d014c15cee3c",
+  "scope_fa": "بازبینی و بازنویسی از پیش‌نویس قدیمی با مقابلهٔ تک‌تک پیام‌ها و کنترل‌ها با منبع؛ تعویض اصطلاح به‌تنهایی پذیرش نیست.",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x0600",
+      "profile_id": "navi",
+      "speaker_status": "inferred",
+      "speaker_evidence_fa": "شرح دشمن و نقطه‌ضعف در مجموعهٔ راهنمای هدف‌گیری ناوی؛ انتساب از کارکرد و متن استنباط شده، نه بررسی صحنه.",
+      "applied_tone_fa": "ناوی D؛ راهنمای کنجکاو و روشن، هشدار کوتاه و جدی، محاورهٔ ملایم.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x0601",
+      "profile_id": "navi",
+      "speaker_status": "inferred",
+      "speaker_evidence_fa": "شرح دشمن و نقطه‌ضعف در مجموعهٔ راهنمای هدف‌گیری ناوی؛ انتساب از کارکرد و متن استنباط شده، نه بررسی صحنه.",
+      "applied_tone_fa": "ناوی D؛ راهنمای کنجکاو و روشن، هشدار کوتاه و جدی، محاورهٔ ملایم.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x0602",
+      "profile_id": "navi",
+      "speaker_status": "inferred",
+      "speaker_evidence_fa": "شرح دشمن و نقطه‌ضعف در مجموعهٔ راهنمای هدف‌گیری ناوی؛ انتساب از کارکرد و متن استنباط شده، نه بررسی صحنه.",
+      "applied_tone_fa": "ناوی D؛ راهنمای کنجکاو و روشن، هشدار کوتاه و جدی، محاورهٔ ملایم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0603",
+      "profile_id": "navi",
+      "speaker_status": "inferred",
+      "speaker_evidence_fa": "شرح دشمن و نقطه‌ضعف در مجموعهٔ راهنمای هدف‌گیری ناوی؛ انتساب از کارکرد و متن استنباط شده، نه بررسی صحنه.",
+      "applied_tone_fa": "ناوی D؛ راهنمای کنجکاو و روشن، هشدار کوتاه و جدی، محاورهٔ ملایم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0604",
+      "profile_id": "navi",
+      "speaker_status": "inferred",
+      "speaker_evidence_fa": "شرح دشمن و نقطه‌ضعف در مجموعهٔ راهنمای هدف‌گیری ناوی؛ انتساب از کارکرد و متن استنباط شده، نه بررسی صحنه.",
+      "applied_tone_fa": "ناوی D؛ راهنمای کنجکاو و روشن، هشدار کوتاه و جدی، محاورهٔ ملایم.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x0605",
+      "profile_id": "navi",
+      "speaker_status": "inferred",
+      "speaker_evidence_fa": "شرح دشمن و نقطه‌ضعف در مجموعهٔ راهنمای هدف‌گیری ناوی؛ انتساب از کارکرد و متن استنباط شده، نه بررسی صحنه.",
+      "applied_tone_fa": "ناوی D؛ راهنمای کنجکاو و روشن، هشدار کوتاه و جدی، محاورهٔ ملایم.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x0606",
+      "profile_id": "navi",
+      "speaker_status": "inferred",
+      "speaker_evidence_fa": "شرح دشمن و نقطه‌ضعف در مجموعهٔ راهنمای هدف‌گیری ناوی؛ انتساب از کارکرد و متن استنباط شده، نه بررسی صحنه.",
+      "applied_tone_fa": "ناوی D؛ راهنمای کنجکاو و روشن، هشدار کوتاه و جدی، محاورهٔ ملایم.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x0607",
+      "profile_id": "navi",
+      "speaker_status": "inferred",
+      "speaker_evidence_fa": "شرح دشمن و نقطه‌ضعف در مجموعهٔ راهنمای هدف‌گیری ناوی؛ انتساب از کارکرد و متن استنباط شده، نه بررسی صحنه.",
+      "applied_tone_fa": "ناوی D؛ راهنمای کنجکاو و روشن، هشدار کوتاه و جدی، محاورهٔ ملایم.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x0608",
+      "profile_id": "navi",
+      "speaker_status": "inferred",
+      "speaker_evidence_fa": "شرح دشمن و نقطه‌ضعف در مجموعهٔ راهنمای هدف‌گیری ناوی؛ انتساب از کارکرد و متن استنباط شده، نه بررسی صحنه.",
+      "applied_tone_fa": "ناوی D؛ راهنمای کنجکاو و روشن، هشدار کوتاه و جدی، محاورهٔ ملایم.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x0609",
+      "profile_id": "navi",
+      "speaker_status": "inferred",
+      "speaker_evidence_fa": "شرح دشمن و نقطه‌ضعف در مجموعهٔ راهنمای هدف‌گیری ناوی؛ انتساب از کارکرد و متن استنباط شده، نه بررسی صحنه.",
+      "applied_tone_fa": "ناوی D؛ راهنمای کنجکاو و روشن، هشدار کوتاه و جدی، محاورهٔ ملایم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x060A",
+      "profile_id": "navi",
+      "speaker_status": "inferred",
+      "speaker_evidence_fa": "شرح دشمن و نقطه‌ضعف در مجموعهٔ راهنمای هدف‌گیری ناوی؛ انتساب از کارکرد و متن استنباط شده، نه بررسی صحنه.",
+      "applied_tone_fa": "ناوی D؛ راهنمای کنجکاو و روشن، هشدار کوتاه و جدی، محاورهٔ ملایم.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x060B",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "جای‌نگهدار شناسه‌ای منبع؛ بدون نثر و عیناً حفظ شد.",
+      "applied_tone_fa": "فاقد نثر؛ بدون بازنویسی.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x060C",
+      "profile_id": "navi",
+      "speaker_status": "inferred",
+      "speaker_evidence_fa": "شرح دشمن و نقطه‌ضعف در مجموعهٔ راهنمای هدف‌گیری ناوی؛ انتساب از کارکرد و متن استنباط شده، نه بررسی صحنه.",
+      "applied_tone_fa": "ناوی D؛ راهنمای کنجکاو و روشن، هشدار کوتاه و جدی، محاورهٔ ملایم.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x060D",
+      "profile_id": "navi",
+      "speaker_status": "inferred",
+      "speaker_evidence_fa": "شرح دشمن و نقطه‌ضعف در مجموعهٔ راهنمای هدف‌گیری ناوی؛ انتساب از کارکرد و متن استنباط شده، نه بررسی صحنه.",
+      "applied_tone_fa": "ناوی D؛ راهنمای کنجکاو و روشن، هشدار کوتاه و جدی، محاورهٔ ملایم.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x060E",
+      "profile_id": "navi",
+      "speaker_status": "inferred",
+      "speaker_evidence_fa": "شرح دشمن و نقطه‌ضعف در مجموعهٔ راهنمای هدف‌گیری ناوی؛ انتساب از کارکرد و متن استنباط شده، نه بررسی صحنه.",
+      "applied_tone_fa": "ناوی D؛ راهنمای کنجکاو و روشن، هشدار کوتاه و جدی، محاورهٔ ملایم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x060F",
+      "profile_id": "navi",
+      "speaker_status": "inferred",
+      "speaker_evidence_fa": "شرح دشمن و نقطه‌ضعف در مجموعهٔ راهنمای هدف‌گیری ناوی؛ انتساب از کارکرد و متن استنباط شده، نه بررسی صحنه.",
+      "applied_tone_fa": "ناوی D؛ راهنمای کنجکاو و روشن، هشدار کوتاه و جدی، محاورهٔ ملایم.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x0610",
+      "profile_id": "navi",
+      "speaker_status": "inferred",
+      "speaker_evidence_fa": "شرح دشمن و نقطه‌ضعف در مجموعهٔ راهنمای هدف‌گیری ناوی؛ انتساب از کارکرد و متن استنباط شده، نه بررسی صحنه.",
+      "applied_tone_fa": "ناوی D؛ راهنمای کنجکاو و روشن، هشدار کوتاه و جدی، محاورهٔ ملایم.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x0611",
+      "profile_id": "navi",
+      "speaker_status": "inferred",
+      "speaker_evidence_fa": "شرح دشمن و نقطه‌ضعف در مجموعهٔ راهنمای هدف‌گیری ناوی؛ انتساب از کارکرد و متن استنباط شده، نه بررسی صحنه.",
+      "applied_tone_fa": "ناوی D؛ راهنمای کنجکاو و روشن، هشدار کوتاه و جدی، محاورهٔ ملایم.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x0612",
+      "profile_id": "navi",
+      "speaker_status": "inferred",
+      "speaker_evidence_fa": "شرح دشمن و نقطه‌ضعف در مجموعهٔ راهنمای هدف‌گیری ناوی؛ انتساب از کارکرد و متن استنباط شده، نه بررسی صحنه.",
+      "applied_tone_fa": "ناوی D؛ راهنمای کنجکاو و روشن، هشدار کوتاه و جدی، محاورهٔ ملایم.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x0613",
+      "profile_id": "navi",
+      "speaker_status": "inferred",
+      "speaker_evidence_fa": "شرح دشمن و نقطه‌ضعف در مجموعهٔ راهنمای هدف‌گیری ناوی؛ انتساب از کارکرد و متن استنباط شده، نه بررسی صحنه.",
+      "applied_tone_fa": "ناوی D؛ راهنمای کنجکاو و روشن، هشدار کوتاه و جدی، محاورهٔ ملایم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0614",
+      "profile_id": "navi",
+      "speaker_status": "inferred",
+      "speaker_evidence_fa": "شرح دشمن و نقطه‌ضعف در مجموعهٔ راهنمای هدف‌گیری ناوی؛ انتساب از کارکرد و متن استنباط شده، نه بررسی صحنه.",
+      "applied_tone_fa": "ناوی D؛ راهنمای کنجکاو و روشن، هشدار کوتاه و جدی، محاورهٔ ملایم.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x0615",
+      "profile_id": "navi",
+      "speaker_status": "inferred",
+      "speaker_evidence_fa": "شرح دشمن و نقطه‌ضعف در مجموعهٔ راهنمای هدف‌گیری ناوی؛ انتساب از کارکرد و متن استنباط شده، نه بررسی صحنه.",
+      "applied_tone_fa": "ناوی D؛ راهنمای کنجکاو و روشن، هشدار کوتاه و جدی، محاورهٔ ملایم.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x0616",
+      "profile_id": "navi",
+      "speaker_status": "inferred",
+      "speaker_evidence_fa": "شرح دشمن و نقطه‌ضعف در مجموعهٔ راهنمای هدف‌گیری ناوی؛ انتساب از کارکرد و متن استنباط شده، نه بررسی صحنه.",
+      "applied_tone_fa": "ناوی D؛ راهنمای کنجکاو و روشن، هشدار کوتاه و جدی، محاورهٔ ملایم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0617",
+      "profile_id": "navi",
+      "speaker_status": "inferred",
+      "speaker_evidence_fa": "شرح دشمن و نقطه‌ضعف در مجموعهٔ راهنمای هدف‌گیری ناوی؛ انتساب از کارکرد و متن استنباط شده، نه بررسی صحنه.",
+      "applied_tone_fa": "ناوی D؛ راهنمای کنجکاو و روشن، هشدار کوتاه و جدی، محاورهٔ ملایم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0618",
+      "profile_id": "navi",
+      "speaker_status": "inferred",
+      "speaker_evidence_fa": "شرح دشمن و نقطه‌ضعف در مجموعهٔ راهنمای هدف‌گیری ناوی؛ انتساب از کارکرد و متن استنباط شده، نه بررسی صحنه.",
+      "applied_tone_fa": "ناوی D؛ راهنمای کنجکاو و روشن، هشدار کوتاه و جدی، محاورهٔ ملایم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0619",
+      "profile_id": "navi",
+      "speaker_status": "inferred",
+      "speaker_evidence_fa": "شرح دشمن و نقطه‌ضعف در مجموعهٔ راهنمای هدف‌گیری ناوی؛ انتساب از کارکرد و متن استنباط شده، نه بررسی صحنه.",
+      "applied_tone_fa": "ناوی D؛ راهنمای کنجکاو و روشن، هشدار کوتاه و جدی، محاورهٔ ملایم.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x061A",
+      "profile_id": "navi",
+      "speaker_status": "inferred",
+      "speaker_evidence_fa": "شرح دشمن و نقطه‌ضعف در مجموعهٔ راهنمای هدف‌گیری ناوی؛ انتساب از کارکرد و متن استنباط شده، نه بررسی صحنه.",
+      "applied_tone_fa": "ناوی D؛ راهنمای کنجکاو و روشن، هشدار کوتاه و جدی، محاورهٔ ملایم.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x061B",
+      "profile_id": "navi",
+      "speaker_status": "inferred",
+      "speaker_evidence_fa": "شرح دشمن و نقطه‌ضعف در مجموعهٔ راهنمای هدف‌گیری ناوی؛ انتساب از کارکرد و متن استنباط شده، نه بررسی صحنه.",
+      "applied_tone_fa": "ناوی D؛ راهنمای کنجکاو و روشن، هشدار کوتاه و جدی، محاورهٔ ملایم.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x061C",
+      "profile_id": "navi",
+      "speaker_status": "inferred",
+      "speaker_evidence_fa": "شرح دشمن و نقطه‌ضعف در مجموعهٔ راهنمای هدف‌گیری ناوی؛ انتساب از کارکرد و متن استنباط شده، نه بررسی صحنه.",
+      "applied_tone_fa": "ناوی D؛ راهنمای کنجکاو و روشن، هشدار کوتاه و جدی، محاورهٔ ملایم.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x061D",
+      "profile_id": "navi",
+      "speaker_status": "inferred",
+      "speaker_evidence_fa": "شرح دشمن و نقطه‌ضعف در مجموعهٔ راهنمای هدف‌گیری ناوی؛ انتساب از کارکرد و متن استنباط شده، نه بررسی صحنه.",
+      "applied_tone_fa": "ناوی D؛ راهنمای کنجکاو و روشن، هشدار کوتاه و جدی، محاورهٔ ملایم.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x061E",
+      "profile_id": "navi",
+      "speaker_status": "inferred",
+      "speaker_evidence_fa": "شرح دشمن و نقطه‌ضعف در مجموعهٔ راهنمای هدف‌گیری ناوی؛ انتساب از کارکرد و متن استنباط شده، نه بررسی صحنه.",
+      "applied_tone_fa": "ناوی D؛ راهنمای کنجکاو و روشن، هشدار کوتاه و جدی، محاورهٔ ملایم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x061F",
+      "profile_id": "navi",
+      "speaker_status": "inferred",
+      "speaker_evidence_fa": "شرح دشمن و نقطه‌ضعف در مجموعهٔ راهنمای هدف‌گیری ناوی؛ انتساب از کارکرد و متن استنباط شده، نه بررسی صحنه.",
+      "applied_tone_fa": "ناوی D؛ راهنمای کنجکاو و روشن، هشدار کوتاه و جدی، محاورهٔ ملایم.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    }
+  ],
+  "validation": {
+    "catalog_and_independent_validator": "passed",
+    "fixed_digit_sequences_preserved": true,
+    "nonprose_ids_unchanged": [
+      "0x060B"
+    ],
+    "assistant_source_review": true,
+    "human_approved": false,
+    "font_fit": "not-run; private/font.json absent",
+    "in_game": "not-run",
+    "reused_old_draft_as_review_input": true,
+    "review_notes_fa": [
+      "همهٔ ۳۲ پیام با منبع و تمام قطعات رنگی مقابله شد؛ 060B شناسهٔ غیرنثری عیناً ماند.",
+      "پروفایل واقعی navi از پروندهٔ مصوب D خوانده شد؛ گوینده بر پایهٔ مجموعهٔ راهنمای دشمن استنباطی است و اجرای صحنه بررسی نشده.",
+      "تارتن، برگ‌پوزه، پادشاه دودونگو، خفاش آتشین/خفاش، دژروانِ گانون و استخوان‌پیکار مطابق مدخل مصوب اصلاح شدند.",
+      "سایر نام‌های دشمن فاقد مدخل مصوب آوانویسی یا توصیف موقت‌اند. گردوی تف‌شده در060A توصیفی است.",
+      "نام دشمنان با ملکهٔ گوما یکی نشده؛ دستور زمان/نقطه‌ضعف هر دشمن حفظ شد. سنجش فونت/اجرا/تأیید انسانی انجام نشده."
+    ]
+  },
+  "policy_file_hashes": {
+    "navi": "0de32a3ef29a8acbeb5e644ce9f469dba5505257bb7cb21f00477f911c1e532f"
+  }
+}
