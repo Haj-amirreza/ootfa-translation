@@ -1,0 +1,319 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/session3x-01-0061-0080.json",
+  "translation_sha256": "c85e514f6c258ece878c8de888bb79810fdbd1411a8986be3bcba4bdd84b9208",
+  "scope_fa": "بازبینی و بازنویسی از پیش‌نویس قدیمی با مقابلهٔ تک‌تک پیام‌ها و کنترل‌ها با منبع؛ تعویض اصطلاح به‌تنهایی پذیرش نیست.",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x0061",
+      "profile_id": "narration",
+      "speaker_status": "system_or_unconfirmed",
+      "speaker_evidence_fa": "بازبینی متن واقعی لازم است؛ انتساب قطعی بازیگر هنوز تأیید نشده.",
+      "applied_tone_fa": "روایت روشن و خنثی؛ لحن شخصیت فقط با پشتوانهٔ متن/پرونده اعمال می‌شود.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x0062",
+      "profile_id": "narration",
+      "speaker_status": "system_or_unconfirmed",
+      "speaker_evidence_fa": "بازبینی متن واقعی لازم است؛ انتساب قطعی بازیگر هنوز تأیید نشده.",
+      "applied_tone_fa": "روایت روشن و خنثی؛ لحن شخصیت فقط با پشتوانهٔ متن/پرونده اعمال می‌شود.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0063",
+      "profile_id": "narration",
+      "speaker_status": "system_or_unconfirmed",
+      "speaker_evidence_fa": "بازبینی متن واقعی لازم است؛ انتساب قطعی بازیگر هنوز تأیید نشده.",
+      "applied_tone_fa": "روایت روشن و خنثی؛ لحن شخصیت فقط با پشتوانهٔ متن/پرونده اعمال می‌شود.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0064",
+      "profile_id": "narration",
+      "speaker_status": "system_or_unconfirmed",
+      "speaker_evidence_fa": "بازبینی متن واقعی لازم است؛ انتساب قطعی بازیگر هنوز تأیید نشده.",
+      "applied_tone_fa": "روایت روشن و خنثی؛ لحن شخصیت فقط با پشتوانهٔ متن/پرونده اعمال می‌شود.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x0065",
+      "profile_id": "narration",
+      "speaker_status": "system_or_unconfirmed",
+      "speaker_evidence_fa": "بازبینی متن واقعی لازم است؛ انتساب قطعی بازیگر هنوز تأیید نشده.",
+      "applied_tone_fa": "روایت روشن و خنثی؛ لحن شخصیت فقط با پشتوانهٔ متن/پرونده اعمال می‌شود.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x0066",
+      "profile_id": "narration",
+      "speaker_status": "system_or_unconfirmed",
+      "speaker_evidence_fa": "بازبینی متن واقعی لازم است؛ انتساب قطعی بازیگر هنوز تأیید نشده.",
+      "applied_tone_fa": "روایت روشن و خنثی؛ لحن شخصیت فقط با پشتوانهٔ متن/پرونده اعمال می‌شود.",
+      "text_fragment_count": 20,
+      "status": "draft"
+    },
+    {
+      "id": "0x0067",
+      "profile_id": "narration",
+      "speaker_status": "system_or_unconfirmed",
+      "speaker_evidence_fa": "بازبینی متن واقعی لازم است؛ انتساب قطعی بازیگر هنوز تأیید نشده.",
+      "applied_tone_fa": "روایت روشن و خنثی؛ لحن شخصیت فقط با پشتوانهٔ متن/پرونده اعمال می‌شود.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x0068",
+      "profile_id": "narration",
+      "speaker_status": "system_or_unconfirmed",
+      "speaker_evidence_fa": "بازبینی متن واقعی لازم است؛ انتساب قطعی بازیگر هنوز تأیید نشده.",
+      "applied_tone_fa": "روایت روشن و خنثی؛ لحن شخصیت فقط با پشتوانهٔ متن/پرونده اعمال می‌شود.",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x0069",
+      "profile_id": "narration",
+      "speaker_status": "system_or_unconfirmed",
+      "speaker_evidence_fa": "بازبینی متن واقعی لازم است؛ انتساب قطعی بازیگر هنوز تأیید نشده.",
+      "applied_tone_fa": "روایت روشن و خنثی؛ لحن شخصیت فقط با پشتوانهٔ متن/پرونده اعمال می‌شود.",
+      "text_fragment_count": 19,
+      "status": "draft"
+    },
+    {
+      "id": "0x006A",
+      "profile_id": "bazaar-owner",
+      "speaker_status": "ambiguous_shopkeeper",
+      "speaker_evidence_fa": "متن خرید ممکن است مشترک فروشگاه‌ها باشد؛ گویندهٔ خاص قطعی نیست.",
+      "applied_tone_fa": "خوش‌برخورد و روشن با محاورهٔ ملایم؛ از الگوی عمومی فروشنده، نه ادعای هویت قطعی.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x006B",
+      "profile_id": "bazaar-owner",
+      "speaker_status": "ambiguous_shopkeeper",
+      "speaker_evidence_fa": "متن خرید ممکن است مشترک فروشگاه‌ها باشد؛ گویندهٔ خاص قطعی نیست.",
+      "applied_tone_fa": "خوش‌برخورد و روشن با محاورهٔ ملایم؛ از الگوی عمومی فروشنده، نه ادعای هویت قطعی.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x006C",
+      "profile_id": "narration",
+      "speaker_status": "system_or_unconfirmed",
+      "speaker_evidence_fa": "بازبینی متن واقعی لازم است؛ انتساب قطعی بازیگر هنوز تأیید نشده.",
+      "applied_tone_fa": "روایت روشن و خنثی؛ لحن شخصیت فقط با پشتوانهٔ متن/پرونده اعمال می‌شود.",
+      "text_fragment_count": 8,
+      "status": "draft"
+    },
+    {
+      "id": "0x006D",
+      "profile_id": "treasure-chest-shop",
+      "speaker_status": "inferred_from_game_context",
+      "speaker_evidence_fa": "متن معرفی بازی انتخاب صندوق؛ انتساب از محتوا است و نه ممیزی actor.",
+      "applied_tone_fa": "دعوت‌کننده و بازیگوش، هزینه و ترتیب پاسخ‌ها دقیق؛ پروفایل عمومی و نه تأیید موردی.",
+      "text_fragment_count": 9,
+      "status": "draft"
+    },
+    {
+      "id": "0x006E",
+      "profile_id": "treasure-chest-shop",
+      "speaker_status": "inferred_from_game_context",
+      "speaker_evidence_fa": "متن معرفی بازی انتخاب صندوق؛ انتساب از محتوا است و نه ممیزی actor.",
+      "applied_tone_fa": "دعوت‌کننده و بازیگوش، هزینه و ترتیب پاسخ‌ها دقیق؛ پروفایل عمومی و نه تأیید موردی.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x006F",
+      "profile_id": "narration",
+      "speaker_status": "system_or_unconfirmed",
+      "speaker_evidence_fa": "بازبینی متن واقعی لازم است؛ انتساب قطعی بازیگر هنوز تأیید نشده.",
+      "applied_tone_fa": "روایت روشن و خنثی؛ لحن شخصیت فقط با پشتوانهٔ متن/پرونده اعمال می‌شود.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x0070",
+      "profile_id": "narration",
+      "speaker_status": "system_or_unconfirmed",
+      "speaker_evidence_fa": "بازبینی متن واقعی لازم است؛ انتساب قطعی بازیگر هنوز تأیید نشده.",
+      "applied_tone_fa": "روایت روشن و خنثی؛ لحن شخصیت فقط با پشتوانهٔ متن/پرونده اعمال می‌شود.",
+      "text_fragment_count": 8,
+      "status": "draft"
+    },
+    {
+      "id": "0x0071",
+      "profile_id": "narration",
+      "speaker_status": "system_or_unconfirmed",
+      "speaker_evidence_fa": "بازبینی متن واقعی لازم است؛ انتساب قطعی بازیگر هنوز تأیید نشده.",
+      "applied_tone_fa": "روایت روشن و خنثی؛ لحن شخصیت فقط با پشتوانهٔ متن/پرونده اعمال می‌شود.",
+      "text_fragment_count": 12,
+      "status": "draft"
+    },
+    {
+      "id": "0x0072",
+      "profile_id": "narration",
+      "speaker_status": "system_or_unconfirmed",
+      "speaker_evidence_fa": "بازبینی متن واقعی لازم است؛ انتساب قطعی بازیگر هنوز تأیید نشده.",
+      "applied_tone_fa": "روایت روشن و خنثی؛ لحن شخصیت فقط با پشتوانهٔ متن/پرونده اعمال می‌شود.",
+      "text_fragment_count": 8,
+      "status": "draft"
+    },
+    {
+      "id": "0x0073",
+      "profile_id": "narration",
+      "speaker_status": "system_or_unconfirmed",
+      "speaker_evidence_fa": "بازبینی متن واقعی لازم است؛ انتساب قطعی بازیگر هنوز تأیید نشده.",
+      "applied_tone_fa": "روایت روشن و خنثی؛ لحن شخصیت فقط با پشتوانهٔ متن/پرونده اعمال می‌شود.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0074",
+      "profile_id": "narration",
+      "speaker_status": "system_or_unconfirmed",
+      "speaker_evidence_fa": "بازبینی متن واقعی لازم است؛ انتساب قطعی بازیگر هنوز تأیید نشده.",
+      "applied_tone_fa": "روایت روشن و خنثی؛ لحن شخصیت فقط با پشتوانهٔ متن/پرونده اعمال می‌شود.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0075",
+      "profile_id": "narration",
+      "speaker_status": "system_or_unconfirmed",
+      "speaker_evidence_fa": "بازبینی متن واقعی لازم است؛ انتساب قطعی بازیگر هنوز تأیید نشده.",
+      "applied_tone_fa": "روایت روشن و خنثی؛ لحن شخصیت فقط با پشتوانهٔ متن/پرونده اعمال می‌شود.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0076",
+      "profile_id": "narration",
+      "speaker_status": "system_or_unconfirmed",
+      "speaker_evidence_fa": "بازبینی متن واقعی لازم است؛ انتساب قطعی بازیگر هنوز تأیید نشده.",
+      "applied_tone_fa": "روایت روشن و خنثی؛ لحن شخصیت فقط با پشتوانهٔ متن/پرونده اعمال می‌شود.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0077",
+      "profile_id": "narration",
+      "speaker_status": "system_or_unconfirmed",
+      "speaker_evidence_fa": "بازبینی متن واقعی لازم است؛ انتساب قطعی بازیگر هنوز تأیید نشده.",
+      "applied_tone_fa": "روایت روشن و خنثی؛ لحن شخصیت فقط با پشتوانهٔ متن/پرونده اعمال می‌شود.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0078",
+      "profile_id": "narration",
+      "speaker_status": "system_or_unconfirmed",
+      "speaker_evidence_fa": "بازبینی متن واقعی لازم است؛ انتساب قطعی بازیگر هنوز تأیید نشده.",
+      "applied_tone_fa": "روایت روشن و خنثی؛ لحن شخصیت فقط با پشتوانهٔ متن/پرونده اعمال می‌شود.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0079",
+      "profile_id": "narration",
+      "speaker_status": "system_or_unconfirmed",
+      "speaker_evidence_fa": "بازبینی متن واقعی لازم است؛ انتساب قطعی بازیگر هنوز تأیید نشده.",
+      "applied_tone_fa": "روایت روشن و خنثی؛ لحن شخصیت فقط با پشتوانهٔ متن/پرونده اعمال می‌شود.",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x007A",
+      "profile_id": "narration",
+      "speaker_status": "system_or_unconfirmed",
+      "speaker_evidence_fa": "بازبینی متن واقعی لازم است؛ انتساب قطعی بازیگر هنوز تأیید نشده.",
+      "applied_tone_fa": "روایت روشن و خنثی؛ لحن شخصیت فقط با پشتوانهٔ متن/پرونده اعمال می‌شود.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x007B",
+      "profile_id": "narration",
+      "speaker_status": "system_or_unconfirmed",
+      "speaker_evidence_fa": "بازبینی متن واقعی لازم است؛ انتساب قطعی بازیگر هنوز تأیید نشده.",
+      "applied_tone_fa": "روایت روشن و خنثی؛ لحن شخصیت فقط با پشتوانهٔ متن/پرونده اعمال می‌شود.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x007C",
+      "profile_id": "narration",
+      "speaker_status": "system_or_unconfirmed",
+      "speaker_evidence_fa": "بازبینی متن واقعی لازم است؛ انتساب قطعی بازیگر هنوز تأیید نشده.",
+      "applied_tone_fa": "روایت روشن و خنثی؛ لحن شخصیت فقط با پشتوانهٔ متن/پرونده اعمال می‌شود.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x007D",
+      "profile_id": "narration",
+      "speaker_status": "system_or_unconfirmed",
+      "speaker_evidence_fa": "بازبینی متن واقعی لازم است؛ انتساب قطعی بازیگر هنوز تأیید نشده.",
+      "applied_tone_fa": "روایت روشن و خنثی؛ لحن شخصیت فقط با پشتوانهٔ متن/پرونده اعمال می‌شود.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x007E",
+      "profile_id": "narration",
+      "speaker_status": "system_or_unconfirmed",
+      "speaker_evidence_fa": "بازبینی متن واقعی لازم است؛ انتساب قطعی بازیگر هنوز تأیید نشده.",
+      "applied_tone_fa": "روایت روشن و خنثی؛ لحن شخصیت فقط با پشتوانهٔ متن/پرونده اعمال می‌شود.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x007F",
+      "profile_id": "narration",
+      "speaker_status": "system_or_unconfirmed",
+      "speaker_evidence_fa": "بازبینی متن واقعی لازم است؛ انتساب قطعی بازیگر هنوز تأیید نشده.",
+      "applied_tone_fa": "روایت روشن و خنثی؛ لحن شخصیت فقط با پشتوانهٔ متن/پرونده اعمال می‌شود.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0080",
+      "profile_id": "narration",
+      "speaker_status": "system_or_unconfirmed",
+      "speaker_evidence_fa": "بازبینی متن واقعی لازم است؛ انتساب قطعی بازیگر هنوز تأیید نشده.",
+      "applied_tone_fa": "روایت روشن و خنثی؛ لحن شخصیت فقط با پشتوانهٔ متن/پرونده اعمال می‌شود.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    }
+  ],
+  "validation": {
+    "catalog_and_independent_validator": "passed",
+    "fixed_digit_sequences_preserved": true,
+    "nonprose_ids_unchanged": [],
+    "assistant_source_review": true,
+    "human_approved": false,
+    "font_fit": "not-run; private/font.json absent",
+    "in_game": "not-run",
+    "reused_old_draft_as_review_input": true,
+    "review_notes_fa": [
+      "۳۲ پیام با متن و کنترل‌های منبع مقابله شد؛ بخش‌های درست پیش‌نویس قبلی حفظ و نام‌ها/جمله‌های ناسازگار بازنویسی شدند.",
+      "Ice Arrows همچنان موضوع باز واژه‌نامه است؛ تیر یخی معادل موقت است، نه مصوبهٔ تازه.",
+      "نام دانهٔ دکو در برابر هستهٔ مهمات متمایز نگه داشته شد؛ دانه/گردوی دکو هنوز مدخل مصوب مستقلی ندارد.",
+      "راهنمای کیسه، نامه، سنگ رنج، شش نوای دورنوردی و زمرد طبق مرجع؛ width/game unrun."
+    ]
+  },
+  "policy_file_hashes": {
+    "treasure-chest-shop": "9d3a23ff3c62a5f17436fa801dd59e8065ff22f2ccf172cf0059258fb3806da7",
+    "bazaar-owner": "852ef05d7368deb6e5541d3016adc250508ba273bfcb7419a0e2ae5ac427a794"
+  }
+}
