@@ -1,0 +1,319 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/session5x-33-708d-70ac.json",
+  "translation_sha256": "aeb7d92d080154cbe01755b99f0e0eb4369ebd9b50d14149ce80a8b6227bd7a1",
+  "scope_fa": "بازبینی و بازنویسی از پیش‌نویس قدیمی با مقابلهٔ تک‌تک پیام‌ها و کنترل‌ها با منبع؛ تعویض اصطلاح به‌تنهایی پذیرش نیست.",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x708D",
+      "profile_id": "impa",
+      "speaker_status": "ایمپا",
+      "speaker_evidence_fa": "معرفی صریح ایمپا، حفاظت زلدا و آموزش لالایی در خواب شاهدخت. تمام توکن‌های منبع مستقلاً مقابله شدند؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "A مصوب؛ مقتدر، روشن و مسئولانه، بدون لحن شاعرانهٔ شیخ.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x708E",
+      "profile_id": "impa",
+      "speaker_status": "ایمپا",
+      "speaker_evidence_fa": "معرفی صریح ایمپا، حفاظت زلدا و آموزش لالایی در خواب شاهدخت. تمام توکن‌های منبع مستقلاً مقابله شدند؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "A مصوب؛ مقتدر، روشن و مسئولانه، بدون لحن شاعرانهٔ شیخ.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x708F",
+      "profile_id": "hylian-soldiers",
+      "speaker_status": "نگهبان نامشخص، استنباطی",
+      "speaker_evidence_fa": "اخطار، بازکردن دروازه، پرداخت کودک یا نگهبانی شب؛ هویت فردی تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شدند؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "پروندهٔ عمومی؛ کوتاه و انسانی، کسالت و علاقه به ارواح فقط در709A.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x7090",
+      "profile_id": "impa",
+      "speaker_status": "ایمپا",
+      "speaker_evidence_fa": "معرفی صریح ایمپا، حفاظت زلدا و آموزش لالایی در خواب شاهدخت. تمام توکن‌های منبع مستقلاً مقابله شدند؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "A مصوب؛ مقتدر، روشن و مسئولانه، بدون لحن شاعرانهٔ شیخ.",
+      "text_fragment_count": 18,
+      "status": "draft"
+    },
+    {
+      "id": "0x7091",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدای بزرگسال، استنباطی",
+      "speaker_evidence_fa": "اعتراف به اشتباه و بازگرداندن لینک با اوکارینا در پایان روایت؛ actor تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شدند؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب، بزرگسالی: آرام، پشیمان و صادقانه.",
+      "text_fragment_count": 10,
+      "status": "draft"
+    },
+    {
+      "id": "0x7092",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدای بزرگسال، استنباطی",
+      "speaker_evidence_fa": "اعتراف به اشتباه و بازگرداندن لینک با اوکارینا در پایان روایت؛ actor تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شدند؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب، بزرگسالی: آرام، پشیمان و صادقانه.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x7093",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدای بزرگسال، استنباطی",
+      "speaker_evidence_fa": "اعتراف به اشتباه و بازگرداندن لینک با اوکارینا در پایان روایت؛ actor تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شدند؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب، بزرگسالی: آرام، پشیمان و صادقانه.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x7094",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدای بزرگسال، استنباطی",
+      "speaker_evidence_fa": "اعتراف به اشتباه و بازگرداندن لینک با اوکارینا در پایان روایت؛ actor تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شدند؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب، بزرگسالی: آرام، پشیمان و صادقانه.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7095",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدای بزرگسال، استنباطی",
+      "speaker_evidence_fa": "اعتراف به اشتباه و بازگرداندن لینک با اوکارینا در پایان روایت؛ actor تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شدند؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب، بزرگسالی: آرام، پشیمان و صادقانه.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x7096",
+      "profile_id": "hylian-soldiers",
+      "speaker_status": "نگهبان نامشخص، استنباطی",
+      "speaker_evidence_fa": "اخطار، بازکردن دروازه، پرداخت کودک یا نگهبانی شب؛ هویت فردی تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شدند؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "پروندهٔ عمومی؛ کوتاه و انسانی، کسالت و علاقه به ارواح فقط در709A.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7097",
+      "profile_id": "hylian-soldiers",
+      "speaker_status": "نگهبان نامشخص، استنباطی",
+      "speaker_evidence_fa": "اخطار، بازکردن دروازه، پرداخت کودک یا نگهبانی شب؛ هویت فردی تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شدند؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "پروندهٔ عمومی؛ کوتاه و انسانی، کسالت و علاقه به ارواح فقط در709A.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x7098",
+      "profile_id": "hylian-soldiers",
+      "speaker_status": "نگهبان نامشخص، استنباطی",
+      "speaker_evidence_fa": "اخطار، بازکردن دروازه، پرداخت کودک یا نگهبانی شب؛ هویت فردی تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شدند؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "پروندهٔ عمومی؛ کوتاه و انسانی، کسالت و علاقه به ارواح فقط در709A.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x7099",
+      "profile_id": "hylian-soldiers",
+      "speaker_status": "نگهبان نامشخص، استنباطی",
+      "speaker_evidence_fa": "اخطار، بازکردن دروازه، پرداخت کودک یا نگهبانی شب؛ هویت فردی تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شدند؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "پروندهٔ عمومی؛ کوتاه و انسانی، کسالت و علاقه به ارواح فقط در709A.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x709A",
+      "profile_id": "hylian-soldiers",
+      "speaker_status": "نگهبان نامشخص، استنباطی",
+      "speaker_evidence_fa": "اخطار، بازکردن دروازه، پرداخت کودک یا نگهبانی شب؛ هویت فردی تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شدند؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "پروندهٔ عمومی؛ کوتاه و انسانی، کسالت و علاقه به ارواح فقط در709A.",
+      "text_fragment_count": 10,
+      "status": "draft"
+    },
+    {
+      "id": "0x709B",
+      "profile_id": "mamamu-yan",
+      "speaker_status": "بانوی سگ‌دوست، استنباطی",
+      "speaker_evidence_fa": "جست‌وجوی ریچارد و تفاوت سگ درست از سگ‌های دیگر؛ actor تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شدند؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "پروندهٔ عمومی غیرمصوب مستقل؛ پرتوقع، نگران یا شاد طبق پیام.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x709C",
+      "profile_id": "mamamu-yan",
+      "speaker_status": "بانوی سگ‌دوست، استنباطی",
+      "speaker_evidence_fa": "جست‌وجوی ریچارد و تفاوت سگ درست از سگ‌های دیگر؛ actor تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شدند؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "پروندهٔ عمومی غیرمصوب مستقل؛ پرتوقع، نگران یا شاد طبق پیام.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x709D",
+      "profile_id": "mamamu-yan",
+      "speaker_status": "بانوی سگ‌دوست، استنباطی",
+      "speaker_evidence_fa": "جست‌وجوی ریچارد و تفاوت سگ درست از سگ‌های دیگر؛ actor تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شدند؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "پروندهٔ عمومی غیرمصوب مستقل؛ پرتوقع، نگران یا شاد طبق پیام.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x709E",
+      "profile_id": "mamamu-yan",
+      "speaker_status": "بانوی سگ‌دوست، استنباطی",
+      "speaker_evidence_fa": "جست‌وجوی ریچارد و تفاوت سگ درست از سگ‌های دیگر؛ actor تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شدند؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "پروندهٔ عمومی غیرمصوب مستقل؛ پرتوقع، نگران یا شاد طبق پیام.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x709F",
+      "profile_id": "mamamu-yan",
+      "speaker_status": "بانوی سگ‌دوست، استنباطی",
+      "speaker_evidence_fa": "جست‌وجوی ریچارد و تفاوت سگ درست از سگ‌های دیگر؛ actor تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شدند؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "پروندهٔ عمومی غیرمصوب مستقل؛ پرتوقع، نگران یا شاد طبق پیام.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x70A0",
+      "profile_id": "mamamu-yan",
+      "speaker_status": "بانوی سگ‌دوست، استنباطی",
+      "speaker_evidence_fa": "جست‌وجوی ریچارد و تفاوت سگ درست از سگ‌های دیگر؛ actor تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شدند؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "پروندهٔ عمومی غیرمصوب مستقل؛ پرتوقع، نگران یا شاد طبق پیام.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x70A1",
+      "profile_id": "happy-mask-salesman",
+      "speaker_status": "نقاب‌فروش شادمان، استنباطی",
+      "speaker_evidence_fa": "راهنمای قرض نقاب، بازپرداخت و پاداش نقاب حقیقت؛ actor تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شدند؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ پرشور و روشن، در70A8 ناگهان تندخو، در پایان اندکی رازآمیز.",
+      "text_fragment_count": 21,
+      "status": "draft"
+    },
+    {
+      "id": "0x70A2",
+      "profile_id": "narration",
+      "speaker_status": "راهنمای منو",
+      "speaker_evidence_fa": "راهنمای قرض نقاب، بازپرداخت و پاداش نقاب حقیقت؛ actor تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شدند؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روشن و خنثی؛ انتخاب نقاب و دو گزینه به ترتیب منبع",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x70A3",
+      "profile_id": "happy-mask-salesman",
+      "speaker_status": "نقاب‌فروش شادمان، استنباطی",
+      "speaker_evidence_fa": "راهنمای قرض نقاب، بازپرداخت و پاداش نقاب حقیقت؛ actor تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شدند؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ پرشور و روشن، در70A8 ناگهان تندخو، در پایان اندکی رازآمیز.",
+      "text_fragment_count": 17,
+      "status": "draft"
+    },
+    {
+      "id": "0x70A4",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ رهگذر",
+      "speaker_evidence_fa": "اشاره به دختر و کاخ؛ شناسایی فرد از این متن ممکن نیست. تمام توکن‌های منبع مستقلاً مقابله شدند؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "کوتاه و کمی محاوره‌ای طبق پروندهٔ عمومی.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x70A5",
+      "profile_id": "happy-mask-salesman",
+      "speaker_status": "نقاب‌فروش شادمان، استنباطی",
+      "speaker_evidence_fa": "راهنمای قرض نقاب، بازپرداخت و پاداش نقاب حقیقت؛ actor تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شدند؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ پرشور و روشن، در70A8 ناگهان تندخو، در پایان اندکی رازآمیز.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x70A6",
+      "profile_id": "happy-mask-salesman",
+      "speaker_status": "نقاب‌فروش شادمان، استنباطی",
+      "speaker_evidence_fa": "راهنمای قرض نقاب، بازپرداخت و پاداش نقاب حقیقت؛ actor تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شدند؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ پرشور و روشن، در70A8 ناگهان تندخو، در پایان اندکی رازآمیز.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x70A7",
+      "profile_id": "happy-mask-salesman",
+      "speaker_status": "نقاب‌فروش شادمان، استنباطی",
+      "speaker_evidence_fa": "راهنمای قرض نقاب، بازپرداخت و پاداش نقاب حقیقت؛ actor تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شدند؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ پرشور و روشن، در70A8 ناگهان تندخو، در پایان اندکی رازآمیز.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x70A8",
+      "profile_id": "happy-mask-salesman",
+      "speaker_status": "نقاب‌فروش شادمان، استنباطی",
+      "speaker_evidence_fa": "راهنمای قرض نقاب، بازپرداخت و پاداش نقاب حقیقت؛ actor تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شدند؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ پرشور و روشن، در70A8 ناگهان تندخو، در پایان اندکی رازآمیز.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x70A9",
+      "profile_id": "happy-mask-salesman",
+      "speaker_status": "نقاب‌فروش شادمان، استنباطی",
+      "speaker_evidence_fa": "راهنمای قرض نقاب، بازپرداخت و پاداش نقاب حقیقت؛ actor تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شدند؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ پرشور و روشن، در70A8 ناگهان تندخو، در پایان اندکی رازآمیز.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x70AA",
+      "profile_id": "happy-mask-salesman",
+      "speaker_status": "نقاب‌فروش شادمان، استنباطی",
+      "speaker_evidence_fa": "راهنمای قرض نقاب، بازپرداخت و پاداش نقاب حقیقت؛ actor تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شدند؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ پرشور و روشن، در70A8 ناگهان تندخو، در پایان اندکی رازآمیز.",
+      "text_fragment_count": 15,
+      "status": "draft"
+    },
+    {
+      "id": "0x70AB",
+      "profile_id": "happy-mask-salesman",
+      "speaker_status": "نقاب‌فروش شادمان، استنباطی",
+      "speaker_evidence_fa": "راهنمای قرض نقاب، بازپرداخت و پاداش نقاب حقیقت؛ actor تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شدند؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ پرشور و روشن، در70A8 ناگهان تندخو، در پایان اندکی رازآمیز.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x70AC",
+      "profile_id": "happy-mask-salesman",
+      "speaker_status": "نقاب‌فروش شادمان، استنباطی",
+      "speaker_evidence_fa": "راهنمای قرض نقاب، بازپرداخت و پاداش نقاب حقیقت؛ actor تأیید نشده. تمام توکن‌های منبع مستقلاً مقابله شدند؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "D مصوب؛ پرشور و روشن، در70A8 ناگهان تندخو، در پایان اندکی رازآمیز.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    }
+  ],
+  "final_assistant_checks": {
+    "agent_review_sha256": "aed9b8fdd78bcf26b220cab83a5f5b3d6307e13642444b9d7daa1ff12371894b",
+    "source_structure": "passed",
+    "fixed_digit_sequence": "passed; thousands separators normalized",
+    "word_lint": "passed",
+    "inline_word_boundaries": "passed",
+    "nonprose_ids": [],
+    "human_approved": false,
+    "font_fit": "not-run; no private/font.json",
+    "in_game": "not-run"
+  },
+  "notes_fa": [
+    "helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88 مبناست؛ هر متن و قطعه/کنترل با منبع مقابله شد.",
+    "7090 بخش رنگی melody passed down by the Royal Family به نوای موروثی خاندان سلطنتی اختصاص دارد؛ نوا به‌جای آهنگ و قوم شیخ طبق واژه‌نامه اعمال شد.",
+    "70A3 منطق سه دکمهٔ C برای اختصاص و پوشیدن،70A2 جهت‌های CONTROL_PAD و ترتیب گزینه‌ها حفظ شد.",
+    "70A5 مبلغ ۱۰ و تفاوت قرض‌دادن/فروختن/بازپرداخت حفظ شد؛70AA نقاب پاداش به امانت داده می‌شود.",
+    "709A ghosts عمومی ارواح است؛ بدون شاهد به دشمن نام‌دار شبح تبدیل نشد. ریچارد و کیتون آوانویسی توصیفی‌اند، مصوبهٔ مستقل ندارند.",
+    "گویندگان جز خودمعرفی‌ها استنباطی‌اند؛ عرض/ROM/بازبینی انسانی انجام نشده.",
+    "اعتبارسنجی مستقل ootfa.translation.validate_translation_segments با کاتالوگ و شمار قطعات گذشت؛ این پیش‌نویس به علت کاهش دامنهٔ نشست منتشر نشده است."
+  ]
+}
