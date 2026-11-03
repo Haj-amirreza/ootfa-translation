@@ -1,0 +1,311 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/session5x-39-714d-716c.json",
+  "translation_sha256": "d258c3365fc5c5df882035b31133f17b9f8be1ca2172ed5759ec974cacb8861c",
+  "scope_fa": "بازبینی و بازنویسی از پیش‌نویس قدیمی با مقابلهٔ تک‌تک پیام‌ها و کنترل‌ها با منبع؛ تعویض اصطلاح به‌تنهایی پذیرش نیست.",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x714D",
+      "profile_id": "skulltula-house",
+      "speaker_status": "عضوی از خاندان نفرین‌شده؛ استنباطی",
+      "speaker_evidence_fa": "از نام‌بردن، واکنش به نقاب و گروه پیام‌ها استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "اندوه و ترس توأم با واکنش به نقاب؛ پروفایل عمومی",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x714E",
+      "profile_id": "skulltula-house",
+      "speaker_status": "عضوی از خاندان نفرین‌شده؛ استنباطی",
+      "speaker_evidence_fa": "از نام‌بردن، واکنش به نقاب و گروه پیام‌ها استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "اندوه و ترس توأم با واکنش به نقاب؛ پروفایل عمومی",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x714F",
+      "profile_id": "skulltula-house",
+      "speaker_status": "عضوی از خاندان نفرین‌شده؛ استنباطی",
+      "speaker_evidence_fa": "از نام‌بردن، واکنش به نقاب و گروه پیام‌ها استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "اندوه و ترس توأم با واکنش به نقاب؛ پروفایل عمومی",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x7150",
+      "profile_id": "dampe",
+      "speaker_status": "دامپه؛ استنباطی",
+      "speaker_evidence_fa": "از نام‌بردن، واکنش به نقاب و گروه پیام‌ها استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خوش‌مشرب و کمی ترسیده؛ سرکار عمل‌گرا مطابق D",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x7151",
+      "profile_id": "dampe",
+      "speaker_status": "دامپه؛ استنباطی",
+      "speaker_evidence_fa": "از نام‌بردن، واکنش به نقاب و گروه پیام‌ها استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خوش‌مشرب و کمی ترسیده؛ سرکار عمل‌گرا مطابق D",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7152",
+      "profile_id": "dampe",
+      "speaker_status": "دامپه؛ استنباطی",
+      "speaker_evidence_fa": "از نام‌بردن، واکنش به نقاب و گروه پیام‌ها استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خوش‌مشرب و کمی ترسیده؛ سرکار عمل‌گرا مطابق D",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7153",
+      "profile_id": "dampe",
+      "speaker_status": "دامپه؛ استنباطی",
+      "speaker_evidence_fa": "از نام‌بردن، واکنش به نقاب و گروه پیام‌ها استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خوش‌مشرب و کمی ترسیده؛ سرکار عمل‌گرا مطابق D",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7154",
+      "profile_id": "dampe",
+      "speaker_status": "دامپه؛ استنباطی",
+      "speaker_evidence_fa": "از نام‌بردن، واکنش به نقاب و گروه پیام‌ها استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خوش‌مشرب و کمی ترسیده؛ سرکار عمل‌گرا مطابق D",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x7155",
+      "profile_id": "graveyard-boy",
+      "speaker_status": "پسر آرامستان؛ استنباطی",
+      "speaker_evidence_fa": "از نام‌بردن، واکنش به نقاب و گروه پیام‌ها استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "کنجکاو و کودکانه",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7156",
+      "profile_id": "graveyard-boy",
+      "speaker_status": "پسر آرامستان؛ استنباطی",
+      "speaker_evidence_fa": "از نام‌بردن، واکنش به نقاب و گروه پیام‌ها استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "کنجکاو و کودکانه",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x7157",
+      "profile_id": "graveyard-boy",
+      "speaker_status": "پسر آرامستان؛ استنباطی",
+      "speaker_evidence_fa": "از نام‌بردن، واکنش به نقاب و گروه پیام‌ها استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "کنجکاو و کودکانه",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x7158",
+      "profile_id": "saria",
+      "speaker_status": "ساریا؛ استنباطی",
+      "speaker_evidence_fa": "از نام‌بردن، واکنش به نقاب و گروه پیام‌ها استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "صمیمی و طبیعی؛ شادی/اندوه مطابق واکنش واقعی و D",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x7159",
+      "profile_id": "saria",
+      "speaker_status": "ساریا؛ استنباطی",
+      "speaker_evidence_fa": "از نام‌بردن، واکنش به نقاب و گروه پیام‌ها استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "صمیمی و طبیعی؛ شادی/اندوه مطابق واکنش واقعی و D",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x715A",
+      "profile_id": "saria",
+      "speaker_status": "ساریا؛ استنباطی",
+      "speaker_evidence_fa": "از نام‌بردن، واکنش به نقاب و گروه پیام‌ها استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "صمیمی و طبیعی؛ شادی/اندوه مطابق واکنش واقعی و D",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x715B",
+      "profile_id": "saria",
+      "speaker_status": "ساریا؛ استنباطی",
+      "speaker_evidence_fa": "از نام‌بردن، واکنش به نقاب و گروه پیام‌ها استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "صمیمی و طبیعی؛ شادی/اندوه مطابق واکنش واقعی و D",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x715C",
+      "profile_id": "mido",
+      "speaker_status": "میدو؛ استنباطی",
+      "speaker_evidence_fa": "از نام‌بردن، واکنش به نقاب و گروه پیام‌ها استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودبرتربین و کودکانه؛ ترس پنهان و پس‌گرفتن تحسین مطابق D",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x715D",
+      "profile_id": "mido",
+      "speaker_status": "میدو؛ استنباطی",
+      "speaker_evidence_fa": "از نام‌بردن، واکنش به نقاب و گروه پیام‌ها استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودبرتربین و کودکانه؛ ترس پنهان و پس‌گرفتن تحسین مطابق D",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x715E",
+      "profile_id": "mido",
+      "speaker_status": "میدو؛ استنباطی",
+      "speaker_evidence_fa": "از نام‌بردن، واکنش به نقاب و گروه پیام‌ها استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودبرتربین و کودکانه؛ ترس پنهان و پس‌گرفتن تحسین مطابق D",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x715F",
+      "profile_id": "mido",
+      "speaker_status": "میدو؛ استنباطی",
+      "speaker_evidence_fa": "از نام‌بردن، واکنش به نقاب و گروه پیام‌ها استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خودبرتربین و کودکانه؛ ترس پنهان و پس‌گرفتن تحسین مطابق D",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x7160",
+      "profile_id": "kokiri-villagers",
+      "speaker_status": "ambiguous؛ یکی از بیشه‌زادان",
+      "speaker_evidence_fa": "از نام‌بردن، واکنش به نقاب و گروه پیام‌ها استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "کودکانه و کمی محاوره‌ای؛ واکنش به نقاب مطابق متن",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7161",
+      "profile_id": "kokiri-villagers",
+      "speaker_status": "ambiguous؛ یکی از بیشه‌زادان",
+      "speaker_evidence_fa": "از نام‌بردن، واکنش به نقاب و گروه پیام‌ها استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "کودکانه و کمی محاوره‌ای؛ واکنش به نقاب مطابق متن",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7162",
+      "profile_id": "kokiri-villagers",
+      "speaker_status": "ambiguous؛ یکی از بیشه‌زادان",
+      "speaker_evidence_fa": "از نام‌بردن، واکنش به نقاب و گروه پیام‌ها استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "کودکانه و کمی محاوره‌ای؛ واکنش به نقاب مطابق متن",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7163",
+      "profile_id": "kokiri-villagers",
+      "speaker_status": "ambiguous؛ یکی از بیشه‌زادان",
+      "speaker_evidence_fa": "از نام‌بردن، واکنش به نقاب و گروه پیام‌ها استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "کودکانه و کمی محاوره‌ای؛ واکنش به نقاب مطابق متن",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x7164",
+      "profile_id": "kokiri-villagers",
+      "speaker_status": "ambiguous؛ یکی از بیشه‌زادان",
+      "speaker_evidence_fa": "از نام‌بردن، واکنش به نقاب و گروه پیام‌ها استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "کودکانه و کمی محاوره‌ای؛ واکنش به نقاب مطابق متن",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x7165",
+      "profile_id": "kokiri-villagers",
+      "speaker_status": "ambiguous؛ یکی از بیشه‌زادان",
+      "speaker_evidence_fa": "از نام‌بردن، واکنش به نقاب و گروه پیام‌ها استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "کودکانه و کمی محاوره‌ای؛ واکنش به نقاب مطابق متن",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x7166",
+      "profile_id": "kokiri-villagers",
+      "speaker_status": "ambiguous؛ یکی از بیشه‌زادان",
+      "speaker_evidence_fa": "از نام‌بردن، واکنش به نقاب و گروه پیام‌ها استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "کودکانه و کمی محاوره‌ای؛ واکنش به نقاب مطابق متن",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7167",
+      "profile_id": "kokiri-villagers",
+      "speaker_status": "ambiguous؛ یکی از بیشه‌زادان",
+      "speaker_evidence_fa": "از نام‌بردن، واکنش به نقاب و گروه پیام‌ها استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "کودکانه و کمی محاوره‌ای؛ واکنش به نقاب مطابق متن",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x7168",
+      "profile_id": "kokiri-villagers",
+      "speaker_status": "ambiguous؛ یکی از بیشه‌زادان",
+      "speaker_evidence_fa": "از نام‌بردن، واکنش به نقاب و گروه پیام‌ها استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "کودکانه و کمی محاوره‌ای؛ واکنش به نقاب مطابق متن",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x7169",
+      "profile_id": "kokiri-villagers",
+      "speaker_status": "ambiguous؛ یکی از بیشه‌زادان",
+      "speaker_evidence_fa": "از نام‌بردن، واکنش به نقاب و گروه پیام‌ها استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "کودکانه و کمی محاوره‌ای؛ واکنش به نقاب مطابق متن",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x716A",
+      "profile_id": "kokiri-villagers",
+      "speaker_status": "ambiguous؛ یکی از بیشه‌زادان",
+      "speaker_evidence_fa": "از نام‌بردن، واکنش به نقاب و گروه پیام‌ها استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "کودکانه و کمی محاوره‌ای؛ واکنش به نقاب مطابق متن",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x716B",
+      "profile_id": "kokiri-villagers",
+      "speaker_status": "ambiguous؛ یکی از بیشه‌زادان",
+      "speaker_evidence_fa": "از نام‌بردن، واکنش به نقاب و گروه پیام‌ها استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "کودکانه و کمی محاوره‌ای؛ واکنش به نقاب مطابق متن",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x716C",
+      "profile_id": "kokiri-villagers",
+      "speaker_status": "ambiguous؛ یکی از بیشه‌زادان",
+      "speaker_evidence_fa": "از نام‌بردن، واکنش به نقاب و گروه پیام‌ها استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "کودکانه و کمی محاوره‌ای؛ واکنش به نقاب مطابق متن",
+      "text_fragment_count": 3,
+      "status": "draft"
+    }
+  ],
+  "final_assistant_checks": {
+    "agent_review_sha256": "44f8560f5d5a1965fa941bab13fd42b97211ac0c716dd6963c5f8930b83dddf6",
+    "source_structure": "passed",
+    "fixed_digit_sequence": "passed",
+    "word_lint": "passed",
+    "inline_word_boundaries": "passed",
+    "nonprose_ids": [],
+    "human_approved": false,
+    "font_fit": "not-run; no private/font.json",
+    "in_game": "not-run"
+  },
+  "notes_fa": []
+}
