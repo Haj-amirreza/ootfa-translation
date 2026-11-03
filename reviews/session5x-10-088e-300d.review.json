@@ -1,0 +1,311 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/session5x-10-088e-300d.json",
+  "translation_sha256": "0bd386d5f9358537580d86436aa913d344fea8c639094a949fb4af1e41970411",
+  "scope_fa": "بازبینی و بازنویسی از پیش‌نویس قدیمی با مقابلهٔ تک‌تک پیام‌ها و کنترل‌ها با منبع؛ تعویض اصطلاح به‌تنهایی پذیرش نیست.",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x088E",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "پیام رابط/روایت سیستم.",
+      "applied_tone_fa": "روایت روشن، کوتاه و محاورهٔ ملایم.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x088F",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "پیام رابط/روایت سیستم.",
+      "applied_tone_fa": "روایت روشن، کوتاه و محاورهٔ ملایم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0890",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "پیام رابط/روایت سیستم.",
+      "applied_tone_fa": "روایت روشن، کوتاه و محاورهٔ ملایم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0891",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "پیام رابط/روایت سیستم.",
+      "applied_tone_fa": "روایت روشن، کوتاه و محاورهٔ ملایم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0892",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "پیام رابط/روایت سیستم.",
+      "applied_tone_fa": "روایت روشن، کوتاه و محاورهٔ ملایم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0893",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "پیام رابط/روایت سیستم.",
+      "applied_tone_fa": "روایت روشن، کوتاه و محاورهٔ ملایم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0894",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "پیام رابط/روایت سیستم.",
+      "applied_tone_fa": "روایت روشن، کوتاه و محاورهٔ ملایم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0895",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "پیام رابط/روایت سیستم.",
+      "applied_tone_fa": "روایت روشن، کوتاه و محاورهٔ ملایم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0896",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "پیام رابط/روایت سیستم.",
+      "applied_tone_fa": "روایت روشن، کوتاه و محاورهٔ ملایم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0897",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "پیام رابط/روایت سیستم.",
+      "applied_tone_fa": "روایت روشن، کوتاه و محاورهٔ ملایم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0898",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "پیام رابط/روایت سیستم.",
+      "applied_tone_fa": "روایت روشن، کوتاه و محاورهٔ ملایم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0899",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "پیام رابط/روایت سیستم.",
+      "applied_tone_fa": "روایت روشن، کوتاه و محاورهٔ ملایم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x089A",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "پیام رابط/روایت سیستم.",
+      "applied_tone_fa": "روایت روشن، کوتاه و محاورهٔ ملایم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x089B",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "پیام رابط/روایت سیستم.",
+      "applied_tone_fa": "روایت روشن، کوتاه و محاورهٔ ملایم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x089C",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "پیام رابط/روایت سیستم.",
+      "applied_tone_fa": "روایت روشن، کوتاه و محاورهٔ ملایم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x089D",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "پیام رابط/روایت سیستم.",
+      "applied_tone_fa": "روایت روشن، کوتاه و محاورهٔ ملایم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x089E",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "پیام رابط/روایت سیستم.",
+      "applied_tone_fa": "روایت روشن، کوتاه و محاورهٔ ملایم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x089F",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "پیام رابط/روایت سیستم.",
+      "applied_tone_fa": "روایت روشن، کوتاه و محاورهٔ ملایم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x3000",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "پیام رابط/روایت سیستم.",
+      "applied_tone_fa": "روایت روشن، کوتاه و محاورهٔ ملایم.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x3001",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "پیام رابط/روایت سیستم.",
+      "applied_tone_fa": "روایت روشن، کوتاه و محاورهٔ ملایم.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x3002",
+      "profile_id": "biggoron",
+      "speaker_status": "biggoron (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای گفتار و صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گزینهٔ مصوب D؛ آرام و کشیده‌گویی گزیده مطابق منبع.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x3003",
+      "profile_id": "biggoron",
+      "speaker_status": "biggoron (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای گفتار و صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گزینهٔ مصوب D؛ آرام و کشیده‌گویی گزیده مطابق منبع.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x3004",
+      "profile_id": "darunia",
+      "speaker_status": "darunia (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای گفتار و صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گزینهٔ مصوب D؛ گرم و برادرانه، در رقص پرشور.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x3005",
+      "profile_id": "darunia",
+      "speaker_status": "darunia (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای گفتار و صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گزینهٔ مصوب D؛ گرم و برادرانه، در رقص پرشور.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x3006",
+      "profile_id": "darunia",
+      "speaker_status": "darunia (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای گفتار و صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گزینهٔ مصوب D؛ گرم و برادرانه، در رقص پرشور.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x3007",
+      "profile_id": "darunia",
+      "speaker_status": "darunia (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای گفتار و صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گزینهٔ مصوب D؛ گرم و برادرانه، در رقص پرشور.",
+      "text_fragment_count": 10,
+      "status": "draft"
+    },
+    {
+      "id": "0x3008",
+      "profile_id": "goron-villagers",
+      "speaker_status": "goron-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای گفتار و صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "الگوی عمومی غیرمصوب مستقل؛ ساده و خودمانی، آموزش روشن.",
+      "text_fragment_count": 21,
+      "status": "draft"
+    },
+    {
+      "id": "0x3009",
+      "profile_id": "goron-villagers",
+      "speaker_status": "goron-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای گفتار و صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "الگوی عمومی غیرمصوب مستقل؛ ساده و خودمانی، آموزش روشن.",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x300A",
+      "profile_id": "goron-villagers",
+      "speaker_status": "goron-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای گفتار و صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "الگوی عمومی غیرمصوب مستقل؛ ساده و خودمانی، آموزش روشن.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x300B",
+      "profile_id": "goron-villagers",
+      "speaker_status": "goron-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای گفتار و صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "الگوی عمومی غیرمصوب مستقل؛ ساده و خودمانی، آموزش روشن.",
+      "text_fragment_count": 15,
+      "status": "draft"
+    },
+    {
+      "id": "0x300C",
+      "profile_id": "goron-villagers",
+      "speaker_status": "goron-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای گفتار و صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "الگوی عمومی غیرمصوب مستقل؛ ساده و خودمانی، آموزش روشن.",
+      "text_fragment_count": 16,
+      "status": "draft"
+    },
+    {
+      "id": "0x300D",
+      "profile_id": "goron-villagers",
+      "speaker_status": "goron-villagers (inferred)",
+      "speaker_evidence_fa": "استنباط از محتوای گفتار و صحنهٔ گورون‌ها؛ نگاشت فراخوان بازیگر مستقلاً تأیید نشده.",
+      "applied_tone_fa": "الگوی عمومی غیرمصوب مستقل؛ ساده و خودمانی، آموزش روشن.",
+      "text_fragment_count": 11,
+      "status": "draft"
+    }
+  ],
+  "final_assistant_checks": {
+    "agent_review_sha256": "57da7de0d57a271ae8bfad5b2b8892f9cabea201d5d540f28344e10cb25bbe0b",
+    "source_structure": "passed",
+    "fixed_digit_sequence": "passed",
+    "word_lint": "passed",
+    "inline_word_boundaries": "passed",
+    "nonprose_ids": [],
+    "human_approved": false,
+    "font_fit": "not-run; no private/font.json",
+    "in_game": "not-run"
+  },
+  "notes_fa": []
+}

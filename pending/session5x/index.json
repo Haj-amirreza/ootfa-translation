@@ -6,8 +6,8 @@
   "reduced_goal_ids": 864,
   "original_remaining": 1317,
   "published_new_ids": 288,
-  "published_coverage": 1085,
-  "remaining_active_ids": 1029,
+  "published_coverage": 1117,
+  "remaining_active_ids": 997,
   "ready_for_root_review_ids": 736,
   "unreviewed_seed_ids": 192,
   "not_started_ids": 101,
@@ -49,13 +49,15 @@
         "0x300C",
         "0x300D"
       ],
-      "status": "source_reviewed_root_review_pending",
+      "status": "accepted_into_active_draft",
       "file": "pending/session5x/draft-10.json",
       "sha256": "8d2b15b8efda3ee1b1e60d9e77fe2dd7157b7342f359a8f92b12fa908f9aaaa4",
       "structural_validation": "passed",
       "human_approved": false,
       "fit_tested": false,
-      "in_rom": false
+      "in_rom": false,
+      "active_file": "translations/session5x-10-088e-300d.json",
+      "active_sha256": "0bd386d5f9358537580d86436aa913d344fea8c639094a949fb4af1e41970411"
     },
     {
       "batch": 11,
@@ -1408,5 +1410,6 @@
       ],
       "status": "not_started"
     }
-  ]
+  ],
+  "latest_instruction": "Resume with maximum3agents, complete remaining bank."
 }
