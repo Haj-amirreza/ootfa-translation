@@ -1,0 +1,312 @@
+{
+ "format": "ootfa-retranslation-review-v1",
+ "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+ "translation_file": "translations/kokiri-1040-105f.json",
+ "translation_sha256": "238d8ae945f3288ce4f42dd00fa92eb52905b7dd6925dc94346e34555ea8768d",
+ "scope_fa": "بیشه‌زادان پیش و پس از هفت سال، میدو، بیشه‌گرد و برادران برگ‌پوزه؛ ۳۲ پیام از متن مبدأ.",
+ "terms_applied_fa": [
+  "بیشه‌زادان",
+  "بیشه",
+  "درخت کهن دکو",
+  "نوای ساریا",
+  "برگ‌پوزه",
+  "معبد جنگل",
+  "حریم سپند بیشه",
+  "بیشهٔ سرگردانی",
+  "سپر دکو",
+  "چوب دکو",
+  "کمان",
+  "تیر"
+ ],
+ "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+ "entries": [
+  {
+   "id": "0x1040",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "ادامهٔ راهنمایی؛ گوینده مشخص نیست",
+   "applied_tone_fa": "ساده و دوستانه",
+   "text_fragment_count": 2,
+   "status": "draft"
+  },
+  {
+   "id": "0x1041",
+   "profile_id": "skull-kid",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "واکنش به نواختن در بیشهٔ سرگردانی",
+   "applied_tone_fa": "کوتاه و بازیگوش",
+   "text_fragment_count": 1,
+   "status": "draft"
+  },
+  {
+   "id": "0x1042",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "پس از مرگ درخت کهن دکو",
+   "applied_tone_fa": "کودکانه و نگران",
+   "text_fragment_count": 4,
+   "status": "draft"
+  },
+  {
+   "id": "0x1043",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "لینک در حال ترک بیشه",
+   "applied_tone_fa": "متعجب و کودکانه",
+   "text_fragment_count": 3,
+   "status": "draft"
+  },
+  {
+   "id": "0x1044",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "هشدار دربارهٔ قانون بیشه",
+   "applied_tone_fa": "نگران و جدی‌تر",
+   "text_fragment_count": 4,
+   "status": "draft"
+  },
+  {
+   "id": "0x1045",
+   "profile_id": "mido",
+   "speaker_status": "inferred",
+   "speaker_evidence_fa": "صحنهٔ بازگشت از درخت کهن دکو",
+   "applied_tone_fa": "خشمگین و طلبکار؛ کوتاه و تند",
+   "text_fragment_count": 7,
+   "status": "draft"
+  },
+  {
+   "id": "0x1046",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "صاحب‌خانه؛ هویت دقیق نامشخص",
+   "applied_tone_fa": "معترض و کودکانه",
+   "text_fragment_count": 2,
+   "status": "draft"
+  },
+  {
+   "id": "0x1047",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "خوشامد پس از بازگشت؛ پیام بعدی با TEXTID",
+   "applied_tone_fa": "شاد و آسوده",
+   "text_fragment_count": 1,
+   "status": "draft"
+  },
+  {
+   "id": "0x1048",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "اشاره به دوستی ساریا و لینک",
+   "applied_tone_fa": "گرم و ساده",
+   "text_fragment_count": 3,
+   "status": "draft"
+  },
+  {
+   "id": "0x1049",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "پس از نفرین درخت",
+   "applied_tone_fa": "نگران",
+   "text_fragment_count": 2,
+   "status": "draft"
+  },
+  {
+   "id": "0x104A",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "حس تغییر در بیشه",
+   "applied_tone_fa": "آرام و نگران",
+   "text_fragment_count": 2,
+   "status": "draft"
+  },
+  {
+   "id": "0x104B",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "لینک در حال رفتن",
+   "applied_tone_fa": "دلخور و کودکانه",
+   "text_fragment_count": 2,
+   "status": "draft"
+  },
+  {
+   "id": "0x104C",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "گفت‌وگوی روزمره",
+   "applied_tone_fa": "ساده",
+   "text_fragment_count": 2,
+   "status": "draft"
+  },
+  {
+   "id": "0x104D",
+   "profile_id": "deku-scrub-brothers",
+   "speaker_status": "inferred",
+   "speaker_evidence_fa": "برادران برگ‌پوزه در برابر نقاب؛ ارتقای ظرفیت چوب",
+   "applied_tone_fa": "احترام‌آمیز و کمی بامزه؛ وردِ اجی مجی لاترجی معادل Abracadabra/Alakazam",
+   "text_fragment_count": 11,
+   "status": "draft"
+  },
+  {
+   "id": "0x104E",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "هفت سال بعد",
+   "applied_tone_fa": "ترسیده و کودکانه",
+   "text_fragment_count": 4,
+   "status": "draft"
+  },
+  {
+   "id": "0x104F",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "هفت سال بعد؛ نبود ساریا",
+   "applied_tone_fa": "نگران و روشن",
+   "text_fragment_count": 6,
+   "status": "draft"
+  },
+  {
+   "id": "0x1050",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "راهنمایی مسیر",
+   "applied_tone_fa": "راهنمایی روشن",
+   "text_fragment_count": 5,
+   "status": "draft"
+  },
+  {
+   "id": "0x1051",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "هفت سال بعد",
+   "applied_tone_fa": "اندوهگین",
+   "text_fragment_count": 2,
+   "status": "draft"
+  },
+  {
+   "id": "0x1052",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "خطاب به لینک بزرگسال (mister)",
+   "applied_tone_fa": "کودکانه؛ «آقا» برای غریبهٔ بزرگسال",
+   "text_fragment_count": 3,
+   "status": "draft"
+  },
+  {
+   "id": "0x1053",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "هفت سال بعد",
+   "applied_tone_fa": "کنجکاو و مشکوک",
+   "text_fragment_count": 3,
+   "status": "draft"
+  },
+  {
+   "id": "0x1054",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "هفت سال بعد",
+   "applied_tone_fa": "دلخور و نگران",
+   "text_fragment_count": 4,
+   "status": "draft"
+  },
+  {
+   "id": "0x1055",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "هفت سال بعد",
+   "applied_tone_fa": "کنجکاو و کمی نگران",
+   "text_fragment_count": 7,
+   "status": "draft"
+  },
+  {
+   "id": "0x1056",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "هفت سال بعد",
+   "applied_tone_fa": "غرغروی کودکانه",
+   "text_fragment_count": 3,
+   "status": "draft"
+  },
+  {
+   "id": "0x1057",
+   "profile_id": "forest-shopkeeper",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "راهنمای خرید؛ شاید بیشه‌زاد عادی",
+   "applied_tone_fa": "دقیق و ساده",
+   "text_fragment_count": 7,
+   "status": "draft"
+  },
+  {
+   "id": "0x1058",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "هفت سال بعد؛ لینک را نمی‌شناسند",
+   "applied_tone_fa": "کنجکاو و غمگین",
+   "text_fragment_count": 9,
+   "status": "draft"
+  },
+  {
+   "id": "0x1059",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "ادامهٔ 0x1058",
+   "applied_tone_fa": "پشیمان و آرام",
+   "text_fragment_count": 1,
+   "status": "draft"
+  },
+  {
+   "id": "0x105A",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "هفت سال بعد",
+   "applied_tone_fa": "کنجکاو",
+   "text_fragment_count": 2,
+   "status": "draft"
+  },
+  {
+   "id": "0x105B",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "هفت سال بعد",
+   "applied_tone_fa": "دلتنگ",
+   "text_fragment_count": 5,
+   "status": "draft"
+  },
+  {
+   "id": "0x105C",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "هفت سال بعد",
+   "applied_tone_fa": "دلتنگ و امیدوار",
+   "text_fragment_count": 3,
+   "status": "draft"
+  },
+  {
+   "id": "0x105D",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "هفت سال بعد",
+   "applied_tone_fa": "پرشور و کودکانه",
+   "text_fragment_count": 5,
+   "status": "draft"
+  },
+  {
+   "id": "0x105E",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "ادامهٔ 0x105D",
+   "applied_tone_fa": "دلخور و بامزه",
+   "text_fragment_count": 3,
+   "status": "draft"
+  },
+  {
+   "id": "0x105F",
+   "profile_id": "kokiri-villagers",
+   "speaker_status": "ambiguous",
+   "speaker_evidence_fa": "هفت سال بعد؛ لینک با ناوی",
+   "applied_tone_fa": "مشکوک و کودکانه",
+   "text_fragment_count": 2,
+   "status": "draft"
+  }
+ ]
+}
