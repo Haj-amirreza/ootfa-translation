@@ -1,0 +1,318 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/session5x-30-702d-704c.json",
+  "translation_sha256": "085d0fbbd1e92ce599eb4108773c9a119c2078ab5b23a984261080045c1fb7c2",
+  "scope_fa": "بازبینی و بازنویسی از پیش‌نویس قدیمی با مقابلهٔ تک‌تک پیام‌ها و کنترل‌ها با منبع؛ تعویض اصطلاح به‌تنهایی پذیرش نیست.",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x702D",
+      "profile_id": "hylian-soldiers",
+      "speaker_status": "نگهبان کاخ، استنباطی",
+      "speaker_evidence_fa": "فرمان توقف به کودک کنار نگهبانان کاخ؛ بازیگر دقیق تأیید نشده. بازبینی مستقل از تمام توکن‌های منبع انجام شد؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "هشدار کوتاه و محکم؛ پروندهٔ عمومی غیرمصوب مستقل.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x702E",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدای کودک، استنباط از گفت‌وگوی کاخ",
+      "speaker_evidence_fa": "رؤیای زلدا، راز سه فروغ و راهنمای همراهش در دیدار کودکی. بازبینی مستقل از تمام توکن‌های منبع انجام شد؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گزینهٔ مصوب D، مرحلهٔ کودکی: صمیمی و کنجکاو، در روایت روشن و جدی.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x702F",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدای کودک، استنباط از گفت‌وگوی کاخ",
+      "speaker_evidence_fa": "رؤیای زلدا، راز سه فروغ و راهنمای همراهش در دیدار کودکی. بازبینی مستقل از تمام توکن‌های منبع انجام شد؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گزینهٔ مصوب D، مرحلهٔ کودکی: صمیمی و کنجکاو، در روایت روشن و جدی.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x7030",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدای کودک، استنباط از گفت‌وگوی کاخ",
+      "speaker_evidence_fa": "رؤیای زلدا، راز سه فروغ و راهنمای همراهش در دیدار کودکی. بازبینی مستقل از تمام توکن‌های منبع انجام شد؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گزینهٔ مصوب D، مرحلهٔ کودکی: صمیمی و کنجکاو، در روایت روشن و جدی.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7031",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدای کودک، استنباط از گفت‌وگوی کاخ",
+      "speaker_evidence_fa": "رؤیای زلدا، راز سه فروغ و راهنمای همراهش در دیدار کودکی. بازبینی مستقل از تمام توکن‌های منبع انجام شد؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گزینهٔ مصوب D، مرحلهٔ کودکی: صمیمی و کنجکاو، در روایت روشن و جدی.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x7032",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدای کودک، استنباط از گفت‌وگوی کاخ",
+      "speaker_evidence_fa": "رؤیای زلدا، راز سه فروغ و راهنمای همراهش در دیدار کودکی. بازبینی مستقل از تمام توکن‌های منبع انجام شد؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گزینهٔ مصوب D، مرحلهٔ کودکی: صمیمی و کنجکاو، در روایت روشن و جدی.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x7033",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدای کودک، استنباط از گفت‌وگوی کاخ",
+      "speaker_evidence_fa": "رؤیای زلدا، راز سه فروغ و راهنمای همراهش در دیدار کودکی. بازبینی مستقل از تمام توکن‌های منبع انجام شد؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گزینهٔ مصوب D، مرحلهٔ کودکی: صمیمی و کنجکاو، در روایت روشن و جدی.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x7034",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدای کودک، استنباط از گفت‌وگوی کاخ",
+      "speaker_evidence_fa": "رؤیای زلدا، راز سه فروغ و راهنمای همراهش در دیدار کودکی. بازبینی مستقل از تمام توکن‌های منبع انجام شد؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گزینهٔ مصوب D، مرحلهٔ کودکی: صمیمی و کنجکاو، در روایت روشن و جدی.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x7035",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدای کودک، استنباط از گفت‌وگوی کاخ",
+      "speaker_evidence_fa": "رؤیای زلدا، راز سه فروغ و راهنمای همراهش در دیدار کودکی. بازبینی مستقل از تمام توکن‌های منبع انجام شد؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گزینهٔ مصوب D، مرحلهٔ کودکی: صمیمی و کنجکاو، در روایت روشن و جدی.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x7036",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدای کودک، استنباط از گفت‌وگوی کاخ",
+      "speaker_evidence_fa": "رؤیای زلدا، راز سه فروغ و راهنمای همراهش در دیدار کودکی. بازبینی مستقل از تمام توکن‌های منبع انجام شد؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گزینهٔ مصوب D، مرحلهٔ کودکی: صمیمی و کنجکاو، در روایت روشن و جدی.",
+      "text_fragment_count": 19,
+      "status": "draft"
+    },
+    {
+      "id": "0x7037",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدای کودک، استنباط از گفت‌وگوی کاخ",
+      "speaker_evidence_fa": "رؤیای زلدا، راز سه فروغ و راهنمای همراهش در دیدار کودکی. بازبینی مستقل از تمام توکن‌های منبع انجام شد؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گزینهٔ مصوب D، مرحلهٔ کودکی: صمیمی و کنجکاو، در روایت روشن و جدی.",
+      "text_fragment_count": 16,
+      "status": "draft"
+    },
+    {
+      "id": "0x7038",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدای کودک، استنباط از گفت‌وگوی کاخ",
+      "speaker_evidence_fa": "رؤیای زلدا، راز سه فروغ و راهنمای همراهش در دیدار کودکی. بازبینی مستقل از تمام توکن‌های منبع انجام شد؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گزینهٔ مصوب D، مرحلهٔ کودکی: صمیمی و کنجکاو، در روایت روشن و جدی.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x7039",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدای کودک، استنباط از گفت‌وگوی کاخ",
+      "speaker_evidence_fa": "رؤیای زلدا، راز سه فروغ و راهنمای همراهش در دیدار کودکی. بازبینی مستقل از تمام توکن‌های منبع انجام شد؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گزینهٔ مصوب D، مرحلهٔ کودکی: صمیمی و کنجکاو، در روایت روشن و جدی.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x703A",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدای کودک، استنباط از گفت‌وگوی کاخ",
+      "speaker_evidence_fa": "رؤیای زلدا، راز سه فروغ و راهنمای همراهش در دیدار کودکی. بازبینی مستقل از تمام توکن‌های منبع انجام شد؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گزینهٔ مصوب D، مرحلهٔ کودکی: صمیمی و کنجکاو، در روایت روشن و جدی.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x703B",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدای کودک، استنباط از گفت‌وگوی کاخ",
+      "speaker_evidence_fa": "رؤیای زلدا، راز سه فروغ و راهنمای همراهش در دیدار کودکی. بازبینی مستقل از تمام توکن‌های منبع انجام شد؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گزینهٔ مصوب D، مرحلهٔ کودکی: صمیمی و کنجکاو، در روایت روشن و جدی.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x703C",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدای کودک، استنباط از گفت‌وگوی کاخ",
+      "speaker_evidence_fa": "رؤیای زلدا، راز سه فروغ و راهنمای همراهش در دیدار کودکی. بازبینی مستقل از تمام توکن‌های منبع انجام شد؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گزینهٔ مصوب D، مرحلهٔ کودکی: صمیمی و کنجکاو، در روایت روشن و جدی.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x703D",
+      "profile_id": "princess-zelda",
+      "speaker_status": "زلدای کودک، استنباط از گفت‌وگوی کاخ",
+      "speaker_evidence_fa": "رؤیای زلدا، راز سه فروغ و راهنمای همراهش در دیدار کودکی. بازبینی مستقل از تمام توکن‌های منبع انجام شد؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گزینهٔ مصوب D، مرحلهٔ کودکی: صمیمی و کنجکاو، در روایت روشن و جدی.",
+      "text_fragment_count": 9,
+      "status": "draft"
+    },
+    {
+      "id": "0x703E",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ شهروند پایتخت",
+      "speaker_evidence_fa": "گفتار روزمره یا واکنش شهروندان به فرار زلدا و سوار سیاه؛ هویت فردی تأیید نشده. بازبینی مستقل از تمام توکن‌های منبع انجام شد؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم؛ تعجب، نگرانی یا تمسخر مطابق هر جمله؛ پروندهٔ عمومی.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x703F",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ شهروند پایتخت",
+      "speaker_evidence_fa": "گفتار روزمره یا واکنش شهروندان به فرار زلدا و سوار سیاه؛ هویت فردی تأیید نشده. بازبینی مستقل از تمام توکن‌های منبع انجام شد؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم؛ تعجب، نگرانی یا تمسخر مطابق هر جمله؛ پروندهٔ عمومی.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x7040",
+      "profile_id": "narration",
+      "speaker_status": "روایت و کتیبه",
+      "speaker_evidence_fa": "متن خود را نوشتهٔ کنار سه فرورفتگی معرفی می‌کند. بازبینی مستقل از تمام توکن‌های منبع انجام شد؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "روایت روشن؛ خطاب کتیبه رسمی‌تر.",
+      "text_fragment_count": 8,
+      "status": "draft"
+    },
+    {
+      "id": "0x7041",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ شهروند پایتخت",
+      "speaker_evidence_fa": "گفتار روزمره یا واکنش شهروندان به فرار زلدا و سوار سیاه؛ هویت فردی تأیید نشده. بازبینی مستقل از تمام توکن‌های منبع انجام شد؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم؛ تعجب، نگرانی یا تمسخر مطابق هر جمله؛ پروندهٔ عمومی.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x7042",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ شهروند پایتخت",
+      "speaker_evidence_fa": "گفتار روزمره یا واکنش شهروندان به فرار زلدا و سوار سیاه؛ هویت فردی تأیید نشده. بازبینی مستقل از تمام توکن‌های منبع انجام شد؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم؛ تعجب، نگرانی یا تمسخر مطابق هر جمله؛ پروندهٔ عمومی.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x7043",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ شهروند پایتخت",
+      "speaker_evidence_fa": "گفتار روزمره یا واکنش شهروندان به فرار زلدا و سوار سیاه؛ هویت فردی تأیید نشده. بازبینی مستقل از تمام توکن‌های منبع انجام شد؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم؛ تعجب، نگرانی یا تمسخر مطابق هر جمله؛ پروندهٔ عمومی.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x7044",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ شهروند پایتخت",
+      "speaker_evidence_fa": "گفتار روزمره یا واکنش شهروندان به فرار زلدا و سوار سیاه؛ هویت فردی تأیید نشده. بازبینی مستقل از تمام توکن‌های منبع انجام شد؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم؛ تعجب، نگرانی یا تمسخر مطابق هر جمله؛ پروندهٔ عمومی.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7045",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ شهروند پایتخت",
+      "speaker_evidence_fa": "گفتار روزمره یا واکنش شهروندان به فرار زلدا و سوار سیاه؛ هویت فردی تأیید نشده. بازبینی مستقل از تمام توکن‌های منبع انجام شد؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم؛ تعجب، نگرانی یا تمسخر مطابق هر جمله؛ پروندهٔ عمومی.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x7046",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ شهروند پایتخت",
+      "speaker_evidence_fa": "گفتار روزمره یا واکنش شهروندان به فرار زلدا و سوار سیاه؛ هویت فردی تأیید نشده. بازبینی مستقل از تمام توکن‌های منبع انجام شد؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم؛ تعجب، نگرانی یا تمسخر مطابق هر جمله؛ پروندهٔ عمومی.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x7047",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ شهروند پایتخت",
+      "speaker_evidence_fa": "گفتار روزمره یا واکنش شهروندان به فرار زلدا و سوار سیاه؛ هویت فردی تأیید نشده. بازبینی مستقل از تمام توکن‌های منبع انجام شد؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم؛ تعجب، نگرانی یا تمسخر مطابق هر جمله؛ پروندهٔ عمومی.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x7048",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ شهروند پایتخت",
+      "speaker_evidence_fa": "گفتار روزمره یا واکنش شهروندان به فرار زلدا و سوار سیاه؛ هویت فردی تأیید نشده. بازبینی مستقل از تمام توکن‌های منبع انجام شد؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم؛ تعجب، نگرانی یا تمسخر مطابق هر جمله؛ پروندهٔ عمومی.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x7049",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ شهروند پایتخت",
+      "speaker_evidence_fa": "گفتار روزمره یا واکنش شهروندان به فرار زلدا و سوار سیاه؛ هویت فردی تأیید نشده. بازبینی مستقل از تمام توکن‌های منبع انجام شد؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم؛ تعجب، نگرانی یا تمسخر مطابق هر جمله؛ پروندهٔ عمومی.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x704A",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ شهروند پایتخت",
+      "speaker_evidence_fa": "گفتار روزمره یا واکنش شهروندان به فرار زلدا و سوار سیاه؛ هویت فردی تأیید نشده. بازبینی مستقل از تمام توکن‌های منبع انجام شد؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم؛ تعجب، نگرانی یا تمسخر مطابق هر جمله؛ پروندهٔ عمومی.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x704B",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ شهروند پایتخت",
+      "speaker_evidence_fa": "گفتار روزمره یا واکنش شهروندان به فرار زلدا و سوار سیاه؛ هویت فردی تأیید نشده. بازبینی مستقل از تمام توکن‌های منبع انجام شد؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم؛ تعجب، نگرانی یا تمسخر مطابق هر جمله؛ پروندهٔ عمومی.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x704C",
+      "profile_id": "treasure-chest-shop",
+      "speaker_status": "صاحب بازی صندوق‌ها، استنباطی",
+      "speaker_evidence_fa": "راهنمای بردن کلید به اتاق بعد؛ انتساب از محتوای بازی صندوق‌ها، بدون تأیید actor. بازبینی مستقل از تمام توکن‌های منبع انجام شد؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "کوتاه و تشویقی، بر پایهٔ پروندهٔ عمومی.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    }
+  ],
+  "final_assistant_checks": {
+    "agent_review_sha256": "0d57346aa0add9de8c18ae6a65c33f3963bb3c12587707d1e12f3a181b8bdb44",
+    "source_structure": "passed",
+    "fixed_digit_sequence": "passed; thousands separators normalized",
+    "word_lint": "passed",
+    "inline_word_boundaries": "passed",
+    "nonprose_ids": [],
+    "human_approved": false,
+    "font_fit": "not-run; no private/font.json",
+    "in_game": "not-run"
+  },
+  "notes_fa": [
+    "مبنای ثابت: helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88؛ همهٔ پیام‌ها با متن و کنترل‌های کاتالوگ مقابله شد.",
+    "7036: goddesses/gods در افسانه به الهه‌ها و Sages به فرزانگان اصلاح شد؛ 7037 درگاهِ زمان و گوهر روحانی مطابق مصوبه است.",
+    "7047: شاه دزدان گرودو صرفاً معادل موقت King of Thieves است؛ این عنوان هنوز باز است.",
+    "7040: شمار ۳ و جایگاه رنگی اوکارینای زمان/نوای زمان حفظ شد؛ لحن کتیبه از روایت جداست.",
+    "انتساب گویندگان استنباط متنی است، نه تأیید actor؛ عرض، ROM و تأیید انسانی انجام نشده.",
+    "اعتبارسنجی مستقل ootfa.translation.validate_translation_segments با کاتالوگ و شمار قطعات گذشت؛ این پیش‌نویس به علت کاهش دامنهٔ نشست منتشر نشده است."
+  ]
+}
