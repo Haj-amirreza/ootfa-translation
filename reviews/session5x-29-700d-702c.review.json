@@ -1,0 +1,311 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/session5x-29-700d-702c.json",
+  "translation_sha256": "80139d15103a20147bfb448926e21dc0aac59216c78ef7a88c7b9c2c785628c2",
+  "scope_fa": "بازبینی و بازنویسی از پیش‌نویس قدیمی با مقابلهٔ تک‌تک پیام‌ها و کنترل‌ها با منبع؛ تعویض اصطلاح به‌تنهایی پذیرش نیست.",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x700D",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ شهروند پایتخت",
+      "speaker_evidence_fa": "از موضوع، معرفی و توالی متن استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گفت‌وگوی روان و محاورهٔ ملایم؛ هویت فردی نامعلوم",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x700E",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ شهروند پایتخت",
+      "speaker_evidence_fa": "از موضوع، معرفی و توالی متن استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گفت‌وگوی روان و محاورهٔ ملایم؛ هویت فردی نامعلوم",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x700F",
+      "profile_id": "sheik",
+      "speaker_status": "شیخ؛ استنباطی",
+      "speaker_evidence_fa": "از موضوع، معرفی و توالی متن استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "راهنمایی آرام، موجز و روشن مطابق D",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x7010",
+      "profile_id": "sheik",
+      "speaker_status": "شیخ؛ استنباطی",
+      "speaker_evidence_fa": "از موضوع، معرفی و توالی متن استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "راهنمایی آرام، موجز و روشن مطابق D",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x7011",
+      "profile_id": "medicine-shop-owner",
+      "speaker_status": "داروفروش؛ استنباطی",
+      "speaker_evidence_fa": "از موضوع، معرفی و توالی متن استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "توضیح خرید روشن و کمی محاوره‌ای",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7012",
+      "profile_id": "bazaar-owner",
+      "speaker_status": "فروشندهٔ تجهیزات؛ استنباطی",
+      "speaker_evidence_fa": "از موضوع، معرفی و توالی متن استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "حرفه‌ای و روشن؛ نام شغل توصیفی، نه مصوبهٔ Bazaar",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x7013",
+      "profile_id": "bazaar-owner",
+      "speaker_status": "فروشندهٔ تجهیزات؛ استنباطی",
+      "speaker_evidence_fa": "از موضوع، معرفی و توالی متن استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "حرفه‌ای و روشن؛ نام شغل توصیفی، نه مصوبهٔ Bazaar",
+      "text_fragment_count": 8,
+      "status": "draft"
+    },
+    {
+      "id": "0x7014",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ شهروند پایتخت",
+      "speaker_evidence_fa": "از موضوع، معرفی و توالی متن استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گفت‌وگوی روان و محاورهٔ ملایم؛ هویت فردی نامعلوم",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7015",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ شهروند پایتخت",
+      "speaker_evidence_fa": "از موضوع، معرفی و توالی متن استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گفت‌وگوی روان و محاورهٔ ملایم؛ هویت فردی نامعلوم",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x7016",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ شهروند پایتخت",
+      "speaker_evidence_fa": "از موضوع، معرفی و توالی متن استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گفت‌وگوی روان و محاورهٔ ملایم؛ هویت فردی نامعلوم",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x7017",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ شهروند پایتخت",
+      "speaker_evidence_fa": "از موضوع، معرفی و توالی متن استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گفت‌وگوی روان و محاورهٔ ملایم؛ هویت فردی نامعلوم",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x7018",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ شهروند پایتخت",
+      "speaker_evidence_fa": "از موضوع، معرفی و توالی متن استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گفت‌وگوی روان و محاورهٔ ملایم؛ هویت فردی نامعلوم",
+      "text_fragment_count": 7,
+      "status": "draft"
+    },
+    {
+      "id": "0x7019",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ شهروند پایتخت",
+      "speaker_evidence_fa": "از موضوع، معرفی و توالی متن استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گفت‌وگوی روان و محاورهٔ ملایم؛ هویت فردی نامعلوم",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x701A",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ شهروند پایتخت",
+      "speaker_evidence_fa": "از موضوع، معرفی و توالی متن استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گفت‌وگوی روان و محاورهٔ ملایم؛ هویت فردی نامعلوم",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x701B",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ شهروند پایتخت",
+      "speaker_evidence_fa": "از موضوع، معرفی و توالی متن استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گفت‌وگوی روان و محاورهٔ ملایم؛ هویت فردی نامعلوم",
+      "text_fragment_count": 8,
+      "status": "draft"
+    },
+    {
+      "id": "0x701C",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ شهروند پایتخت",
+      "speaker_evidence_fa": "از موضوع، معرفی و توالی متن استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گفت‌وگوی روان و محاورهٔ ملایم؛ هویت فردی نامعلوم",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x701D",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ شهروند پایتخت",
+      "speaker_evidence_fa": "از موضوع، معرفی و توالی متن استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گفت‌وگوی روان و محاورهٔ ملایم؛ هویت فردی نامعلوم",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x701E",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ شهروند پایتخت",
+      "speaker_evidence_fa": "از موضوع، معرفی و توالی متن استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گفت‌وگوی روان و محاورهٔ ملایم؛ هویت فردی نامعلوم",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x701F",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ شهروند پایتخت",
+      "speaker_evidence_fa": "از موضوع، معرفی و توالی متن استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گفت‌وگوی روان و محاورهٔ ملایم؛ هویت فردی نامعلوم",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x7020",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ شهروند پایتخت",
+      "speaker_evidence_fa": "از موضوع، معرفی و توالی متن استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گفت‌وگوی روان و محاورهٔ ملایم؛ هویت فردی نامعلوم",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7021",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ شهروند پایتخت",
+      "speaker_evidence_fa": "از موضوع، معرفی و توالی متن استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گفت‌وگوی روان و محاورهٔ ملایم؛ هویت فردی نامعلوم",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7022",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ شهروند پایتخت",
+      "speaker_evidence_fa": "از موضوع، معرفی و توالی متن استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گفت‌وگوی روان و محاورهٔ ملایم؛ هویت فردی نامعلوم",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x7023",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ شهروند پایتخت",
+      "speaker_evidence_fa": "از موضوع، معرفی و توالی متن استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گفت‌وگوی روان و محاورهٔ ملایم؛ هویت فردی نامعلوم",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x7024",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ شهروند پایتخت",
+      "speaker_evidence_fa": "از موضوع، معرفی و توالی متن استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گفت‌وگوی روان و محاورهٔ ملایم؛ هویت فردی نامعلوم",
+      "text_fragment_count": 10,
+      "status": "draft"
+    },
+    {
+      "id": "0x7025",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ شهروند پایتخت",
+      "speaker_evidence_fa": "از موضوع، معرفی و توالی متن استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گفت‌وگوی روان و محاورهٔ ملایم؛ هویت فردی نامعلوم",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x7026",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ شهروند پایتخت",
+      "speaker_evidence_fa": "از موضوع، معرفی و توالی متن استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گفت‌وگوی روان و محاورهٔ ملایم؛ هویت فردی نامعلوم",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x7027",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ شهروند پایتخت",
+      "speaker_evidence_fa": "از موضوع، معرفی و توالی متن استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گفت‌وگوی روان و محاورهٔ ملایم؛ هویت فردی نامعلوم",
+      "text_fragment_count": 13,
+      "status": "draft"
+    },
+    {
+      "id": "0x7028",
+      "profile_id": "castle-town-residents",
+      "speaker_status": "ambiguous؛ شهروند پایتخت",
+      "speaker_evidence_fa": "از موضوع، معرفی و توالی متن استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "گفت‌وگوی روان و محاورهٔ ملایم؛ هویت فردی نامعلوم",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x7029",
+      "profile_id": "hylian-soldiers",
+      "speaker_status": "نگهبان کاخ؛ استنباطی",
+      "speaker_evidence_fa": "از موضوع، معرفی و توالی متن استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "سخت‌گیر، محکم و آمرانه",
+      "text_fragment_count": 11,
+      "status": "draft"
+    },
+    {
+      "id": "0x702A",
+      "profile_id": "talon",
+      "speaker_status": "تالون؛ استنباطی",
+      "speaker_evidence_fa": "از موضوع، معرفی و توالی متن استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خواب‌آلود و گیج؛ سپس هول‌شده و نگران واکنش مالون مطابق D",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x702B",
+      "profile_id": "talon",
+      "speaker_status": "تالون؛ استنباطی",
+      "speaker_evidence_fa": "از موضوع، معرفی و توالی متن استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خواب‌آلود و گیج؛ سپس هول‌شده و نگران واکنش مالون مطابق D",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x702C",
+      "profile_id": "talon",
+      "speaker_status": "تالون؛ استنباطی",
+      "speaker_evidence_fa": "از موضوع، معرفی و توالی متن استنباط شده؛ نگاشت actor مستقلاً تأیید نشده.",
+      "applied_tone_fa": "خواب‌آلود و گیج؛ سپس هول‌شده و نگران واکنش مالون مطابق D",
+      "text_fragment_count": 14,
+      "status": "draft"
+    }
+  ],
+  "final_assistant_checks": {
+    "agent_review_sha256": "ecc1af63a886e828ab38d2b3849e4b473ee78d533a4bb3357fe72c7730425c12",
+    "source_structure": "passed",
+    "fixed_digit_sequence": "passed",
+    "word_lint": "passed",
+    "inline_word_boundaries": "passed",
+    "nonprose_ids": [],
+    "human_approved": false,
+    "font_fit": "not-run; no private/font.json",
+    "in_game": "not-run"
+  },
+  "notes_fa": []
+}
