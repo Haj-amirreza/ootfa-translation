@@ -1,0 +1,321 @@
+{
+  "format": "ootfa-retranslation-review-v1",
+  "policy": "Haj-amirreza/ootfa-helper@cb61ded3cafe9784c5122bc0a3f21c37a42ecf88",
+  "translation_file": "translations/session5x-03-0225-0307.json",
+  "translation_sha256": "4478ede5e3d5dc8ca986c9714ae1c0f0eef6bbe68613e9cdce88c1776eb11c17",
+  "scope_fa": "بازبینی و بازنویسی از پیش‌نویس قدیمی با مقابلهٔ تک‌تک پیام‌ها و کنترل‌ها با منبع؛ تعویض اصطلاح به‌تنهایی پذیرش نیست.",
+  "terms_applied_fa": [],
+  "runtime_status_fa": "در ROM نیست؛ سنجش کادر و آزمون بازی انجام نشده.",
+  "entries": [
+    {
+      "id": "0x0225",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو، کتیبه، اعلان یا توضیح سیستم در متن اصلی؛ دیالوگ شخصیت نیست.",
+      "applied_tone_fa": "روشن و موجز؛ کتیبه‌ها رسمی و راهنماها مستقیم.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x0226",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو، کتیبه، اعلان یا توضیح سیستم در متن اصلی؛ دیالوگ شخصیت نیست.",
+      "applied_tone_fa": "روشن و موجز؛ کتیبه‌ها رسمی و راهنماها مستقیم.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x0227",
+      "profile_id": "kakariko-residents",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "شایعه دربارهٔ پسر نجارباشی و در پشتی؛ احتمالاً یکی از اهالی کاکاریکو، بازیگر مستقل تأیید نشده.",
+      "applied_tone_fa": "محاورهٔ ملایم و شایعه‌پرداز مطابق پروندهٔ عمومی اهالی، بدون قطعیت انتساب.",
+      "text_fragment_count": 11,
+      "status": "draft"
+    },
+    {
+      "id": "0x0228",
+      "profile_id": "narration",
+      "speaker_status": "ambiguous",
+      "speaker_evidence_fa": "عبارت کوتاه فاقد نشانهٔ کافی برای تشخیص گوینده.",
+      "applied_tone_fa": "کوتاه و مستقیم.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x0229",
+      "profile_id": "talon",
+      "speaker_status": "inferred",
+      "speaker_evidence_fa": "گفتن خوابیدن مالون و بستن کار شبانه با تالون سازگار است؛ از متن استنباط شده.",
+      "applied_tone_fa": "تالون D؛ خودمانی، خواب‌آلود و روشن.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x022A",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو، کتیبه، اعلان یا توضیح سیستم در متن اصلی؛ دیالوگ شخصیت نیست.",
+      "applied_tone_fa": "روشن و موجز؛ کتیبه‌ها رسمی و راهنماها مستقیم.",
+      "text_fragment_count": 8,
+      "status": "draft"
+    },
+    {
+      "id": "0x022B",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو، کتیبه، اعلان یا توضیح سیستم در متن اصلی؛ دیالوگ شخصیت نیست.",
+      "applied_tone_fa": "روشن و موجز؛ کتیبه‌ها رسمی و راهنماها مستقیم.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x022C",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو، کتیبه، اعلان یا توضیح سیستم در متن اصلی؛ دیالوگ شخصیت نیست.",
+      "applied_tone_fa": "روشن و موجز؛ کتیبه‌ها رسمی و راهنماها مستقیم.",
+      "text_fragment_count": 8,
+      "status": "draft"
+    },
+    {
+      "id": "0x022D",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو، کتیبه، اعلان یا توضیح سیستم در متن اصلی؛ دیالوگ شخصیت نیست.",
+      "applied_tone_fa": "روشن و موجز؛ کتیبه‌ها رسمی و راهنماها مستقیم.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x022E",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو، کتیبه، اعلان یا توضیح سیستم در متن اصلی؛ دیالوگ شخصیت نیست.",
+      "applied_tone_fa": "روشن و موجز؛ کتیبه‌ها رسمی و راهنماها مستقیم.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x022F",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو، کتیبه، اعلان یا توضیح سیستم در متن اصلی؛ دیالوگ شخصیت نیست.",
+      "applied_tone_fa": "روشن و موجز؛ کتیبه‌ها رسمی و راهنماها مستقیم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0230",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو، کتیبه، اعلان یا توضیح سیستم در متن اصلی؛ دیالوگ شخصیت نیست.",
+      "applied_tone_fa": "روشن و موجز؛ کتیبه‌ها رسمی و راهنماها مستقیم.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x0231",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو، کتیبه، اعلان یا توضیح سیستم در متن اصلی؛ دیالوگ شخصیت نیست.",
+      "applied_tone_fa": "روشن و موجز؛ کتیبه‌ها رسمی و راهنماها مستقیم.",
+      "text_fragment_count": 6,
+      "status": "draft"
+    },
+    {
+      "id": "0x0232",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو، کتیبه، اعلان یا توضیح سیستم در متن اصلی؛ دیالوگ شخصیت نیست.",
+      "applied_tone_fa": "روشن و موجز؛ کتیبه‌ها رسمی و راهنماها مستقیم.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x0233",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو، کتیبه، اعلان یا توضیح سیستم در متن اصلی؛ دیالوگ شخصیت نیست.",
+      "applied_tone_fa": "روشن و موجز؛ کتیبه‌ها رسمی و راهنماها مستقیم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0234",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو، کتیبه، اعلان یا توضیح سیستم در متن اصلی؛ دیالوگ شخصیت نیست.",
+      "applied_tone_fa": "روشن و موجز؛ کتیبه‌ها رسمی و راهنماها مستقیم.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x0235",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو، کتیبه، اعلان یا توضیح سیستم در متن اصلی؛ دیالوگ شخصیت نیست.",
+      "applied_tone_fa": "روشن و موجز؛ کتیبه‌ها رسمی و راهنماها مستقیم.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x0236",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو، کتیبه، اعلان یا توضیح سیستم در متن اصلی؛ دیالوگ شخصیت نیست.",
+      "applied_tone_fa": "روشن و موجز؛ کتیبه‌ها رسمی و راهنماها مستقیم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0237",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو، کتیبه، اعلان یا توضیح سیستم در متن اصلی؛ دیالوگ شخصیت نیست.",
+      "applied_tone_fa": "روشن و موجز؛ کتیبه‌ها رسمی و راهنماها مستقیم.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x0238",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو، کتیبه، اعلان یا توضیح سیستم در متن اصلی؛ دیالوگ شخصیت نیست.",
+      "applied_tone_fa": "روشن و موجز؛ کتیبه‌ها رسمی و راهنماها مستقیم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0239",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو، کتیبه، اعلان یا توضیح سیستم در متن اصلی؛ دیالوگ شخصیت نیست.",
+      "applied_tone_fa": "روشن و موجز؛ کتیبه‌ها رسمی و راهنماها مستقیم.",
+      "text_fragment_count": 4,
+      "status": "draft"
+    },
+    {
+      "id": "0x023A",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو، کتیبه، اعلان یا توضیح سیستم در متن اصلی؛ دیالوگ شخصیت نیست.",
+      "applied_tone_fa": "روشن و موجز؛ کتیبه‌ها رسمی و راهنماها مستقیم.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    },
+    {
+      "id": "0x023B",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو، کتیبه، اعلان یا توضیح سیستم در متن اصلی؛ دیالوگ شخصیت نیست.",
+      "applied_tone_fa": "روشن و موجز؛ کتیبه‌ها رسمی و راهنماها مستقیم.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x023C",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو، کتیبه، اعلان یا توضیح سیستم در متن اصلی؛ دیالوگ شخصیت نیست.",
+      "applied_tone_fa": "روشن و موجز؛ کتیبه‌ها رسمی و راهنماها مستقیم.",
+      "text_fragment_count": 5,
+      "status": "draft"
+    },
+    {
+      "id": "0x0300",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو، کتیبه، اعلان یا توضیح سیستم در متن اصلی؛ دیالوگ شخصیت نیست.",
+      "applied_tone_fa": "روشن و موجز؛ کتیبه‌ها رسمی و راهنماها مستقیم.",
+      "text_fragment_count": 0,
+      "status": "draft"
+    },
+    {
+      "id": "0x0301",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو، کتیبه، اعلان یا توضیح سیستم در متن اصلی؛ دیالوگ شخصیت نیست.",
+      "applied_tone_fa": "روشن و موجز؛ کتیبه‌ها رسمی و راهنماها مستقیم.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x0302",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو، کتیبه، اعلان یا توضیح سیستم در متن اصلی؛ دیالوگ شخصیت نیست.",
+      "applied_tone_fa": "روشن و موجز؛ کتیبه‌ها رسمی و راهنماها مستقیم.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x0303",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو، کتیبه، اعلان یا توضیح سیستم در متن اصلی؛ دیالوگ شخصیت نیست.",
+      "applied_tone_fa": "روشن و موجز؛ کتیبه‌ها رسمی و راهنماها مستقیم.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x0304",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو، کتیبه، اعلان یا توضیح سیستم در متن اصلی؛ دیالوگ شخصیت نیست.",
+      "applied_tone_fa": "روشن و موجز؛ کتیبه‌ها رسمی و راهنماها مستقیم.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x0305",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو، کتیبه، اعلان یا توضیح سیستم در متن اصلی؛ دیالوگ شخصیت نیست.",
+      "applied_tone_fa": "روشن و موجز؛ کتیبه‌ها رسمی و راهنماها مستقیم.",
+      "text_fragment_count": 3,
+      "status": "draft"
+    },
+    {
+      "id": "0x0306",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو، کتیبه، اعلان یا توضیح سیستم در متن اصلی؛ دیالوگ شخصیت نیست.",
+      "applied_tone_fa": "روشن و موجز؛ کتیبه‌ها رسمی و راهنماها مستقیم.",
+      "text_fragment_count": 1,
+      "status": "draft"
+    },
+    {
+      "id": "0x0307",
+      "profile_id": "narration",
+      "speaker_status": "system",
+      "speaker_evidence_fa": "تابلو، کتیبه، اعلان یا توضیح سیستم در متن اصلی؛ دیالوگ شخصیت نیست.",
+      "applied_tone_fa": "روشن و موجز؛ کتیبه‌ها رسمی و راهنماها مستقیم.",
+      "text_fragment_count": 2,
+      "status": "draft"
+    }
+  ],
+  "validation": {
+    "catalog_and_independent_validator": "passed",
+    "fixed_digit_sequences_preserved": true,
+    "nonprose_ids_unchanged": [
+      "0x0300"
+    ],
+    "assistant_source_review": true,
+    "human_approved": false,
+    "font_fit": "not-run; private/font.json absent",
+    "in_game": "not-run",
+    "reused_old_draft_as_review_input": true,
+    "review_notes_fa": [
+      "همهٔ ۳۲ پیام با منبع و مرز رنگ/NAME مقابله شد؛ 0300 بدون متن حفظ شد؛ 023B نشانهٔ غیرنثری عیناً ماند.",
+      "0227 گوینده نامطمئن از اهالی کاکاریکو؛ 0228 نامعلوم؛ 0229 انتساب تالون از متن استنباط شد.",
+      "واژه‌های مصوب شیخ‌ها، پایتخت هایرول و آرامستان اصلاح شد؛ رکوردها و درج‌های پویا ثابت ماند.",
+      "برکهٔ ماهیگیری و عنوان چاه توصیفی‌اند؛ مصوبهٔ مستقل معرفی نشدند. سنجش فونت/اجرا/تأیید انسانی انجام نشده."
+    ]
+  },
+  "policy_file_hashes": {
+    "talon": "aa90f4b7901f805a8fd6e5c6bae6f49c1a4e0413a73b19b2c6f49d714419bec5",
+    "kakariko-residents": "91dfc6d09ca7208f1ee5bd357f3f8216764e6997f8b51fe34224ae654951a664"
+  }
+}
